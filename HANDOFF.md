@@ -1,6 +1,6 @@
 # Continue Crate Studio in Codex
 
-The repository starts with a verified release snapshot tagged v0.19.0. Earlier development history is documented in the release files. The next commit adds Codex working notes. No external remote is configured in the downloadable copy.
+The repository starts with a verified release snapshot tagged v0.19.0. Earlier development history is documented in the release files. The next commit adds Codex working notes. The prepared import targets https://github.com/rwiermer/rocratefinetune.git.
 
 ## Start here
 
