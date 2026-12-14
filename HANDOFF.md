@@ -30,12 +30,8 @@ The baseline has 188 tests. The desktop browser application runs locally. Option
 
 The 0.18 classifier remains active in 0.19. Labels are provisional. The project pilot found 15 of 28 findings. Keep model disagreements visible. The 75 reserved passages still require independent human review.
 
-## Proposed next milestone
+## Version 0.20
 
-Version 0.20 would add an explicitly invoked isolated reproduction runner. It has not been implemented. Existing assessment reads files and accepts externally produced rerun outputs. It never runs project commands.
+Read RUNNER.md before changing the opt-in CLI runner. Planning, extraction, browser review and assessment remain read-only with respect to the submitted project. Actual execution is limited to declared Python steps in a Linux sandbox. No model is needed. The ordinary test suite skips the live sandbox tests. Use CRATEPREP_TEST_SANDBOX=1 on a suitable disposable worker to include them.
 
-Suggested first Codex task
-
-> Inspect VERIFICATION.md, crateprep/readiness.py and the verification fixtures. Design an opt-in reproduction runner. Propose the isolation backend, threat model, offline dependencies, resource limits, read-only inputs, separate outputs and provenance schema. Specify absolute and relative numerical tolerances without changing existing exact checks. Describe failure behaviour when isolation is unavailable and a test plan using synthetic fixtures. Present the plan before implementing.
-
-The original ChatGPT conversation is separate. This note captures the decisions needed to resume development.
+Current implementation lives in crateprep/reproduce.py and crateprep/isolation.py. The main open questions are support for pinned offline dependencies, portability and validation against a wider range of real workflows.

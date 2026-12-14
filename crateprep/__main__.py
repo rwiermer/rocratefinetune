@@ -23,6 +23,10 @@ def backend(args):
 
 
 def run(args):
+    if args.cmd == "reproduce":
+        from .reproduce import run as reproduce
+
+        return reproduce(args)
     if args.cmd == "assess":
         from .readiness import assess
 
@@ -132,6 +136,9 @@ def main():
         description="Build a reviewed RO-Crate 1.2 offline"
     )
     sub = parser.add_subparsers(dest="cmd", required=True)
+    from .reproduce import command
+
+    command(sub)
     quality = sub.add_parser(
         "assess", help="assess a crateprep computational crate without running it"
     )
