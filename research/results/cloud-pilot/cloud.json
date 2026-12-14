@@ -1,0 +1,982 @@
+{
+  "02fe27d88c79b3827a080dc5b3ed8c303fa7ab7674e7693e01f37256fec6c99f": {
+    "domain": "biology",
+    "method": "classification"
+  },
+  "03be2625d9818a9418e151e06cd2fc3d490be294296376f5ba9d42d949cd98ee": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "03f5db96470e3d38a7cb80899ba8e0fb99cf1224576e2b16fd2aa0850af93141": {
+    "domain": "transport",
+    "method": "data compilation"
+  },
+  "03f64141dedd954990be3e92880d85bf8af9560e57143b5f70d2204e47b676a9": {
+    "domain": "engineering",
+    "method": "classification"
+  },
+  "0437be822ad3dbdd8ed0f6e71cff821c487380eb050a8baf027409ede558ebdf": {
+    "access": "read"
+  },
+  "082a23fe75c8b9445390b13963cbec5589dfacd8f0f35f0d3546aad337db479a": {
+    "domain": "earth science",
+    "method": "field observation"
+  },
+  "098adbc6853133f97cab5fc75d602e363ba6797fcffcd51306c05a6543ac9c60": {
+    "domain": "games",
+    "method": "unknown"
+  },
+  "09ef0e3891f0b5b8abbde10e1096b0bca591c45e254dcdba43d9b8e01e7b38f4": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "0a310740b30460f94866107da0a96363ae535170e24d89bb088f180c9b02cc82": {
+    "domain": "engineering",
+    "method": "regression"
+  },
+  "0b2ca72734d9189e64c52aab8f1d75ed13ec41ecc7d2ea3de7aa74bc90d9985c": {
+    "access": "none"
+  },
+  "0cecfaf764185694e9d2c0017b582606afe04bab78e37e0a218169faa89c9325": {
+    "domain": "earth science",
+    "method": "field observation"
+  },
+  "0d8dee3f87ad19397dc965436c8cbefdd4847ad13ba8c7ef2beca25c79e4073c": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "0df69e8f72c4c49348f71edbca65e959a89fc02e195c91f54ea41aeec3cc59d4": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "105bac891ec40248088ac869f3892d48d7a6355b8427c572981863d0e796ff03": {
+    "domain": "physics and chemistry",
+    "method": "unknown"
+  },
+  "12c9632f52c13f9e045525b09973cc77bf536d73b1685a16930e4bbe9ae22ebd": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "143be2d1902a69a02a946b467b553042beadaccf54cbf0bd35d1f6c8c6f5b702": {
+    "domain": "unknown",
+    "method": "data compilation"
+  },
+  "1485f390bd8bdca6485fae886746d5b8d352b6e3821a0f0c11f43673d2961e36": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "152b3e8132856bfab2e70341da6f83781942faf3f31c35ecd782a6c1297808c0": {
+    "domain": "earth science",
+    "method": "classification"
+  },
+  "15ec47ce1966a9296ec5c57e9598ea1861b1aacb315ec08ee6de0a3b9fad5f2a": {
+    "access": "write"
+  },
+  "17df6206092bd41db2378815451d8eb0584c66c411362d5c4fdfe43c292c9f4d": {
+    "domain": "games",
+    "method": "classification"
+  },
+  "19527273444ffc34eb99909446b1c83fbcd09ced03756b48c82b4e4449dcc1b3": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "1a5069f59e00c64f0ab0be6bbbc62471cce9baa016015dda9be6b275f30ab571": {
+    "domain": "health",
+    "method": "regression"
+  },
+  "1b0eafb088a65630a798e34d13e6299982365cf7ad09293085cbebd80747acb1": {
+    "access": "write"
+  },
+  "1b57bb696322447e8361e61a54a0b678c4cc213c600944e85f35d09506d82255": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "1bcd38245041d69414ca6eeb96a9660136c7cf040dca5a94a4949655f503f2cb": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "1c7ba81f153049cb460db95d33049cb50f0939f74f8bfb1fc79e31ec3927c0ab": {
+    "access": "none"
+  },
+  "1cbfc86ed4d37bce320cde1dfae59b2957b6051376e6e70a9d76e3eb8a0ee580": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "1cdb5caaf647683d984536bcb042ea7ee7fa1eca1a013bfd245b054b7f9f64d1": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "1cfebde8b8bcf76db34dfa685bf416111c75472097d00d46fd5586ffb439cd44": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "1d323394bba0d0c6f5169c2faeafb8e6c0c0e73961c63a717587d67dd723a241": {
+    "domain": "social science",
+    "method": "classification"
+  },
+  "1e6117a151045e0560107ce474a1b36a4a478ba5952828f0924aba2b014bdd6f": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "1e8ade1c4bf6c78e1f44b33da82cc0847739664c83a40b5ce9de0a62e54324e5": {
+    "domain": "computer science",
+    "method": "unknown"
+  },
+  "1f0592555187dc9298135d9ce35372ab273f02f74da38d58661ff07a303e0e83": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "1f4be31e61373470a8ced1cb2b946d7c47c1f0859d63c9c6d1253a1c1856982a": {
+    "domain": "astronomy",
+    "method": "regression"
+  },
+  "1ffcceaf82f0ad1377d81a23470b7bf577ebda07a60f6e6290648987f5c0cb72": {
+    "domain": "economics",
+    "method": "unknown"
+  },
+  "21032a2bba147e258059a87bff9b521d99a0483b836020a5d5df187c11b984dd": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "251e88ee986cfc089efadbbcdc0f02cbd677fdf91d69f4f889842d5e6b944702": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "25f3505a19eb264576650a69848a36e99659cc923f46cfac1288e4a868fe22d1": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "2600b20837b860b5527acd199dc5d4a1f886dd029488daad00cb633dffa1b06b": {
+    "access": "none"
+  },
+  "26fd863edc339fd134dd3f3edd4bdaf9ceae7535d029ef6378c09eab2eed0614": {
+    "access": "read"
+  },
+  "289d71bf2d50650f081439405f41795d6dd79747fd8ef8629c365e8cdb87a764": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "289e7243e4b728fc326fa28ad021c1f5ab21edc35f99c88a7925f2d5d037cee1": {
+    "domain": "engineering",
+    "method": "classification"
+  },
+  "2c9be00cea7ce27241c4ffa2da280a67034100f80ecb8a3d11551fa231e23f81": {
+    "domain": "engineering",
+    "method": "classification"
+  },
+  "2da9f2011743f81ed129cf9e215e6546340baa5ead4c35961115ae8145ee3f77": {
+    "access": "none"
+  },
+  "2fbbc00bb81bff30cb3f2135561287c5718f91a7680bf7b46fb245bd128aadab": {
+    "domain": "ecology",
+    "method": "classification"
+  },
+  "3049d3ee89d740e706fc05ddaa41be1934921e29d273a6dea69c925f95d6c68e": {
+    "access": "none"
+  },
+  "307e8cb894fb6c716c530fa73344b7ebe45c871e361c04de894cdb6d6c27dcb2": {
+    "access": "write"
+  },
+  "322158338148b865a67f365579240ad05e57f89e9fea834d467a600df445e5ba": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "324bac60eb034dd74c0e7858919667e50867df3e98227b970265504b63376b46": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "32e99b9460a1f6ee9d12170b86afcc3d9e51134e0f604e3ef682df50f2c07fad": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "334852ed3c2a94a44e89a73619330e95e2d7023d73d99f103af8688134acc9af": {
+    "domain": "astronomy",
+    "method": "classification"
+  },
+  "3497d19eaddfe94f04e5afcda66d955998e9cdff5bedd75da097c67ea83cf208": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "3650c59a5b96d6df2ff53d60616abd4008131cf34b25657a7e22d99097e88585": {
+    "domain": "social science",
+    "method": "classification"
+  },
+  "367d475940fd5413d205eabae11ff1cd90ee93b9fb73416779c6cc61a2e7c60c": {
+    "domain": "social science",
+    "method": "survey"
+  },
+  "3700cfcdd7678c2293729bb3c5d0911d33786696f4a84c7af8d0ac79919bd19d": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "3779340a22adb3c8fbda3656f05330efcb208d5514f46a528687698ebb6da083": {
+    "domain": "earth science",
+    "method": "field observation"
+  },
+  "392b27545ebd45903ad47456922c788aaf3aa0beb0718b70bf18228bbac8a6be": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "39edd6e2e1fbe734e33e19ec1690653cebec636a35f6ab594928af5b4efeb5c9": {
+    "domain": "social science",
+    "method": "unknown"
+  },
+  "3a1fae23c25444ffb0fd653d96223e80d91ce638d31217818feac6d69e381256": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "3a3fb1e217b4137d4ebc5fbe698d364888887a6f35199156a9803f0ff9a5e25b": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "3a4026896e97180f69608d3c481cd5a559cbd150c64dd2a52f2cc13f944e4805": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "3e37c80a8179eb345876065732adac690c7810ca978d34bfc7561f1bf1fc48be": {
+    "domain": "physics and chemistry",
+    "method": "classification"
+  },
+  "3f3bdcf4ed023ef3b6bb10b6e181ade06c0836435999923f1a595adc24c5645d": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "40a8d903167792cd66f333975899a7a1642f297603f5e35524ab53e2f97e8d40": {
+    "access": "write"
+  },
+  "425ef607f311b6e4a5a23540b2957ed4c92c37fcca13deb7657bd4fa66ee7af1": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "42da1f3ba69a305dfd6abfbe0c72249e353a0a60da6bf2390859924f3a4ff51e": {
+    "domain": "games",
+    "method": "unknown"
+  },
+  "43cd64b858e7e43e3038300f12970a21adbc645da32397647d6ff422e9f82ca0": {
+    "domain": "social science",
+    "method": "classification"
+  },
+  "443533cb5c514ba792edd395a63291fbb2b8512abd0924b9eff3ee76f89542b5": {
+    "access": "none"
+  },
+  "476f66e16aae5549489e3dd57f56b111414166149c787605168703375e4558b8": {
+    "domain": "business",
+    "method": "classification"
+  },
+  "495fc2faf189f83a6d2a1608fb4d9f9aacae1bd566d9d4fedfcae17c5ec842c8": {
+    "domain": "health",
+    "method": "survey"
+  },
+  "49a27552a7ba58418025c2fa9057f0925a6eb108ece6603b6ab4f1a6e0a3667b": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "4cc4579d3dabb0fd98ca6946f4b07e588d6bed5586dc3ef86da3e79f60a83a37": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "4cf22fd631b9a0aca61c5cb4f9062cc54e5756e14eb7ffb868c2bab898a101a1": {
+    "domain": "social science",
+    "method": "regression"
+  },
+  "4d1bcdf45796f1415c4e0b435203548feb2dba8f93fd4b41bb0353bd1d13ef8b": {
+    "domain": "economics",
+    "method": "unknown"
+  },
+  "4e1f5ff3cb5def5256f51dbde2b390aa343fdfddbdf764169d75bcd447e193cd": {
+    "domain": "social science",
+    "method": "survey"
+  },
+  "4e7864e7968ecdab6ce6b5a929513e98d35823bc22eb773ffb1f6c8caf23c077": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "5131f8ed0220c9c85b4ca467261ff036a358ffecaae74946e35b1d9df1657328": {
+    "domain": "health",
+    "method": "survey"
+  },
+  "52beb0dc79069dcaeef1dd4a658ce79757ad95d4267508bace273e84fdacade0": {
+    "domain": "health",
+    "method": "field observation"
+  },
+  "53b96d9aec86879ca0e4c1efe5a505db61b75e9bd6532325bd499382af1d7186": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "53c6395c654d91cdd9f34cd369f7a6a7d334d9cdd63e238a007f18aaae62062f": {
+    "domain": "transport",
+    "method": "field observation"
+  },
+  "53e1d70d77c280ceab059843b201dd33e17496826bb1c861a7d7802bf89dae39": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "5530d912de7176aa77a2f25733b9e6b716e53ab9ea7ea206f9832352ae1c8881": {
+    "domain": "business",
+    "method": "classification"
+  },
+  "56dbf25609f4469abb24bf6340a371b9bfc8d45e96a863923589406655315e60": {
+    "domain": "engineering",
+    "method": "regression"
+  },
+  "582774c47d16cf0838428245c8bf27d1a4ec6ad6085eb5bd0d103f05d61b8b15": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "5b053eafd6916c5e871cb88d60d9a7ff0b513f3ee5615299d9506ffd1a53d0b9": {
+    "domain": "games",
+    "method": "data compilation"
+  },
+  "5b30bcda49472037f61179aff327b9e7ce8fac3b239f36b1df99045674cc2e1b": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "5eeab6b6c7388b12fe2afca7af28c2b7e81130e167ab0fb3ef3ecec44f7a98d8": {
+    "access": "both"
+  },
+  "60849a21bbea516d01503dde0d819713080c5bb28626ef5c8cdcadd5df1a23bf": {
+    "domain": "computer science",
+    "method": "unknown"
+  },
+  "617ac6717a8feccfbdb22517c77102e5af52b71df7a13b9f2c1fce342bb4c554": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "61958daa28e267da53f74f559c8b2ca74ea597ad054f1f08da5e97614c6a2103": {
+    "domain": "computer science",
+    "method": "unknown"
+  },
+  "632ee9e3d19ee06a232b104845b72503c7407dc851206dfd552fcbc610546a58": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "63bbda3295046c16f2bea3c0756533304863a8a37103eb858ad471650419d4a5": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "646f51886ce44d22c6eb0a47934810e05dabb21d5559484e084ca962f0dc3646": {
+    "access": "read"
+  },
+  "6532d7a429889487e2e1308e4497a5c457618592eae68c959b8874602d0a3eea": {
+    "domain": "biology",
+    "method": "classification"
+  },
+  "66a8df4f60874822fa8d180e462056c43ca5a4a5305ee40cd0750329401d8b93": {
+    "domain": "health",
+    "method": "regression"
+  },
+  "670662c8d674081aca4335b84addf8ad9b8cfd4b603b25bee460693b2cd67953": {
+    "domain": "biology",
+    "method": "classification"
+  },
+  "67461bc122aeb7131325b8891cb14d00c9ff8fe7c44571b0692086668544f86f": {
+    "domain": "health",
+    "method": "regression"
+  },
+  "6807d367cb39014a3244622ac1e94e317808c106213da1d07e19da79f195d65f": {
+    "access": "write"
+  },
+  "69a9fba720123f5f92fe7a2c7f41e7cb9bafa567bacef32ae4f5972e26227a3a": {
+    "access": "none"
+  },
+  "6a1f144b1cfcd00ac1468c8e366da54b5bd41fe4de2cec5df343867ddd1df122": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "6aa90dd9bc092be6e2c161b8ba086e81cfdb8de628f993487595dda381ab2fd0": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "6b302b1cb49f795d63b03ec3c65d6f46643f5c12ab3551c2acb63cedf4092a6c": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "6c6cc42d4a457d1419f14172b7bd2f27ba1b1faa1dafa9372c9a05345f98075d": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "6c9dd17a3ddf5d857b9febcbaac7739bceaf4292d2cea0cfeac7a598d1cef038": {
+    "domain": "social science",
+    "method": "survey"
+  },
+  "6cb2ddaaf57f6520e3de33ab5e4fb5bcebfe697dfd7baa54324f57319767dba6": {
+    "access": "none"
+  },
+  "6e444b2aecc4c20982282598c23eda38833344678ff53c785b32c81d93b3e794": {
+    "domain": "business",
+    "method": "classification"
+  },
+  "6e6840dc1fd000b416b5ea750264eb9cf6502a3cc0c4ac9c2c08a1bee4696018": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "6f4dfecdcdfd2154bad0832ea67494ee6d09418e067cf8efe1326df87c203ef7": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "6fcf223902b100fcc4649dfe4c780ef747c08ef8c9b0bb2be21d4d96606a776e": {
+    "domain": "transport",
+    "method": "unknown"
+  },
+  "6ff1713d8f8164cc4103a5af8a2bae77db98f0a8b210cad26dd93c84c67a5c87": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "70aa54398bff7cc549bf38991208480ca1a6302f55898f34fb0962df03670ed8": {
+    "domain": "computer science",
+    "method": "simulation"
+  },
+  "7118901ea2101d6b96f30e9214bb174c9784711dd218ef89f89cf141c9ae9e39": {
+    "domain": "engineering",
+    "method": "classification"
+  },
+  "723e6a372cbb368bcc4de489e3877e1292422e4b32e787dee85f9d5d7eb0598e": {
+    "access": "both"
+  },
+  "729bc1be9ae38fb4af95aad167a34bf82959ccaf4d6cab1f6cecbb5039bf8e39": {
+    "domain": "business",
+    "method": "classification"
+  },
+  "72c931a2ae06d4f27ac1005a95d58d7b0ef10194dc7c078c39e8b1edac8f9154": {
+    "domain": "transport",
+    "method": "unknown"
+  },
+  "72dbb0486ce0a01307dc1fe814374d8c1ef10ccd72d128332fb0ef4512040c12": {
+    "domain": "economics",
+    "method": "unknown"
+  },
+  "73eccf5ff624cb913bccafb026611286ff6436ec425cbd04a349b41b8239d7ad": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "748b1e9c6f4cf4a234e1260639a961b2f6e71a620c049bde3d55238f5d42ece7": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "74badedf365b44c0fbeace6b02f76dac8bbd85a265022a965c908b6007f28e22": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "7574fbfc71337e96d6f7c889f22ced21e489926e25c7bfcaa24be1cb39887a92": {
+    "domain": "social science",
+    "method": "data compilation"
+  },
+  "7607510ae666fa557aa3a0aca40ee5d67984de652a8f342ed7db38259625154e": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "76d2334f6fcd7d4c7570a67be26a21b3915b9ec650818146e5bec2331ab864de": {
+    "domain": "biology",
+    "method": "regression"
+  },
+  "771d64515116989e60eec917ab6a9373569a11a2bdd13b8fe1e614201c6783eb": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "776e98712ead0a080f9e31b2dc0f852388dc0c0bbdddf0f9cc1c875265a3f0ac": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "7772d4215c8442a57a5e98cf1cd28052645a6afed16e30a61edf42f2f414fa64": {
+    "domain": "biology",
+    "method": "regression"
+  },
+  "786d21c85ae80f81c61c18bae45195a406b5fea103e9df7c8a545024cd3729d5": {
+    "access": "none"
+  },
+  "78b7aa7070c09f08205b8c9ff33d139c8c278fe95e3a4a26b68287b0adff0765": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "79168d2c4a0b9193facd972589c80448c40a8c42541f7705d99123aeff98ea05": {
+    "domain": "business",
+    "method": "regression"
+  },
+  "7a007b596a687911d499946b40d1f02354d5f2d654e327dbf38c25f710fab5da": {
+    "domain": "transport",
+    "method": "unknown"
+  },
+  "7cec30f0a7896c92862432077ea9c6358a2654bb7ee76562557dad2ebcfffb8e": {
+    "domain": "ecology",
+    "method": "unknown"
+  },
+  "7e6f42df181835dde38e0e18e66a9626b9552f6a037c7b33074a525108fabc5a": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "7ecdf92f0bcf987ba7a1405edca8fa4f22ceb3f7d6fbd992864f4ec6e396e2f4": {
+    "domain": "unknown",
+    "method": "unknown"
+  },
+  "7eeb5b30590d59069a44a253def20b03fbfeba3245ef596cdb78937a2b29066c": {
+    "domain": "health",
+    "method": "survey"
+  },
+  "814d59297d1c2de3cd0b103644e0002c077d80dc960aa260017372b691844eed": {
+    "domain": "social science",
+    "method": "data compilation"
+  },
+  "823617c8f8e6d471c3a1cf4477ecd6b9cf45ba54b27b404177db20ee513d7ebe": {
+    "domain": "social science",
+    "method": "classification"
+  },
+  "832be8862a3a219e44f6b04745f767b6c29a65e759ccae23147fd4672e60df3d": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "833c2a04e5eb034be52e0b1e08a4eed950acf33bef908828267b388886c3c792": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "839df1b80d6dc732ab2f0bb39c3803f35e872a7dc40bf22c1052161c2bfefcec": {
+    "domain": "social science",
+    "method": "data compilation"
+  },
+  "84302a5a66cc75cf8972d403e5dc476a0a07b1b7302072e60cc4eee3cf4766ce": {
+    "access": "none"
+  },
+  "846fcd3eaa213099c8715639f7a038b14eacd7c927a434dcb006dc63da8173d7": {
+    "domain": "earth science",
+    "method": "classification"
+  },
+  "8487bad93d5ed5cf0981ac5007b3621706ba04996975f598d7ced3bd4bd48f69": {
+    "domain": "business",
+    "method": "classification"
+  },
+  "850c46d2e6b38f860a500c627b73f69a237123fd9cb31120f44569fe13ff99c1": {
+    "access": "read"
+  },
+  "8588fb6f34a00095903b12d94315dfa1ce6ac0f04b717754d48100d7f8fa3846": {
+    "domain": "social science",
+    "method": "unknown"
+  },
+  "874982eae310cb77c6589f07b06374e8257c1aa8258e2e844372d613c147f9c1": {
+    "domain": "physics and chemistry",
+    "method": "classification"
+  },
+  "8760f751f65e71bb05360a8d819374ff5a707c0bb1d8a38e190b85e06bb9df4f": {
+    "access": "none"
+  },
+  "8b8c3970620f00ec935b4ad8c31097c4012922eb97e2e2ca125561291f94a49d": {
+    "domain": "health",
+    "method": "survey"
+  },
+  "8ce01f9f49ccc044943619b9df00c920f1d640657eda1170735b8a907699c128": {
+    "domain": "games",
+    "method": "unknown"
+  },
+  "8cefe66392d7b9c153e2719eb969244fb49e24978f62710abfbacba9f4153547": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "8cfc07b7734c6d06eba145728482b7b7b4eae4babe98f029295f0fff201519e0": {
+    "domain": "social science",
+    "method": "unknown"
+  },
+  "8d5f6f889e69a6894f35ab0cd795d1d6364dce5ac6d32a2610066fb9305465cd": {
+    "domain": "social science",
+    "method": "unknown"
+  },
+  "8dc1cd4faf3960c98f8ea29c3ed8375248c4cfa5f94b57e3189c91bb547e4cad": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "8f6e445d7a2847c8395a77ff1f638c8bac13025afc8150a016e5e505b2368861": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "9146cd705a7ddb4e0afea756df08306845e1452480aa6c1dec86ba141517ce69": {
+    "access": "none"
+  },
+  "9193703499844290985d0c4e1fbeb5af847c0f123667f730914a6f5739862b89": {
+    "domain": "ecology",
+    "method": "field observation"
+  },
+  "92492ded64e01f79415b89169fc259883a92c8660d67cfd175f4c78eb65ff02e": {
+    "access": "none"
+  },
+  "93a60fa62b7f561d57898727c6de0a2122ea19912dd20eb54e7520ee13759084": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "9419c38319e2d21a8d1517dc81a18f14dd6f4cd747da03827c68100c5593a082": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "94b5094d878397b679e839953b2b4465d96b14d892ebd647e6729fe877c88728": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "9555587991543cf56a80e6ec0aa5a1f0b84e8439256161e6f3fcc1e4b724daa6": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "973f634515ade0659923bcfabfdaf4cfd488e57891cd1bf1be4bb21ebd0a57a4": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "97a02f3889715b79bde49aac0904fa79bd15131b4654b4d212a4349a251e19c2": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "99c51aaa467dffc90d994181d8f0534d81d8a64b15a337eb89adfefc6239320d": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "9ad83589f33c7c3eb8210a45c4e2789b72a75bf76573a1afaaac7317440fcb0d": {
+    "domain": "biology",
+    "method": "classification"
+  },
+  "9b2c1f619255d91ab040de3617d936a9721b5fcef3b776aa7ea83f04e5ea4e31": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "9e93556364768737d7478cecdd64344aa6fac4c054f95f2ae122f27a9525f713": {
+    "domain": "social science",
+    "method": "unknown"
+  },
+  "9e9789a502c0094afec033198a4dc0dc2474754277c1f715e2b4eb2aed6ff7f5": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "9f3e523a612e19dcf1e48f0920e91882b6f8a06acc4f95464a5c60948712106a": {
+    "domain": "social science",
+    "method": "data compilation"
+  },
+  "a1d84a306c7aceb7f35adbdb597e0d4ef80492058fd0839b2c26c79a8121595e": {
+    "domain": "engineering",
+    "method": "simulation"
+  },
+  "a266d70e905e90a4821ca0f615cedb6330e301e79a8407ca36592013d8fdd7f1": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "a2945ed5eeb9797182a8f22d27a5e64be3db0b448c9f3775baef0e461c01f631": {
+    "domain": "earth science",
+    "method": "classification"
+  },
+  "a2979334fe7e3e0671ca01a5aff08e61119fbc4af71cb9a255a1a2450e4b4d36": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "a3862c27b3693d59acd6e93dd8ac4aaea30391ffbf83a8b0db497b71b0103794": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "a5a11c2471438247999245b3318bd9bf9a52d95ac986136075d62fc776c8df9c": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "a5fbf5f1b839800d798fe3a5c751a6c253d80b74cefd31c6e3532e0a0b12910b": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "a5fd33d2b97643a7becc058b13273b4a2846eeeaccc700e2ecd8e88058623bd6": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "a78c0ef5c61b7ae5be2a6ae9d64a7a9ffaa42807bd2573811b75a5661a84da4e": {
+    "domain": "business",
+    "method": "regression"
+  },
+  "a8ced9c6fff92922e2dd4480380d34e71d763362c22b62c685b1547f96eabc02": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "ab3183759a7123f27ed84e1bfe4f9244c9575ac5c00c796f4014b1ae86c591cb": {
+    "access": "read"
+  },
+  "ae05645030e1a558595e823e467e123c1477ba824ee2605299cda766815de349": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "b33a1034b4b795c271e4276eef4e75115012f53cc971e2f540a5fa51e4cb654c": {
+    "access": "write"
+  },
+  "b47078e8fc25ef4835dd3fa8e498d11c20878f93133b2c81aec58008895ed7d4": {
+    "domain": "engineering",
+    "method": "simulation"
+  },
+  "b4fdf02286c274aeea2a85c69b86ba9213e93e909a4ff7955b31e34702c09a96": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "b83d4fef14d5f568bd1767e4a67f1bd92e7316f812e7c20adf20a8c1123fa286": {
+    "domain": "social science",
+    "method": "survey"
+  },
+  "b910e8fcadb7f06717a4989836c9be1c7d20646339fa89ea9989f9216edfc420": {
+    "domain": "engineering",
+    "method": "classification"
+  },
+  "ba9ebb498fba4f6cb1663a7b356f0b68c6daa5569ea9dd0d2c4cd726692fd107": {
+    "domain": "social science",
+    "method": "regression"
+  },
+  "bb98bbf6125c886a4016793c6a1a3ccafa2e718d9500644024ec709849c8d4cf": {
+    "domain": "astronomy",
+    "method": "unknown"
+  },
+  "bbcdbf82a886095f72044d968b95faedc137a5fab09eda0ff798c1252b2b7c0d": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "bd540541565940ab484cd1d9a8ea6d28c2ee18133729a872ce30b65cee995e03": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "bda209bbf509a8aa9998ca153e6e94c1334c2167a61c70acfc0a512b69341d03": {
+    "access": "none"
+  },
+  "be1524ec04518d0682b556882937dd0fc5948692a2eab9f4793021db7df8d0a2": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "bec3a106b1d37d6fc3627aa3a3b60ef33d2ae09f39578a1096c6454af3656bca": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "bfa2549dd6b4b87a15a9f51295d026a12e422885d8c134b6263a6a99b6cbccaf": {
+    "access": "write"
+  },
+  "bfa33c16229982fa851e7b4f2377b0833bffa5b9f730a4742727dda39eedf0fb": {
+    "access": "read"
+  },
+  "c0eaf56715c57e3e2600c15529bb483d30856b17a4470d922e8ac199ce4ac922": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "c12b2de1ed1803b8e5cd0bca8c5e16fa3f50970e22d23e06a011b7f0ed36d1bd": {
+    "domain": "engineering",
+    "method": "regression"
+  },
+  "c255a112c1f940584e3aae223b00d5c9e6268fb63491abd930d523e610324a73": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "c256b75078614f25e0a9d71706695771b3e3d0a50fd401c082409e82f16382dd": {
+    "domain": "social science",
+    "method": "unknown"
+  },
+  "c300adf7f67825c0a563dc0a32ebb2f4c9d9c6f8a192b031e12e8dfa2fc2023a": {
+    "access": "read"
+  },
+  "c3d3e75617e5dc64fb4fb221036088fac02805047fbe3597d6d4e29334a875a9": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "c426b9e7171d31d061920e496dc0d599b2dfbd2ba913657a500c76ebaefc942c": {
+    "domain": "engineering",
+    "method": "classification"
+  },
+  "c4efe00f2f32025ef8513f1c8d96bd92b78d30e1e3bc84dc41c9271b10ab9b99": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "c5a3071a0ea264905e4aba7c28a89821c85f09375aab226a12dccf4f66406579": {
+    "domain": "ecology",
+    "method": "regression"
+  },
+  "c7156af6b35f60bd9d7c5110e6d2a0145d3f3a436b7b418d3789aee04c42c1a7": {
+    "domain": "biology",
+    "method": "classification"
+  },
+  "c72801bcbff36ba537469d31d10fd226208cad2a18b6da7c4b339be6014f7ed2": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "c840cf5aeade0f65b0854a2a1d332db246721b454124b195a9761f321704c4b6": {
+    "domain": "social science",
+    "method": "classification"
+  },
+  "c8fb8433cd2a2bb57d6570a4a2104b3e4ef8ec88c4cf308ab78235863e7892b5": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "cd09dec40e3d8b5f28caea234913071507a846df63acb626527c871cbad10357": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "cda626b6f4852ceb57a4de2b9d42ccd2fdd9a99ed7685bdf3f69ac6016eb223e": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "cedda056023af9c633e8b5aa1b21d1491e8e77253008e78e67f3f4bb00b3dd55": {
+    "domain": "earth science",
+    "method": "field observation"
+  },
+  "cf3cb281efddf8b92035e0e85e4ffbd4c3e85dc20ff29c715729e20d1c1b73e7": {
+    "domain": "engineering",
+    "method": "unknown"
+  },
+  "cf3ce4a0519fb96b44902010192ed3cac675dbbc980513ec6c507a08fd3c4071": {
+    "domain": "earth science",
+    "method": "field observation"
+  },
+  "cf6b371bd5af224a17b4d137f3cdd5ff17a4e45f19ac9e69a649d685e300db4c": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "d1451e17d11bcb3964142680d69f7469557cd83778865ab03bd6cbe447b5359c": {
+    "domain": "business",
+    "method": "classification"
+  },
+  "d391e07615bccec660587387d2563e61030e60d01da28b65581c1efa43a615d1": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "d3b79b9adc2be787cdfa9d350758f064a3c851304683f00ee0c523a5d67c95b4": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "d5a1e724ad06f85a43976713ad7c6cf26033d8372e85d24ac168059459634e3a": {
+    "domain": "physics and chemistry",
+    "method": "regression"
+  },
+  "d5aaa06998046500afe403b7829c5e64f9428cf201d67295bdbc17ba504b9ea1": {
+    "domain": "business",
+    "method": "classification"
+  },
+  "d874d7d4c5edda4397c9439fbb0f99d741c95e2ad7e8d5085b813de4d2749296": {
+    "domain": "games",
+    "method": "unknown"
+  },
+  "dad384bfccf8a867b867b2a52474e2bf77082e98a8ee88ec17eba52e38ee93a9": {
+    "domain": "physics and chemistry",
+    "method": "classification"
+  },
+  "de5f3056f49215aedc7fd908ccdf74f8de25745b561ad9ae061626034250c4c6": {
+    "access": "none"
+  },
+  "e0b9058977a2f12a46e6c509321d96a1816976a602907065e2b4e61f4f19adaa": {
+    "access": "none"
+  },
+  "e0d9e3e2ce2786a647320f07a1ad801ef4026b725f15c284bca55b3f711bca01": {
+    "access": "read"
+  },
+  "e0e78e0f20b376f6ab0f38ae9a4dce99b991d396d88fbbb9722571c174df56cc": {
+    "domain": "earth science",
+    "method": "index calculation"
+  },
+  "e12b3238a90c147cfd9184d136fb8ad4fa4874621e3c13e5db9eaf7cc7916ef8": {
+    "domain": "astronomy",
+    "method": "simulation"
+  },
+  "e161e24a72166b87055e52a928bb46938734179a223ab9d5b3197f89e1882922": {
+    "domain": "health",
+    "method": "regression"
+  },
+  "e2a125d33e93060b53e05a17e4b6d8fc200ded5893d94994b45ce72c1f8af5a6": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "e666dfa986428839daa3647afcb4c8830ac4ffa9b678fcdcbe140ef8d14ec7ea": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "e6b63dabbe3396386eeb46b2aee5836174ced924923e7d1c0ff224ece0f5a3ec": {
+    "domain": "computer science",
+    "method": "classification"
+  },
+  "e74a7c58dc0a86cfd6c822525bfc66d72eed765d6cd18b969955919d28114d22": {
+    "domain": "physics and chemistry",
+    "method": "unknown"
+  },
+  "e770a78f1cc42745de634478c9a7ee4058eeca639986234824c0c2816b401d4d": {
+    "access": "read"
+  },
+  "e90bf38785c04dd74af2ab0a8d9dafb36873c08f33054ce9368a1f29f19437d6": {
+    "domain": "physics and chemistry",
+    "method": "classification"
+  },
+  "eb568e7c46530cb165dcfcb0597acbe6fe5601f4ea9264c8f88f4106b502dcf1": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "eb92d407af04f76143539cdb9855350a8a07b90f7bc3d8c2a95ef179fcd932a2": {
+    "domain": "economics",
+    "method": "regression"
+  },
+  "ed41412c0cc42902548fad276e43593eeae7b2cddb0e6632e8744a9e951f2030": {
+    "domain": "games",
+    "method": "classification"
+  },
+  "efe024c9e3d5308382f90247cf0c89facd71f691bff90607647f215453b6225b": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "f008adcbb2642ac93d18f305c6eaad3ad47c743e6b2a998cad130212ed461d32": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "f0ecc5f94c2bb84b9fd98c8020f252017931843466eef2023f530f051b397f7c": {
+    "domain": "health",
+    "method": "regression"
+  },
+  "f181b85295f720b9e6983598d417f224935aca07643e362a58c01618eb356172": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "f19544e7fd75ef13f018fe09796461d864435dee32b61530810c12f97fe60cda": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "f2d40bcf725ec4ce08063d08b6684b08223df82370f091c3d86e8b4242d8ea38": {
+    "domain": "biology",
+    "method": "regression"
+  },
+  "f2edf581a16e965045eb750f9da495c07a44685fd042dc3471cc75a4a03e2867": {
+    "domain": "economics",
+    "method": "survey"
+  },
+  "f31578b982ab6455d01d1319d22a3ad828d2993d34224e43102c33b8a72de532": {
+    "access": "none"
+  },
+  "f352c959103aaa05125cd9131bb76f4dcd1e1a34d71bbef5594c78fc41e91675": {
+    "access": "write"
+  },
+  "f3e84110624b8c4315f937db208c9b5c42888f46e3847fdcc6bcdda0cc5840b7": {
+    "domain": "social science",
+    "method": "classification"
+  },
+  "f46c941db6a81a76e621c3ab01236a6a30251e49bbda4e0ded27fd891550f3c7": {
+    "domain": "business",
+    "method": "unknown"
+  },
+  "f6894207b54cc4935d04ec7e9a2eed22f750bff05e0203f2b8d81d6b6a44537d": {
+    "domain": "engineering",
+    "method": "regression"
+  },
+  "f6dded01737ba37a8ff5206e7afd70e67b043242ff004f3e160ddb96d90bbb0c": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "f6e19fe7564214ee8a3525c8e7e6ba4675f01938b55931b9b410322e48ed1dea": {
+    "domain": "economics",
+    "method": "index calculation"
+  },
+  "f866d45a1e939aea1ac036158f6f89e649a9416033f07638f4eba3fa44004bd4": {
+    "domain": "health",
+    "method": "unknown"
+  },
+  "f9a5852dab34e6c7dfffba41a456c33ee89e21098a8b6c27e1f731140083a150": {
+    "domain": "business",
+    "method": "classification"
+  },
+  "fa4cacb6583cd4112592b327e4e5279a973597d009ad8cf870fab12462440f77": {
+    "domain": "economics",
+    "method": "regression"
+  },
+  "fc7a4735b9d2fb968c1e026b90b856153673d689010681af3ec0fcd1e4e00e84": {
+    "domain": "health",
+    "method": "classification"
+  },
+  "fd84245f2b51062c9897d96cc122555e380ce289f0e7cf83b89bdeb867d001fe": {
+    "domain": "biology",
+    "method": "unknown"
+  },
+  "fe100510a21b317f8b20a81b5c7d36ee08ff2514aba0dc60345cc620d2c22310": {
+    "domain": "engineering",
+    "method": "regression"
+  }
+}

@@ -9,6 +9,8 @@ Run these modules from the repository root in a source checkout. The wheel conta
 | Score and compare | [evaluation](evaluation/) | [Workflow assessment](results/assessment/), [whole projects](results/whole/) and [science pilot](results/science/) |
 | Rebuild reports | [reports](reports/) | [Results](results/) and [article report](data/articles/Evidence-benchmark-0.18.html) |
 
+See the [local Qwen and ChatGPT pilot](results/cloud-pilot/) for paired metadata scores, limitations and the offline scoring script.
+
 ## Rebuild reports offline
 
 These commands overwrite the corresponding reports in the checkout. Use a disposable checkout to compare them with archived results.
