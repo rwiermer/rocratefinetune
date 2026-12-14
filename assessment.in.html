@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Crate Studio | Reproducibility benchmark</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6fa;color:#192239;font:15px/1.55 system-ui,sans-serif}main,header>div{max-width:1120px;padding:24px;margin:auto}header{background:#191c38;color:#fff;padding:22px 0 52px}header b{font-size:12px;letter-spacing:2px;color:#b9b3ff}h1{font-size:clamp(28px,4vw,46px);line-height:1.12;letter-spacing:-1.6px;margin:12px 0}header p{max-width:820px;color:#d5daf5}h2{font-size:23px;margin:0 0 6px;letter-spacing:-.6px}p{margin:5px 0 16px;color:#52617d}section,.tile{padding:24px;border:1px solid #dfe4ef;border-radius:14px;background:white;margin-bottom:18px}#tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-67px}.tile{font-size:13px;font-weight:600;color:#596383}.tile strong{display:block;color:#222746;font-size:32px;letter-spacing:-1px}.tile:nth-child(2) strong{color:#6948d1}small{color:#66728f;font-size:13px;font-weight:400}.line{display:grid;grid-template-columns:1.25fr 1fr 70px;gap:14px;align-items:center;padding:8px 0;border-top:1px solid #eef0f5;font-size:14px}.line span:last-child{text-align:right;font-variant-numeric:tabular-nums}.track{background:#f7d8c6;height:11px;border-radius:4px;overflow:hidden}.track i{display:block;height:100%;background:#167f79}.key{color:#167f79;font-weight:600}.miss{color:#a44920;font-weight:600}select,input{font:inherit;padding:8px;max-width:100%;background:white;border:1px solid #ced5e6;border-radius:7px;color:inherit;margin:5px}table{border-collapse:collapse;font-size:14px;width:100%;white-space:nowrap}td,th{padding:9px;border-bottom:1px solid #e6eaf1;text-align:right}td:first-child,th:first-child{text-align:left}th{position:sticky;top:0;background:#eef0fa}a{color:#5233bb}.scroll{overflow:auto;max-height:490px}footer{padding:8px 0 24px;color:#64718b}button{border:none;background:#efedff;color:#5233bb;border-radius:6px;padding:7px 10px;cursor:pointer}details{margin-top:16px}summary{cursor:pointer;color:#5432b8}.note{border-left:4px solid #6850cd;padding:10px 16px;background:#f6f5ff;margin:14px 0} @media(max-width:720px){#tiles{grid-template-columns:repeat(2,1fr);gap:6px}.tile,section,main{padding:14px}.tile strong{font-size:25px}.line{grid-template-columns:2fr 1fr 52px;gap:5px;font-size:12px}section{margin-bottom:10px}}
+</style>
+<header><div><b>CRATE STUDIO &nbsp; / &nbsp; EVALUATOR 0.15.0</b><h1>Which defects trigger an alert?</h1><p>50 public projects · 9,607 files · 16 controlled defects per project. Compare the original benchmark with the new workflow checks. A separate experiment uses different Python and R workflows in 12 additional repositories.</p></div></header>
+<main><div id="tiles"></div>
+<section><h2>What changed since v0.14?</h2><p id="change"></p><div class="scroll"><table><thead><tr><th>Previously missed defects</th><th>v0.14</th><th>v0.15</th><th>Pairs</th></tr></thead><tbody id="history"></tbody></table></div><div class="note">The original challenges informed development. Their scores measure regressions on known cases. They cannot estimate performance on unlabelled research.</div></section>
+<section><h2>Detection by defect</h2><p>Each row compares a defective copy with a matched control. Only a new Gap or output mismatch counts as detection here. Review requires human judgment.</p>
+<label>Project group <select id="group"><option value="">All 50 projects</option><option value="research">Research · 10</option><option value="holdout">Holdout · 30</option><option value="public">Public · 10</option></select></label>
+<p><span class="key">■ New alert</span> &nbsp; <span class="miss">■ No new alert</span></p>
+<div id="bars"></div><details><summary>How to read the results</summary><p>For primary cases, every control was clear on its targeted check. Precision is the share of alerts on defective copies among all alerts. Recall is the share of defective copies flagged. These are balanced, paired trials. Repeated controls and a shared synthetic workflow make these trials dependent. Results describe this challenge set only.</p></details></section>
+<section><h2>What happens when the guide is renamed?</h2><p>All 50 projects, six documentation cases each. Only the probe guide’s filename changes. The two alternative names add 600 pairs outside the primary scores.</p>
+<div class="scroll"><table><thead><tr><th>Guide</th><th>Control alerts</th><th>Defect alerts</th><th>New alerts</th><th>Pairs</th></tr></thead><tbody id="sens"></tbody></table></div>
+<div class="note">With HOWTO.md the previous version raised 248 control alerts and detected no new defects. The new checks look for evidence across supported documentation formats.</div>
+<p>Dependency evidence in parent directories can still mask an omission in a nested workflow.</p></section>
+<section id="transfer"><h2>Additional repositories · separate experiment</h2><p>12 repositories outside the primary benchmark. Six controlled changes per language in a new maximum calculation. No research code was run. The first pass prompted a subsequent fix for R Markdown commands in real documentation. The paired outcomes stayed unchanged.</p>
+<div class="scroll"><table><thead><tr><th>Workflow</th><th>Defects caught</th><th>Missed</th><th>Control alerts</th><th>Pairs</th></tr></thead><tbody id="additional"></tbody></table></div><p id="misses"></p></section>
+<section><h2>Inspect the paired evidence</h2><p>Choose a defect to compare the original detector responses. Repository links open the pinned source revision. The benchmark adds its own synthetic probes to copies only.</p>
+<select aria-label="Defect" id="case"></select><select id="guide" aria-label="Guide"><option>README.md</option><option>REPRODUCE.md</option><option>HOWTO.md</option></select>
+<input id="search" aria-label="Filter by project" placeholder="Find a project">
+<p id="n"></p><div class="scroll"><table><thead><tr><th>Project</th><th>Group</th><th>Files</th><th>Control</th><th>Defect</th><th>New alert</th></tr></thead><tbody id="pairs"></tbody></table></div></section>
+<section><h2>What the unmodified benchmark crates showed</h2><p>The 50 rebuilt crates all matched previously recorded hashes. All used placeholder license and publication date values for packaging, and two also used a placeholder description. All passed the internal integrity check. None contained a recorded execution. These are properties of generated benchmark crates, not judgments about the source research.</p>
+<div id="baseline"></div><p>Baseline signals lack independent ground truth. They are excluded from precision and recall calculations except as controls for specific manipulations. The checks never executed research code.</p></section>
+<footer>Crateprep computational profile v2 · Deterministic offline benchmark · See BENCHMARK.md for the experimental design.</footer></main>
+<script>
+const [data,base,rows,extra,old,transfer,other]=/*DATA*/;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const pct=(x,y)=>y?(100*x/y).toFixed(1)+'%':'—';
+const sum=(rs,k)=>rs.reduce((a,r)=>a+Number(r[k]),0);
+$('change').textContent='Across all 50 projects, targeted alerts rose from '+old.primary.tp+' to '+data.primary.tp+' out of 800 defective copies. Counts below show new alerts against matched controls.';
+$('history').innerHTML=old.by_case.filter(c=>c.fn).map(c=>'<tr><td>'+esc(c.description)+'</td><td>'+c.new_alerts+'</td><td>'+data.by_case.find(x=>x.case===c.case).new_alerts+'</td><td>'+c.pairs+'</td></tr>').join('');
+if(transfer){
+$('additional').innerHTML=Object.entries(transfer).map(([k,v])=>'<tr><td>'+esc(k)+'</td><td>'+v.tp+'</td><td>'+v.fn+'</td><td>'+v.fp+'</td><td>'+v.pairs+'</td></tr>').join('');
+$('misses').textContent='No new alert for '+other.filter(x=>x.new_alarm==='0').map(x=>x.repo+' · '+x.lang+' · '+x.case).join(', ');
+}else $('transfer').hidden=true;
+const names=data.by_case.map(c=>c.description);
+$('case').innerHTML=data.by_case.map((c,i)=>'<option value="'+c.case+'">'+esc(names[i])+'</option>').join('');
+function render(){
+ const rs=rows.filter(r=>!$('group').value||$('group').value===r.group),n=rs.length,t=sum(rs,'tp'),f=sum(rs,'fp');
+ $('tiles').innerHTML=[['Defects detected',t+' / '+n,'Targeted alerts'],['Recall',pct(t,n),n-t+' missed defects'],['Precision',pct(t,t+f),'Balanced primary set'],['Control alerts',f+' / '+n,'Matched comparisons']].map(([a,b,c])=>'<div class="tile">'+a+'<strong>'+b+'</strong><small>'+c+'</small></div>').join('');
+ $('bars').innerHTML=data.by_case.map(c=>{const rr=rs.filter(r=>r.case===c.case),h=sum(rr,'new_alarm');return '<div class="line"><span>'+esc(c.description)+'</span><div class="track"><i style="width:'+pct(h,rr.length)+'"></i></div><span>'+h+' / '+rr.length+'</span></div>'}).join('');
+}
+function table(){
+ const key=$('case').value,doc=extra.some(r=>r.case===key);
+ $('guide').disabled=!doc;if(!doc)$('guide').selectedIndex=0;
+ const set=(doc&&$('guide').selectedIndex?extra:rows).filter(r=>r.case===key&&(!doc||r.guide===$('guide').value)&&r.project.toLowerCase().includes($('search').value.toLowerCase()));
+ $('n').textContent=set.length+' projects · '+sum(set,'new_alarm')+' new alerts';
+ $('pairs').innerHTML=set.map(r=>{const b=base.find(b=>b.project===r.project);return '<tr><td><a href="'+esc(b.url)+'" target="_blank" rel="noopener">'+esc(b.project)+'</a></td><td>'+b.group+'</td><td>'+b.files+'</td><td>'+r.before+'</td><td>'+r.after+'</td><td>'+(+r.new_alarm?'<span class="key">Yes</span>':'<span class="miss">No</span>')+'</td></tr>'}).join('')
+}
+$('sens').innerHTML=data.documentation_only.map(x=>'<tr><td>'+x.guide+'</td><td>'+x.fp+'</td><td>'+x.tp+'</td><td>'+x.new_alerts+'</td><td>'+x.pairs+'</td></tr>').join('');
+$('baseline').innerHTML=['command','environment','verification'].map((k,i)=>'<p><b>'+['Run instructions','Runtime and dependencies','Acceptance criteria'][i]+'</b> · '+base.filter(b=>b[k]==='gap').length+' of 50 flagged as gaps</p>').join('');
+$('group').onchange=render;$('search').oninput=$('guide').onchange=$('case').onchange=table;render();table();
+</script></html>

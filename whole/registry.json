@@ -1,0 +1,1271 @@
+{
+  "10.1002/ece3.8089": {
+    "doi": "10.1002/ece3.8089",
+    "provider": "crossref",
+    "title": "Depth diversity gradients of macrophytes: Shape, drivers, and recent shifts",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Anne Lewerentz",
+        "@id": "https://orcid.org/0000-0002-8194-2686"
+      },
+      {
+        "@type": "Person",
+        "name": "Markus Hoffmann",
+        "@id": "https://orcid.org/0000-0003-2470-1824"
+      },
+      {
+        "@type": "Person",
+        "name": "Juliano Sarmento Cabral",
+        "@id": "https://orcid.org/0000-0002-0116-220X"
+      }
+    ],
+    "sha256": "b2d16504b824cc7cdff44372b394e6e7af7076cd7f929edbc55077b72115ffed"
+  },
+  "10.1029/2019jd032361": {
+    "doi": "10.1029/2019jd032361",
+    "provider": "crossref",
+    "title": "An Updated Assessment of Near‐Surface Temperature Change From 1850: The HadCRUT5 Data Set",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "C. P. Morice",
+        "@id": "https://orcid.org/0000-0002-5656-1021"
+      },
+      {
+        "@type": "Person",
+        "name": "J. J. Kennedy",
+        "@id": "https://orcid.org/0000-0002-6841-7289"
+      },
+      {
+        "@type": "Person",
+        "name": "N. A. Rayner",
+        "@id": "https://orcid.org/0000-0002-8334-5519"
+      },
+      {
+        "@type": "Person",
+        "name": "J. P. Winn",
+        "@id": "https://orcid.org/0000-0002-8011-597X"
+      },
+      {
+        "@type": "Person",
+        "name": "E. Hogan"
+      },
+      {
+        "@type": "Person",
+        "name": "R. E. Killick",
+        "@id": "https://orcid.org/0000-0001-5335-4097"
+      },
+      {
+        "@type": "Person",
+        "name": "R. J. H. Dunn",
+        "@id": "https://orcid.org/0000-0003-2469-5989"
+      },
+      {
+        "@type": "Person",
+        "name": "T. J. Osborn",
+        "@id": "https://orcid.org/0000-0001-8425-6799"
+      },
+      {
+        "@type": "Person",
+        "name": "P. D. Jones",
+        "@id": "https://orcid.org/0000-0001-5032-5493"
+      },
+      {
+        "@type": "Person",
+        "name": "I. R. Simpson",
+        "@id": "https://orcid.org/0000-0002-0325-2663"
+      }
+    ],
+    "sha256": "e6d02512937b7ca13bafa7d28b27a9a35110e06f509234dda93abfbb3b1ccd85"
+  },
+  "10.1029/2023jd040179": {
+    "doi": "10.1029/2023jd040179",
+    "provider": "crossref",
+    "title": "A NASA GISTEMPv4 Observational Uncertainty Ensemble",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Nathan Lenssen",
+        "@id": "https://orcid.org/0000-0002-6601-4187"
+      },
+      {
+        "@type": "Person",
+        "name": "Gavin A. Schmidt",
+        "@id": "https://orcid.org/0000-0002-2258-0486"
+      },
+      {
+        "@type": "Person",
+        "name": "Michael Hendrickson"
+      },
+      {
+        "@type": "Person",
+        "name": "Peter Jacobs",
+        "@id": "https://orcid.org/0000-0002-6951-7126"
+      },
+      {
+        "@type": "Person",
+        "name": "Matthew J. Menne",
+        "@id": "https://orcid.org/0000-0001-9725-248X"
+      },
+      {
+        "@type": "Person",
+        "name": "Reto Ruedy",
+        "@id": "https://orcid.org/0000-0002-1270-1088"
+      }
+    ],
+    "sha256": "b1148561478c3be4ebedfd018935652b0d60813ebc1787780fb5a85762e6362d"
+  },
+  "10.1051/0004-6361/201833701": {
+    "doi": "10.1051/0004-6361/201833701",
+    "provider": "crossref",
+    "title": "Spectral modeling of type II supernovae",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "C. Vogl",
+        "@id": "https://orcid.org/0000-0002-7941-5692"
+      },
+      {
+        "@type": "Person",
+        "name": "S. A. Sim"
+      },
+      {
+        "@type": "Person",
+        "name": "U. M. Noebauer"
+      },
+      {
+        "@type": "Person",
+        "name": "W. E. Kerzendorf",
+        "@id": "https://orcid.org/0000-0002-0479-7235"
+      },
+      {
+        "@type": "Person",
+        "name": "W. Hillebrandt"
+      }
+    ],
+    "sha256": "4652ab91950311dbec4cbe4e3fd0a900110196ea75e194a6c56dba593a92f543"
+  },
+  "10.1093/mnras/stu055": {
+    "doi": "10.1093/mnras/stu055",
+    "provider": "crossref",
+    "title": "A spectral synthesis code for rapid modelling of supernovae",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "W. E. Kerzendorf"
+      },
+      {
+        "@type": "Person",
+        "name": "S. A. Sim"
+      }
+    ],
+    "sha256": "1408eb603c9d6f2cf75da6d339131ffb29a932c36e31e991130d7eaae55e3f52"
+  },
+  "10.1101/2020.01.22.915314": {
+    "doi": "10.1101/2020.01.22.915314",
+    "provider": "crossref",
+    "title": "Using visual encounter data to improve capture-recapture abundance estimates",
+    "kind": "posted-content",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Maxwell B. Joseph",
+        "@id": "https://orcid.org/0000-0002-7745-9990"
+      },
+      {
+        "@type": "Person",
+        "name": "Roland A. Knapp",
+        "@id": "https://orcid.org/0000-0002-1954-2745"
+      }
+    ],
+    "sha256": "66db26ae9f60b7e6438970ec9fb30f76cd92cc3c1f0158e1a709f758900b3bd0"
+  },
+  "10.1101/332783": {
+    "doi": "10.1101/332783",
+    "provider": "crossref",
+    "title": "The Portal Project: a long-term study of a Chihuahuan desert ecosystem",
+    "kind": "posted-content",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "S. K. Morgan Ernest",
+        "@id": "https://orcid.org/0000-0002-6026-8530"
+      },
+      {
+        "@type": "Person",
+        "name": "Glenda M. Yenni",
+        "@id": "https://orcid.org/0000-0001-6969-1848"
+      },
+      {
+        "@type": "Person",
+        "name": "Ginger Allington",
+        "@id": "https://orcid.org/0000-0003-0446-0576"
+      },
+      {
+        "@type": "Person",
+        "name": "Ellen K. Bledsoe",
+        "@id": "https://orcid.org/0000-0002-3629-7235"
+      },
+      {
+        "@type": "Person",
+        "name": "Erica M. Christensen",
+        "@id": "https://orcid.org/0000-0002-5635-2502"
+      },
+      {
+        "@type": "Person",
+        "name": "Renata M. Diaz",
+        "@id": "https://orcid.org/0000-0003-0803-4734"
+      },
+      {
+        "@type": "Person",
+        "name": "Patricia Dumandan",
+        "@id": "https://orcid.org/0000-0003-3360-1534"
+      },
+      {
+        "@type": "Person",
+        "name": "Keith Geluso"
+      },
+      {
+        "@type": "Person",
+        "name": "Jacob R. Goheen",
+        "@id": "https://orcid.org/0000-0001-6609-0692"
+      },
+      {
+        "@type": "Person",
+        "name": "Qinfeng Guo",
+        "@id": "https://orcid.org/0000-0002-4375-4916"
+      },
+      {
+        "@type": "Person",
+        "name": "Edward Heske"
+      },
+      {
+        "@type": "Person",
+        "name": "Douglas Kelt"
+      },
+      {
+        "@type": "Person",
+        "name": "Samantha Lamb"
+      },
+      {
+        "@type": "Person",
+        "name": "Joan M. Meiners",
+        "@id": "https://orcid.org/0000-0001-9369-9313"
+      },
+      {
+        "@type": "Person",
+        "name": "Jim Munger"
+      },
+      {
+        "@type": "Person",
+        "name": "Raven Padgett"
+      },
+      {
+        "@type": "Person",
+        "name": "Carla Restrepo",
+        "@id": "https://orcid.org/0000-0002-1656-7816"
+      },
+      {
+        "@type": "Person",
+        "name": "Douglas A. Samson"
+      },
+      {
+        "@type": "Person",
+        "name": "Michele R. Schutzenhofer"
+      },
+      {
+        "@type": "Person",
+        "name": "Marian Skupski"
+      },
+      {
+        "@type": "Person",
+        "name": "Sarah R. Supp",
+        "@id": "https://orcid.org/0000-0002-0072-029X"
+      },
+      {
+        "@type": "Person",
+        "name": "Kate Thibault"
+      },
+      {
+        "@type": "Person",
+        "name": "Shawn Taylor",
+        "@id": "https://orcid.org/0000-0002-6178-6903"
+      },
+      {
+        "@type": "Person",
+        "name": "Ethan White",
+        "@id": "https://orcid.org/0000-0001-6728-7745"
+      },
+      {
+        "@type": "Person",
+        "name": "Hao Ye",
+        "@id": "https://orcid.org/0000-0002-8630-1458"
+      },
+      {
+        "@type": "Person",
+        "name": "Diane W. Davidson"
+      },
+      {
+        "@type": "Person",
+        "name": "James H. Brown"
+      },
+      {
+        "@type": "Person",
+        "name": "Thomas J. Valone"
+      }
+    ],
+    "sha256": "d66e3c60480e8fb839e18ca43bfdc3115564cd6f840fbf35a12849de0fb98ba2"
+  },
+  "10.1101/759944": {
+    "doi": "10.1101/759944",
+    "provider": "crossref",
+    "title": "Neural hierarchical models of ecological populations",
+    "kind": "posted-content",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Maxwell B. Joseph",
+        "@id": "https://orcid.org/0000-0002-7745-9990"
+      }
+    ],
+    "sha256": "38715b9ab0c6d18d7fe2e0a26dc5a20af3f309c46724a0b2e56afb12959e7a66"
+  },
+  "10.1111/ele.13462": {
+    "doi": "10.1111/ele.13462",
+    "provider": "crossref",
+    "title": "Neural hierarchical models of ecological populations",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Maxwell B. Joseph",
+        "@id": "https://orcid.org/0000-0002-7745-9990"
+      }
+    ],
+    "sha256": "b54a82e0663ccc0676dd647be72d5460cf03b859e4f0a6af93b849222c738962"
+  },
+  "10.1371/journal.pone.0090081": {
+    "doi": "10.1371/journal.pone.0090081",
+    "provider": "crossref",
+    "title": "Ecological Sexual Dimorphism and Environmental Variability within a Community of Antarctic Penguins (Genus Pygoscelis)",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Kristen B. Gorman"
+      },
+      {
+        "@type": "Person",
+        "name": "Tony D. Williams"
+      },
+      {
+        "@type": "Person",
+        "name": "William R. Fraser"
+      }
+    ],
+    "sha256": "13037bb79ad963ee1d1c3ee6698a0867921d3cd20fb04860ee8e5722eeb672e3"
+  },
+  "10.17605/osf.io/9mxp2": {
+    "doi": "10.17605/osf.io/9mxp2",
+    "provider": "datacite",
+    "title": "Comorbidities between specific learning disorders and psychopathology",
+    "kind": "Text",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Linda Visser",
+        "@id": "https://orcid.org/0000-0002-4091-7054"
+      },
+      {
+        "@type": "Person",
+        "name": "Janosch Linkersdörfer",
+        "@id": "https://orcid.org/0000-0002-1577-1233"
+      }
+    ],
+    "sha256": "17a0a3769361b6b45e96657256eb18fbaba971233b3dbbbb471af86325aa2390"
+  },
+  "10.22541/au.161893346.60777770/v1": {
+    "doi": "10.22541/au.161893346.60777770/v1",
+    "provider": "crossref",
+    "title": "Depth diversity gradients of macrophytes: shape, drivers and recent shifts",
+    "kind": "posted-content",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Anne Lewerentz",
+        "@id": "https://orcid.org/0000-0002-8194-2686"
+      },
+      {
+        "@type": "Person",
+        "name": "Markus Hoffmann"
+      },
+      {
+        "@type": "Person",
+        "name": "Juliano Sarmento Cabral",
+        "@id": "https://orcid.org/0000-0002-0116-220X"
+      }
+    ],
+    "sha256": "7af839279340049fce2929f97a8ed32fbe887c029d88a0285a5713d86e9ae540"
+  },
+  "10.3389/fpsyg.2020.586464": {
+    "doi": "10.3389/fpsyg.2020.586464",
+    "provider": "crossref",
+    "title": "Attraction Effects for Verbal Gender and Number Are Similar but Not Identical: Self-Paced Reading Evidence From Modern Standard Arabic",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Matthew A. Tucker"
+      },
+      {
+        "@type": "Person",
+        "name": "Ali Idrissi"
+      },
+      {
+        "@type": "Person",
+        "name": "Diogo Almeida"
+      }
+    ],
+    "sha256": "4778f61fda501747fb1ace03f01d24cc2182aad9f0c5b9dc0087ba1dc83995b3"
+  },
+  "10.3389/fpsyt.2020.00292": {
+    "doi": "10.3389/fpsyt.2020.00292",
+    "provider": "crossref",
+    "title": "Comorbidities Between Specific Learning Disorders and Psychopathology in Elementary School Children in Germany",
+    "kind": "journal-article",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Linda Visser"
+      },
+      {
+        "@type": "Person",
+        "name": "Julia Kalmar"
+      },
+      {
+        "@type": "Person",
+        "name": "Janosch Linkersdörfer"
+      },
+      {
+        "@type": "Person",
+        "name": "Ruth Görgen"
+      },
+      {
+        "@type": "Person",
+        "name": "Josefine Rothe"
+      },
+      {
+        "@type": "Person",
+        "name": "Marcus Hasselhorn"
+      },
+      {
+        "@type": "Person",
+        "name": "Gerd Schulte-Körne"
+      }
+    ],
+    "sha256": "36ada8cb9fae555297ddee6c059156a1c0d9d2463a367fc8d5a0e73f229c5b98"
+  },
+  "10.5281/zenodo.1135139": {
+    "doi": "10.5281/zenodo.1135139",
+    "provider": "datacite",
+    "title": "Open Environmental Data Analysis With Sensebox, Opensensemap, Jupyter Notebook, Rstudio, And Binderhub",
+    "kind": "Other",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Daniel Nüst",
+        "@id": "https://orcid.org/0000-0002-0024-5046"
+      }
+    ],
+    "sha256": "a4691c181e9391e34ddd402c8e02f329d9b5f6d4312174c2381286b0dc5ffe7a"
+  },
+  "10.5281/zenodo.1135140": {
+    "doi": "10.5281/zenodo.1135140",
+    "provider": "datacite",
+    "title": "Open Environmental Data Analysis With Sensebox, Opensensemap, Jupyter Notebook, Rstudio, And Binderhub",
+    "kind": "Other",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Daniel Nüst",
+        "@id": "https://orcid.org/0000-0002-0024-5046"
+      }
+    ],
+    "sha256": "015eb43771a1ec5254d607065b6dc6a7afb7c89084ac61f13338a3453af66f03"
+  },
+  "10.5281/zenodo.1215988": {
+    "doi": "10.5281/zenodo.1215988",
+    "provider": "datacite",
+    "title": "weecology/PortalData: 6.130.0",
+    "kind": "Dataset",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "S. K. Morgan Ernest",
+        "@id": "https://orcid.org/0000-0002-6026-8530"
+      },
+      {
+        "@type": "Person",
+        "name": "Glenda M. Yenni",
+        "@id": "https://orcid.org/0000-0001-6969-1848"
+      },
+      {
+        "@type": "Person",
+        "name": "Ginger Allington",
+        "@id": "https://orcid.org/0000-0003-0446-0576"
+      },
+      {
+        "@type": "Person",
+        "name": "Ellen K. Bledsoe",
+        "@id": "https://orcid.org/0000-0002-3629-7235"
+      },
+      {
+        "@type": "Person",
+        "name": "Erica M. Christensen",
+        "@id": "https://orcid.org/0000-0002-5635-2502"
+      },
+      {
+        "@type": "Person",
+        "name": "Renata Diaz",
+        "@id": "https://orcid.org/0000-0003-0803-4734"
+      },
+      {
+        "@type": "Person",
+        "name": "Keith Geluso"
+      },
+      {
+        "@type": "Person",
+        "name": "Jacob R. Goheen",
+        "@id": "https://orcid.org/0000-0001-6609-0692"
+      },
+      {
+        "@type": "Person",
+        "name": "Qinfeng Guo",
+        "@id": "https://orcid.org/0000-0002-4375-4916"
+      },
+      {
+        "@type": "Person",
+        "name": "Edward Heske"
+      },
+      {
+        "@type": "Person",
+        "name": "Douglas Kelt"
+      },
+      {
+        "@type": "Person",
+        "name": "Joan M. Meiners",
+        "@id": "https://orcid.org/0000-0001-9369-9313"
+      },
+      {
+        "@type": "Person",
+        "name": "Jim Munger"
+      },
+      {
+        "@type": "Person",
+        "name": "Carla Restrepo",
+        "@id": "https://orcid.org/0000-0002-1656-7816"
+      },
+      {
+        "@type": "Person",
+        "name": "Douglas A. Samson"
+      },
+      {
+        "@type": "Person",
+        "name": "Michele R. Schutzenhofer"
+      },
+      {
+        "@type": "Person",
+        "name": "Marian Skupski"
+      },
+      {
+        "@type": "Person",
+        "name": "Sarah R. Supp",
+        "@id": "https://orcid.org/0000-0002-0072-029X"
+      },
+      {
+        "@type": "Person",
+        "name": "Katherine M. Thibault"
+      },
+      {
+        "@type": "Person",
+        "name": "Shawn D. Taylor",
+        "@id": "https://orcid.org/0000-0002-6178-6903"
+      },
+      {
+        "@type": "Person",
+        "name": "Ethan P. White",
+        "@id": "https://orcid.org/0000-0001-6728-7745"
+      },
+      {
+        "@type": "Person",
+        "name": "Diane W. Davidson"
+      },
+      {
+        "@type": "Person",
+        "name": "James H. Brown"
+      },
+      {
+        "@type": "Person",
+        "name": "Thomas J. Valone",
+        "@id": "https://orcid.org/0000-0002-7657-3126"
+      }
+    ],
+    "sha256": "ca4c3ab320f0adf4a72697755899edf2361cc82eb6ba4a289ac1b82b7612dd3b"
+  },
+  "10.5281/zenodo.25140009": {
+    "doi": "10.5281/zenodo.25140009",
+    "provider": "datacite",
+    "title": "tardis-sn/tardis: TARDIS v2026.12.13",
+    "kind": "Software",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Wolfgang Kerzendorf",
+        "@id": "https://orcid.org/0000-0002-0479-7235"
+      },
+      {
+        "@type": "Person",
+        "name": "Stuart Sim",
+        "@id": "https://orcid.org/0000-0002-9774-1192"
+      },
+      {
+        "@type": "Person",
+        "name": "Christian Vogl",
+        "@id": "https://orcid.org/0000-0002-7941-5692"
+      },
+      {
+        "@type": "Person",
+        "name": "Marc Williamson",
+        "@id": "https://orcid.org/0000-0003-2544-4516"
+      },
+      {
+        "@type": "Person",
+        "name": "Ezequiel Pássaro",
+        "@id": "https://orcid.org/0000-0002-3707-1975"
+      },
+      {
+        "@type": "Person",
+        "name": "Andreas Flörs",
+        "@id": "https://orcid.org/0000-0003-2024-2819"
+      },
+      {
+        "@type": "Person",
+        "name": "Yssa Camacho",
+        "@id": "https://orcid.org/0000-0002-9830-3880"
+      },
+      {
+        "@type": "Person",
+        "name": "Vytautas Jančauskas",
+        "@id": "https://orcid.org/0000-0002-6051-210X"
+      },
+      {
+        "@type": "Person",
+        "name": "Alice Harpole",
+        "@id": "https://orcid.org/0000-0002-1530-781X"
+      },
+      {
+        "@type": "Person",
+        "name": "Ulrich Nöbauer",
+        "@id": "https://orcid.org/0000-0002-2453-853X"
+      },
+      {
+        "@type": "Person",
+        "name": "Stefan Lietzau",
+        "@id": "https://orcid.org/0000-0002-7131-3341"
+      },
+      {
+        "@type": "Person",
+        "name": "Mikhail Mishin"
+      },
+      {
+        "@type": "Person",
+        "name": "Fotis Tsamis",
+        "@id": "https://orcid.org/0000-0003-4875-1623"
+      },
+      {
+        "@type": "Person",
+        "name": "Aoife Boyle"
+      },
+      {
+        "@type": "Person",
+        "name": "Luke Shingles"
+      },
+      {
+        "@type": "Person",
+        "name": "Vaibhav Gupta"
+      },
+      {
+        "@type": "Person",
+        "name": "Karan Desai"
+      },
+      {
+        "@type": "Person",
+        "name": "Michael Klauser"
+      },
+      {
+        "@type": "Person",
+        "name": "Frederik Beaujean",
+        "@id": "https://orcid.org/0000-0001-9901-8785"
+      },
+      {
+        "@type": "Person",
+        "name": "Adam Suban-Loewen"
+      },
+      {
+        "@type": "Person",
+        "name": "Epson Heringer",
+        "@id": "https://orcid.org/0000-0002-1502-9127"
+      },
+      {
+        "@type": "Person",
+        "name": "Barnabás Barna"
+      },
+      {
+        "@type": "Person",
+        "name": "Gaurav Gautam"
+      },
+      {
+        "@type": "Person",
+        "name": "Atharva Arya"
+      },
+      {
+        "@type": "Person",
+        "name": "Joshua Shields"
+      },
+      {
+        "@type": "Person",
+        "name": "Isaac Smith"
+      },
+      {
+        "@type": "Person",
+        "name": "Kevin Cawley"
+      },
+      {
+        "@type": "Person",
+        "name": "Jaladh Singhal",
+        "@id": "https://orcid.org/0000-0002-8310-0829"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Fullard"
+      },
+      {
+        "@type": "Person",
+        "name": "Talytha Barbosa"
+      },
+      {
+        "@type": "Person",
+        "name": "Jenny Yu"
+      },
+      {
+        "@type": "Person",
+        "name": "Dhruv Sondhi"
+      },
+      {
+        "@type": "Person",
+        "name": "Jack O'Brien"
+      },
+      {
+        "@type": "Person",
+        "name": "Josh Shields",
+        "@id": "https://orcid.org/0000-0002-1560-5286"
+      },
+      {
+        "@type": "Person",
+        "name": "Maryam Patel"
+      },
+      {
+        "@type": "Person",
+        "name": "Kaushik Varanasi"
+      },
+      {
+        "@type": "Person",
+        "name": "Shikha Rathi"
+      },
+      {
+        "@type": "Person",
+        "name": "James Gillanders",
+        "@id": "https://orcid.org/0000-0002-8094-6108"
+      },
+      {
+        "@type": "Person",
+        "name": "Sona Chitchyan"
+      },
+      {
+        "@type": "Person",
+        "name": "Connor McClellan",
+        "@id": "https://orcid.org/0000-0002-6040-8281"
+      },
+      {
+        "@type": "Person",
+        "name": "Sumit Gupta"
+      },
+      {
+        "@type": "Person",
+        "name": "Arjun Savel"
+      },
+      {
+        "@type": "Person",
+        "name": "Shreyas Singh"
+      },
+      {
+        "@type": "Person",
+        "name": "Haille Marie Lynn"
+      },
+      {
+        "@type": "Person",
+        "name": "Youssef Eweis"
+      },
+      {
+        "@type": "Person",
+        "name": "Martin Reinecke"
+      },
+      {
+        "@type": "Person",
+        "name": "Swayam Shah",
+        "@id": "https://orcid.org/0009-0005-8092-547X"
+      },
+      {
+        "@type": "Person",
+        "name": "Alexander Holas"
+      },
+      {
+        "@type": "Person",
+        "name": "Tomas Bylund"
+      },
+      {
+        "@type": "Person",
+        "name": "Erin Visser"
+      },
+      {
+        "@type": "Person",
+        "name": "William Black"
+      },
+      {
+        "@type": "Person",
+        "name": "Laud Bentil"
+      },
+      {
+        "@type": "Person",
+        "name": "Jing Lu"
+      },
+      {
+        "@type": "Person",
+        "name": "Asish Kumar"
+      },
+      {
+        "@type": "Person",
+        "name": "Ryan Groneck"
+      },
+      {
+        "@type": "Person",
+        "name": "Anirban Dutta"
+      },
+      {
+        "@type": "Person",
+        "name": "Shreyans Saraf"
+      },
+      {
+        "@type": "Person",
+        "name": "Jordi Eguren",
+        "@id": "https://orcid.org/0000-0002-2328-8030"
+      },
+      {
+        "@type": "Person",
+        "name": "Ansh Kumar"
+      },
+      {
+        "@type": "Person",
+        "name": "Matthew Bartnik"
+      },
+      {
+        "@type": "Person",
+        "name": "Sarthak Srivastava"
+      },
+      {
+        "@type": "Person",
+        "name": "Mark Magee"
+      },
+      {
+        "@type": "Person",
+        "name": "Rohith Varma Buddaraju"
+      },
+      {
+        "@type": "Person",
+        "name": "Arib Alam"
+      },
+      {
+        "@type": "Person",
+        "name": "Ran Livneh"
+      },
+      {
+        "@type": "Person",
+        "name": "Satwik Kambham"
+      },
+      {
+        "@type": "Person",
+        "name": "Ayushi Daksh"
+      },
+      {
+        "@type": "Person",
+        "name": "Israel Roldan"
+      },
+      {
+        "@type": "Person",
+        "name": "Rishmita Rao",
+        "@id": "https://orcid.org/0009-0003-3964-2107"
+      },
+      {
+        "@type": "Person",
+        "name": "Cecelia Powers"
+      },
+      {
+        "@type": "Person",
+        "name": "Sashank Mishra",
+        "@id": "https://orcid.org/0000-0001-8302-1584"
+      },
+      {
+        "@type": "Person",
+        "name": "Aaryan Dadu",
+        "@id": "https://orcid.org/0009-0005-3670-8777"
+      },
+      {
+        "@type": "Person",
+        "name": "Jayant Bhakar"
+      },
+      {
+        "@type": "Person",
+        "name": "Srinath Rajagopalan"
+      },
+      {
+        "@type": "Person",
+        "name": "P Nitish"
+      },
+      {
+        "@type": "Person",
+        "name": "GitHub Actions"
+      },
+      {
+        "@type": "Person",
+        "name": "John Reichenbach"
+      },
+      {
+        "@type": "Person",
+        "name": "Rinkle Jain"
+      },
+      {
+        "@type": "Person",
+        "name": "Sourav Singh"
+      },
+      {
+        "@type": "Person",
+        "name": "Aarya Chaumal"
+      },
+      {
+        "@type": "Person",
+        "name": "Antreev Brar"
+      },
+      {
+        "@type": "Person",
+        "name": "Harshul Gupta"
+      },
+      {
+        "@type": "Person",
+        "name": "Riddhi Gangbhoj"
+      },
+      {
+        "@type": "Person",
+        "name": "Jonatan Selsing"
+      },
+      {
+        "@type": "Person",
+        "name": "Angel Gupta",
+        "@id": "https://orcid.org/0009-0007-6690-938X"
+      },
+      {
+        "@type": "Person",
+        "name": "Caroline Sofiatti"
+      },
+      {
+        "@type": "Person",
+        "name": "Nathan Kowalski"
+      },
+      {
+        "@type": "Person",
+        "name": "Chinmay Talegaonkar"
+      },
+      {
+        "@type": "Person",
+        "name": "Haille Perkins"
+      },
+      {
+        "@type": "Person",
+        "name": "Yuki Matsumura"
+      },
+      {
+        "@type": "Person",
+        "name": "Abhishek Patidar"
+      },
+      {
+        "@type": "Person",
+        "name": "Saanvi Kunisetty"
+      },
+      {
+        "@type": "Person",
+        "name": "Yash Aggarwal"
+      },
+      {
+        "@type": "Person",
+        "name": "P. L. Lim"
+      },
+      {
+        "@type": "Person",
+        "name": "Nilesh Patra"
+      },
+      {
+        "@type": "Person",
+        "name": "Dmitry Volodin"
+      },
+      {
+        "@type": "Person",
+        "name": "Jhalak Bhandari"
+      },
+      {
+        "@type": "Person",
+        "name": "Nicholas Vieira"
+      },
+      {
+        "@type": "Person",
+        "name": "G Karthik Koundinya"
+      },
+      {
+        "@type": "Person",
+        "name": "Harshitha Diddige"
+      },
+      {
+        "@type": "Person",
+        "name": "Nance Sarafina"
+      },
+      {
+        "@type": "Person",
+        "name": "Johannes Buchner"
+      },
+      {
+        "@type": "Person",
+        "name": "Kevin Yap"
+      },
+      {
+        "@type": "Person",
+        "name": "Laureano Martinez"
+      },
+      {
+        "@type": "Person",
+        "name": "Le Truong"
+      },
+      {
+        "@type": "Person",
+        "name": "Michael Zingale"
+      },
+      {
+        "@type": "Person",
+        "name": "Morgan Sandler"
+      },
+      {
+        "@type": "Person",
+        "name": "Musabbiha Zaheer"
+      },
+      {
+        "@type": "Person",
+        "name": "Thom Lemoine"
+      },
+      {
+        "@type": "Person",
+        "name": "Ujjwal Wahi"
+      },
+      {
+        "@type": "Person",
+        "name": "Abhayraj Jaiswal",
+        "@id": "https://orcid.org/0009-0003-8477-2963"
+      },
+      {
+        "@type": "Person",
+        "name": "Suyash Gupta"
+      },
+      {
+        "@type": "Person",
+        "name": "ABHISHEK PATIDAR"
+      },
+      {
+        "@type": "Person",
+        "name": "Atul Kumar"
+      },
+      {
+        "@type": "Person",
+        "name": "Ashwin Nayak U"
+      },
+      {
+        "@type": "Person",
+        "name": "Aman Kumar"
+      },
+      {
+        "@type": "Person",
+        "name": "Clyde Watson"
+      },
+      {
+        "@type": "Person",
+        "name": "Debajyoti Dasgupta"
+      },
+      {
+        "@type": "Person",
+        "name": "Kona Nagadevi",
+        "@id": "https://orcid.org/0009-0005-2784-6895"
+      },
+      {
+        "@type": "Person",
+        "name": "Nutan Chen"
+      },
+      {
+        "@type": "Person",
+        "name": "Parikshit Singh Rathore"
+      },
+      {
+        "@type": "Person",
+        "name": "Pratik Patel"
+      },
+      {
+        "@type": "Person",
+        "name": "Rohit Prasad"
+      },
+      {
+        "@type": "Person",
+        "name": "Rudraksh Gajanan Nalbalwar"
+      },
+      {
+        "@type": "Person",
+        "name": "Sampark Sharma"
+      },
+      {
+        "@type": "Person",
+        "name": "Shashank Venkat"
+      },
+      {
+        "@type": "Person",
+        "name": "Shilpi Prasad"
+      }
+    ],
+    "sha256": "007d68d9b0efef3f73a1971baf31dcd5b95de297ac6e3d7b904c8b1b3074e916"
+  },
+  "10.5281/zenodo.3381658": {
+    "doi": "10.5281/zenodo.3381658",
+    "provider": "datacite",
+    "title": "scorecal - Empirical score calibration under the microscope",
+    "kind": "Text",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Ross W. Gayler",
+        "@id": "https://orcid.org/0000-0003-4679-585X"
+      }
+    ],
+    "sha256": "fd35a74beef188e0a23b79333ce4205260d466e7c2b725a0053637f16ada99fb"
+  },
+  "10.5281/zenodo.3960218": {
+    "doi": "10.5281/zenodo.3960218",
+    "provider": "datacite",
+    "title": "allisonhorst/palmerpenguins: v0.1.0",
+    "kind": "Software",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Allison M Horst"
+      },
+      {
+        "@type": "Person",
+        "name": "Alison Presmanes Hill"
+      },
+      {
+        "@type": "Person",
+        "name": "Kristen B Gorman"
+      }
+    ],
+    "sha256": "9937dcc92f3358f3275d75a7538461fa7002f908b638e9eba1b9e634e6982763"
+  },
+  "10.5281/zenodo.594018": {
+    "doi": "10.5281/zenodo.594018",
+    "provider": "datacite",
+    "title": "jennybc/gapminder: v0.3.0",
+    "kind": "Software",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Jennifer (Jenny) Bryan"
+      },
+      {
+        "@type": "Person",
+        "name": "Albert Y. Kim"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew MacDonald"
+      }
+    ],
+    "sha256": "80640a741841a58262e9a616856667fa0178bf2a106e016e34ddaac2cc1461fa"
+  },
+  "10.6073/pasta/7fca67fb28d56ee2ffa3d9370ebda689": {
+    "doi": "10.6073/pasta/7fca67fb28d56ee2ffa3d9370ebda689",
+    "provider": "datacite",
+    "title": "Structural size measurements and isotopic signatures of foraging among adult male and female Gentoo penguin (Pygoscelis papua) nesting along the Palmer Archipelago near Palmer Station, 2007-2009",
+    "kind": "Dataset",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Palmer Station Antarctica LTER"
+      },
+      {
+        "@type": "Person",
+        "name": "Kristen Gorman"
+      }
+    ],
+    "sha256": "92dc422914a59a613a3791e120a7d7b6ead060abb2dc10df5e7bd3fcfd357711"
+  },
+  "10.6073/pasta/98b16d7d563f265cb52372c8ca99e60f": {
+    "doi": "10.6073/pasta/98b16d7d563f265cb52372c8ca99e60f",
+    "provider": "datacite",
+    "title": "Structural size measurements and isotopic signatures of foraging among adult male and female Adélie penguins (Pygoscelis adeliae) nesting along the Palmer Archipelago near Palmer Station, 2007-2009",
+    "kind": "Dataset",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Palmer Station Antarctica LTER"
+      },
+      {
+        "@type": "Person",
+        "name": "Kristen Gorman"
+      }
+    ],
+    "sha256": "6ba7c32252bd8709264da9e4f9a2e254c6bbba8a27258eeacbb2f814fd4856a6"
+  },
+  "10.6073/pasta/c14dfcfada8ea13a17536e73eb6fbe9e": {
+    "doi": "10.6073/pasta/c14dfcfada8ea13a17536e73eb6fbe9e",
+    "provider": "datacite",
+    "title": "Structural size measurements and isotopic signatures of foraging among adult male and female Chinstrap penguin (Pygoscelis antarctica) nesting along the Palmer Archipelago near Palmer Station, 2007-2009",
+    "kind": "Dataset",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Palmer Station Antarctica LTER"
+      },
+      {
+        "@type": "Person",
+        "name": "Kristen Gorman"
+      }
+    ],
+    "sha256": "6f2b387e1c0e25129fd085d0a357b577cf6bfd4cc22f8e9cf833ddb01faf19b5"
+  }
+}

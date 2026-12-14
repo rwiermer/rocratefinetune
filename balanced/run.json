@@ -1,0 +1,37 @@
+{
+  "base": {
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "adapter": {
+    "adapter_config.json": "dfdf4df2d250509a01a10d4d5e859c0f09e9325e84193f51ec87ae0cc202f9be",
+    "adapter_model.safetensors": "c410f1a33974e395988bb1b53b084426464e63aa56beb7232612f2d8c25d13d2"
+  },
+  "train_sha256": "412f59c59e81c7f5145b84b0ca7bd5a295616bef934ed031bef66d9bd07bfe20",
+  "seed": 42,
+  "epochs": 6,
+  "batch_size": 32,
+  "lr": 0.0005,
+  "mode": "cpu-lora-bf16-branch-loss",
+  "parameters": 167936,
+  "samples": 2982,
+  "versions": {
+    "torch": "2.7.1+cpu",
+    "peft": "0.15.2",
+    "transformers": "4.52.4"
+  },
+  "selected_epoch": 5,
+  "draws_per_epoch": 3008,
+  "quota": [
+    6,
+    7,
+    19
+  ],
+  "development_sha256": "5b43eb633b19bda7ecc5ade552b4279864ff94cb2567536a70df75d224337374",
+  "run_id": "88fe301d9238bf08ea4b179e8d65ec1ee69e3410d2141f8a03767b2f61a6e2e9"
+}

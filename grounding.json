@@ -1,0 +1,2983 @@
+{
+  "cb4b2912a0beca2dcac2a6c2aa31ad46c9e32b8400645969da232b5b6883aed3": {
+    "source": "dask/dataframe/io/tests/test_csv.py",
+    "matches": {
+      "read": "L1272"
+    },
+    "rules": {
+      "read": "L1272"
+    }
+  },
+  "c1214d453be9e0d5e627082d96a8dfcfffd9305f66b2196d0599d912a0178c8e": {
+    "source": "docs/source/user-guide/weights/weights.ipynb",
+    "matches": {},
+    "rules": {}
+  },
+  "fb7a17c392b5501e6f57a42be56f2d0f1a1cc4bb18036c622684cb5f8658a657": {
+    "source": "tests/testthat/resources/readcsv-source.R",
+    "matches": {},
+    "rules": {}
+  },
+  "655719e6d8fd56e78d6f819f6903ca34a6ebd9940e8601707cded599be1f5303": {
+    "source": "tools/unicode.R",
+    "matches": {},
+    "rules": {}
+  },
+  "63da77639d192218e970c46c8c60e108d64f2a0ca19ba5c5d91b4e4bd0ec0cd8": {
+    "source": "https://doi.org/10.6084/m9.figshare.6151130.v5",
+    "matches": {
+      "transport": "char 1 · Commuting"
+    },
+    "rules": {}
+  },
+  "96439354b155add371a90d08d9fff462692d798915dd2c56dfae6f9c00a16287": {
+    "source": "https://doi.org/10.6073/pasta/3e11ea6cf7bcfe8791a3abd29c9b7638",
+    "matches": {},
+    "rules": {}
+  },
+  "a9c917a58d40b743947a1a8fca688c142b70c39c336867c9d12aadffd2b217a1": {
+    "source": "https://doi.org/10.71760/ukllc-dataset-00635-01",
+    "matches": {
+      "biology": "char 1 · Genetic",
+      "health": "char 55 · Patient",
+      "survey": "char 70 · Questionnaire"
+    },
+    "rules": {
+      "survey": "char 70 · Questionnaire"
+    }
+  },
+  "0ccda78a8437c0ad6aded19c88455b4214621a0266d13117dd9d3738df0154a3": {
+    "source": "https://doi.org/10.26131/irsa357",
+    "matches": {
+      "astronomy": "char 21 · Supernova",
+      "survey": "char 31 · survey"
+    },
+    "rules": {
+      "astronomy": "char 21 · Supernova"
+    }
+  },
+  "c8d4eb3fa3366ae0a52cbd7aaf5d5517082fc80e986a6ea048ce24218c235893": {
+    "source": "https://doi.org/10.26093/cds/vizier.36720163",
+    "matches": {
+      "astronomy": "char 36 · galaxies"
+    },
+    "rules": {
+      "astronomy": "char 36 · galaxies"
+    }
+  },
+  "ceb97d863843a11eb4a6b34729d1fbeebfec53e9703b278d7573e82d142b28e0": {
+    "source": "https://doi.org/10.17632/h5wjg5btm8.3",
+    "matches": {},
+    "rules": {}
+  },
+  "a2d30eabfc2d7625bc13941d6e47306094054d0e63658990181431eee7fb288a": {
+    "source": "https://doi.org/10.6084/m9.figshare.6503090.v1",
+    "matches": {
+      "health": "char 22 · Mortality",
+      "trend analysis": "char 154 · trends in"
+    },
+    "rules": {
+      "trend analysis": "char 154 · trends in"
+    }
+  },
+  "4217a5b8dcf250f045b12533531280a0c34909079fa98e699211674023f47799": {
+    "source": "examples/drawing/plot_knuth_miles.py",
+    "matches": {},
+    "rules": {
+      "read": "L40"
+    }
+  },
+  "6c9aa30bbc1dead3f663185c36fd89f503c41a09b4bab2c5a7f18ac0a20e5108": {
+    "source": "tools/parse-iterm.R",
+    "matches": {
+      "write": "L60"
+    },
+    "rules": {
+      "write": "L60"
+    }
+  },
+  "4b3fe7f666a8774e05084737f3f691caebe669caa1cb54297f28de6434f84de0": {
+    "source": "https://doi.org/10.48577/jpl.fie2xn",
+    "matches": {
+      "astronomy": "char 15 · star"
+    },
+    "rules": {
+      "astronomy": "char 83 · galaxies"
+    }
+  },
+  "6bf0226beb6305c86683df71847f3cbef4456ef143df67eb1a12b3c1058a0d38": {
+    "source": "https://doi.org/10.15468/dd.kkjwcf",
+    "matches": {
+      "ecology": "char 25 · Species",
+      "earth science": "char 1 · Environmental"
+    },
+    "rules": {
+      "ecology": "char 25 · Species"
+    }
+  },
+  "ec8dc9fb2eb7694a5f7055af61f288691ab635987d9c09e7b1839d6c25c0e660": {
+    "source": "https://doi.org/10.5281/zenodo.5998113",
+    "matches": {
+      "earth science": "char 17 · rainfall"
+    },
+    "rules": {}
+  },
+  "3f2768a4f463fa1a2142d1e15b4309d9089afaaf828c0a9fc7a11905aa704d46": {
+    "source": "https://doi.org/10.5281/zenodo.25151573",
+    "matches": {
+      "ecology": "char 39 · species"
+    },
+    "rules": {
+      "ecology": "char 39 · species"
+    }
+  },
+  "2771302ee8ca04ed857835d204effc0408498120483144b4fefed055476204e9": {
+    "source": "https://doi.org/10.5281/zenodo.23932324",
+    "matches": {
+      "transport": "char 27 · cycling"
+    },
+    "rules": {
+      "transport": "char 27 · cycling"
+    }
+  },
+  "e793766f163108b9a888b5b0c2844eec853c934384ce89412446ce59e2043eff": {
+    "source": "https://doi.org/10.1594/ieda/100664",
+    "matches": {
+      "data compilation": "char 1 · Compilation of"
+    },
+    "rules": {
+      "data compilation": "char 1 · Compilation of"
+    }
+  },
+  "267296ac148cced47bf4260a245631f03cc22dee9222dbb52885dfd47548fe5f": {
+    "source": "https://doi.org/10.17632/r4443ssd7g",
+    "matches": {
+      "health": "char 25 · Mortality",
+      "trend analysis": "char 35 · Trends in"
+    },
+    "rules": {
+      "trend analysis": "char 35 · Trends in"
+    }
+  },
+  "923ef71be9e97f64bf9dd9d0f3e15c373b95758f6731edc460a38962d115b64a": {
+    "source": "https://doi.org/10.25318/1810001501-eng",
+    "matches": {
+      "business": "char 1 · Consumer"
+    },
+    "rules": {}
+  },
+  "c0a22c8a40c183d76df469c4238b34529db4abf05b95ae5a4b5100708cf8a85d": {
+    "source": "https://doi.org/10.18739/a2f76691w",
+    "matches": {},
+    "rules": {}
+  },
+  "5301f3fdb28ca07193d8c449af4fffe2416db7ce021f0dcd0380c77e3ac387a6": {
+    "source": "tools/updatePackageJsonVersion.R",
+    "matches": {
+      "read": "L2"
+    },
+    "rules": {}
+  },
+  "898e8fff346e5dcaae44a122fc8b05937b3a0c1c1281a3dc31f32c22056a9b7f": {
+    "source": "https://doi.org/10.5281/zenodo.23423783",
+    "matches": {
+      "economics": "char 34 · Market",
+      "health": "char 1 · Health"
+    },
+    "rules": {
+      "economics": "char 34 · Market"
+    }
+  },
+  "2044d3a430a4486bee2af2848053237ccc913ab9d86f150b6f515f36f78bed28": {
+    "source": "dask/dataframe/io/tests/test_csv.py",
+    "matches": {
+      "read": "L818"
+    },
+    "rules": {
+      "read": "L818"
+    }
+  },
+  "eab9c75d21c543761f9d1895d81db10fadd51e475a20ee4e3e6ed842f6c81aa6": {
+    "source": "tests/testthat/test-path.R",
+    "matches": {},
+    "rules": {}
+  },
+  "687d8384bfcb1cd55b8e8cf2bc7bfd005d3b94f81476ca3fa28d0c1e27e7b237": {
+    "source": "https://doi.org/10.3886/e230583v1",
+    "matches": {
+      "health": "char 8 · Health",
+      "trend analysis": "char 29 · Trends in"
+    },
+    "rules": {
+      "trend analysis": "char 29 · Trends in"
+    }
+  },
+  "d8a8db080e8cda9dd8c7b49b55d3cc46cf77f3be8ba6bc0c60a8ce04bcee7d2d": {
+    "source": "https://doi.org/10.15139/s3/db4jfc",
+    "matches": {
+      "health": "char 8 · Patient",
+      "survey": "char 16 · Questionnaire"
+    },
+    "rules": {
+      "survey": "char 16 · Questionnaire"
+    }
+  },
+  "740bb2d49c759fc43463debfb60fec8a52e280fdd27e432d3196cc0b40313191": {
+    "source": "scipy/io/tests/test_netcdf.py",
+    "matches": {},
+    "rules": {}
+  },
+  "e6df4162c4f01d67efb55efcb6c23caa12380532d59dcab5324c86707900a847": {
+    "source": "https://doi.org/10.7939/84766",
+    "matches": {
+      "transport": "char 10 · railway"
+    },
+    "rules": {
+      "transport": "char 10 · railway"
+    }
+  },
+  "9e8cbf97bca99705a266e930196496eb37b3c64ecc3b23e80a4dad73690f99c8": {
+    "source": "dask/tests/test_dot.py",
+    "matches": {},
+    "rules": {}
+  },
+  "a7f31c34099201bc1b112d07ac7372662dd7f3ab9480b04be02bf52ff48ba6f5": {
+    "source": "plotting/plot_results_repeated_runs.ipynb",
+    "matches": {
+      "write": "cell28:L1"
+    },
+    "rules": {
+      "write": "cell28:L1"
+    }
+  },
+  "104c6f9f54e7fa7c523b614285061028c1d64114b8687a1f3dc1d6ffe1d632dc": {
+    "source": "tests/testthat/test-python-poetry.R",
+    "matches": {
+      "read": "L24"
+    },
+    "rules": {}
+  },
+  "117fcb73562004a4aa97b2220c716658559b89532fd577194434cc0c1848de80": {
+    "source": "https://doi.org/10.6073/pasta/b280a66a7ac2a39fb471b311b4ca9a13",
+    "matches": {
+      "ecology": "char 34 · Species"
+    },
+    "rules": {
+      "ecology": "char 34 · Species"
+    }
+  },
+  "8be5277434409b18f43d64cea5fceab8367ce1ae3dce3f4085633d121e9464f2": {
+    "source": "scipy/fftpack/tests/gendata.py",
+    "matches": {},
+    "rules": {}
+  },
+  "4c752eaff713fe37fc66764777d3922f8814d83120f14f325f42ce4fc6838d03": {
+    "source": "https://doi.org/10.60798/t0kh-zw25",
+    "matches": {
+      "ecology": "char 1 · Species"
+    },
+    "rules": {
+      "ecology": "char 1 · Species"
+    }
+  },
+  "6040d9cc75bdcd5624b09be0c170c4530d6b40f68b1e491e1e137e8c71dc542e": {
+    "source": "https://doi.org/10.17632/gy38kz3rp7.1",
+    "matches": {
+      "business": "char 1 · Consumer",
+      "economics": "char 36 · exchange rate"
+    },
+    "rules": {
+      "economics": "char 36 · exchange rate"
+    }
+  },
+  "706a7a2718c00ece1cf96e5510d8b8b9544b0b41e19aa5f531791e44378753fe": {
+    "source": "examples/algorithms/plot_betweenness_centrality.py",
+    "matches": {
+      "read": "L18"
+    },
+    "rules": {}
+  },
+  "9ee450873da44381bc1aef37cb25306c068322b339070a05e3d7adbe7c6966e9": {
+    "source": "https://doi.org/10.5281/zenodo.18229772",
+    "matches": {
+      "transport": "char 26 · Cycling"
+    },
+    "rules": {
+      "transport": "char 26 · Cycling"
+    }
+  },
+  "900fa1e25cef61ed9d8900fc438cf0d6b3ba6abf772e0ee4297e94ec51b1b7e4": {
+    "source": "https://doi.org/10.5067/gpmgv/olympex/gauges/data201",
+    "matches": {},
+    "rules": {}
+  },
+  "f18b340f2127a8fbf23568121306df313a14697af81f7aceb09c45f766a8ff68": {
+    "source": "https://doi.org/10.3886/e261261v1",
+    "matches": {
+      "ecology": "char 59 · species"
+    },
+    "rules": {
+      "ecology": "char 59 · species"
+    }
+  },
+  "076d1931741014dc41ebb5ac42e40626d9fddd394a22218b79c31eca4f82b8b0": {
+    "source": "https://doi.org/10.5066/p9iw5cl7",
+    "matches": {
+      "simulation": "char 60 · simulating",
+      "data compilation": "char 8 · compilation of"
+    },
+    "rules": {
+      "data compilation": "char 8 · compilation of"
+    }
+  },
+  "de96188bbd0927f9ab32fa8ff9fe9b1fb63282fce6b31f390fc91eaf3855847d": {
+    "source": "https://doi.org/10.57760/sciencedb.j00186.0012e",
+    "matches": {
+      "simulation": "char 11 · Monte Carlo"
+    },
+    "rules": {
+      "simulation": "char 11 · Monte Carlo"
+    }
+  },
+  "c76fa5c7956af6d610c8f43021a64c97afea241c366ae4f59deec83fb516be59": {
+    "source": "examples/geospatial/plot_delaunay.py",
+    "matches": {
+      "read": "L26"
+    },
+    "rules": {}
+  },
+  "5e3078995c0036ff42ada1ada7eb580cb505b826497b2331784ca4ce2f80dd47": {
+    "source": "https://doi.org/10.5284/1058970",
+    "matches": {},
+    "rules": {}
+  },
+  "657cecf52183c2b78696cd26ea5dea9f8ae4f98c076da29d1fdff71f9206eabe": {
+    "source": "https://doi.org/10.26093/cds/vizier.73942197",
+    "matches": {
+      "astronomy": "char 15 · galaxies"
+    },
+    "rules": {
+      "astronomy": "char 15 · galaxies"
+    }
+  },
+  "e9065debdcdfb47fb9ce6d277403ab3917191b97450294fe03e4db528de6c457": {
+    "source": "https://doi.org/10.15468/wtm3vb",
+    "matches": {
+      "ecology": "char 15 · Bird"
+    },
+    "rules": {}
+  },
+  "f83ac007ad73772aac321a1867e6c597ee58437bba0db6a9470bf6f4eacd8a0d": {
+    "source": "https://doi.org/10.5285/3d20ce5a-9115-4ad3-a55c-d51d66863757",
+    "matches": {
+      "earth science": "char 60 · rainfall"
+    },
+    "rules": {}
+  },
+  "e7324a2e1176bb71bdb2ebc05c2bde58e521e748bb46ad14278016a56c62ab59": {
+    "source": "https://doi.org/10.5281/zenodo.8164638",
+    "matches": {},
+    "rules": {}
+  },
+  "08a5b61725641de70be9e150a280df6943a4a4bb74b2e00282795735181e0029": {
+    "source": "https://doi.org/10.17632/w9352m7jd4.1",
+    "matches": {
+      "business": "char 34 · Business",
+      "transport": "char 7 · Transit",
+      "economics": "char 22 · Market"
+    },
+    "rules": {
+      "economics": "char 22 · Market"
+    }
+  },
+  "8228ebe3501cc677caed04b51ebff61679aa48532707294275c483b46936ce8b": {
+    "source": "https://doi.org/10.5281/zenodo.24354996",
+    "matches": {
+      "transport": "char 54 · cycling"
+    },
+    "rules": {
+      "transport": "char 54 · cycling"
+    }
+  },
+  "1722293ee1d36966fd783b56d753780e052b99dcd143a2b73a700252b7509cc1": {
+    "source": "src/claimed/components/deploy/deploy_watson_machine_learning.ipynb",
+    "matches": {},
+    "rules": {}
+  },
+  "4495ca427c0e34849162d4ad83e5743ebd56688b0cb7ea0cab8dabef61f51c96": {
+    "source": "setup.py",
+    "matches": {},
+    "rules": {}
+  },
+  "75a7b8bca86be8fabb538acdb69d7c26f24a5c8d69a77d6d4606dc42e489cb86": {
+    "source": "https://doi.org/10.7910/dvn/jzyhzo",
+    "matches": {
+      "health": "char 48 · cancer"
+    },
+    "rules": {}
+  },
+  "6ee7122b43ee13e76dd2441fb19f2e981d6045e6d39c583834bc0e0a3081ae02": {
+    "source": "https://doi.org/10.15493/saeon.fynbos.10000003",
+    "matches": {
+      "earth science": "char 41 · rainfall"
+    },
+    "rules": {}
+  },
+  "273bdbdfe33ecdcff3e63997f6d2cff1ea73dcb366f18774eaea8c6304316920": {
+    "source": "https://doi.org/10.5281/zenodo.22908869",
+    "matches": {
+      "ecology": "char 29 · species"
+    },
+    "rules": {
+      "ecology": "char 29 · species"
+    }
+  },
+  "9b361463b233a78270efefc19e8e86c5419ccd36aa407e0ecf6d1afd567028b3": {
+    "source": "examples/graph/plot_roget.py",
+    "matches": {},
+    "rules": {
+      "read": "L36"
+    }
+  },
+  "9cc54c4fe66ebc265fd4b56584b314de76402d19575c6987870ee4f07883b1d3": {
+    "source": "src/claimed/components/analyze/spark-ts-trends.ipynb",
+    "matches": {},
+    "rules": {}
+  },
+  "ae6da82c67493ecc883b907eec2f505ebeb7615025e83787471b542836a6f570": {
+    "source": "https://doi.org/10.3886/e255577v1",
+    "matches": {},
+    "rules": {}
+  },
+  "e0899dae465533ee3dca3c97d512854c830df673064e18ee85874af9930a6ef3": {
+    "source": "https://doi.org/10.6084/m9.figshare.28468872.v1",
+    "matches": {
+      "health": "char 33 · patient",
+      "survey": "char 51 · questionnaire"
+    },
+    "rules": {
+      "survey": "char 51 · questionnaire"
+    }
+  },
+  "94048cbc045e12cbce3d9c3e3494a128906e1b41a34932f5c867e07168288517": {
+    "source": "https://doi.org/10.4121/0c8beacc-039a-4098-9a40-40e5b74a771c",
+    "matches": {},
+    "rules": {}
+  },
+  "46398f39cda712aa97079448c5b2a73597f8b07e7c531bdf030bd22a95a61c91": {
+    "source": "https://doi.org/10.25824/redu/4mzo5c",
+    "matches": {
+      "health": "char 21 · mortality"
+    },
+    "rules": {}
+  },
+  "a02a937c8bc473857d322a396936bdc5c73d69d91a1e9595fa657e2518ee5e38": {
+    "source": "https://doi.org/10.4121/515929b1-f36e-404f-bfa4-f275f10d8099",
+    "matches": {
+      "transport": "char 40 · cycling"
+    },
+    "rules": {
+      "transport": "char 40 · cycling"
+    }
+  },
+  "b007ab06fe23426a1d0c63b68a27f485d8751256f10647627c26a727fb53325e": {
+    "source": "https://doi.org/10.71819/ahbgok",
+    "matches": {
+      "ecology": "char 28 · bird"
+    },
+    "rules": {}
+  },
+  "eba463eee24ec59b4403ae2b7ce7606cfba2bcf33ef1330b004911b6d3bcf013": {
+    "source": "https://doi.org/10.5281/zenodo.22697609",
+    "matches": {
+      "transport": "char 1 · Cycling"
+    },
+    "rules": {
+      "transport": "char 1 · Cycling"
+    }
+  },
+  "38160cf3f7749b842473e171181d2aff6d0823579569f4a00c8714a394f89874": {
+    "source": "https://doi.org/10.26093/cds/vizier.74360997",
+    "matches": {
+      "astronomy": "char 16 · galaxies"
+    },
+    "rules": {
+      "astronomy": "char 16 · galaxies"
+    }
+  },
+  "ab2c9c4dd0c161ec1d788a01fa45e5e9e105fd17a187dbf1cebd5e2d380cb9fd": {
+    "source": "docs/update_version_json.py",
+    "matches": {},
+    "rules": {}
+  },
+  "fc64e82df0d577eca28e8c33f2d7e1ffb285c614d12b7999a812cb3586ec8825": {
+    "source": "https://doi.org/10.15468/y8npxe",
+    "matches": {
+      "ecology": "char 13 · Bird",
+      "survey": "char 29 · Survey"
+    },
+    "rules": {}
+  },
+  "8de7e5e0756a85306e220c6087217a4a8fe7cce66bf52a06dc4eb3a23dd262fb": {
+    "source": "https://doi.org/10.17026/dans-xrq-3t93",
+    "matches": {},
+    "rules": {}
+  },
+  "230bcc86aed89540a5d68814510b0b9955121d4f158aa7a817502e2f7c252f8c": {
+    "source": "https://doi.org/10.5281/zenodo.22300917",
+    "matches": {
+      "ecology": "char 33 · species"
+    },
+    "rules": {
+      "ecology": "char 33 · species"
+    }
+  },
+  "0d55624e1c29d31eaff5ac8228288a913083e701b32c657b26d8d808ee6a73dc": {
+    "source": "https://doi.org/10.24435/materialscloud:m5-7p",
+    "matches": {
+      "simulation": "char 21 · Monte Carlo"
+    },
+    "rules": {
+      "simulation": "char 21 · Monte Carlo"
+    }
+  },
+  "fd422f97e179fee454deed6fd29be4c3a1b02dcdac956db3ebec7db4273f6fe2": {
+    "source": "https://doi.org/10.5281/zenodo.17981587",
+    "matches": {
+      "business": "char 49 · Consumer",
+      "economics": "char 25 · Inflation"
+    },
+    "rules": {
+      "economics": "char 25 · Inflation"
+    }
+  },
+  "3a0d64f2b1c702ae42b1abb67dae9a28ff39032bc7321656a84dd7a6e85df44c": {
+    "source": "https://doi.org/10.6084/m9.figshare.35027449.v1",
+    "matches": {
+      "ecology": "char 20 · Species"
+    },
+    "rules": {
+      "ecology": "char 20 · Species"
+    }
+  },
+  "3df93fe70971bea8ea4a9ebc953b213aba68189445cbc4d4c98446cdcbce7ec5": {
+    "source": "https://doi.org/10.6084/m9.figshare.5668210",
+    "matches": {
+      "transport": "char 79 · cycling"
+    },
+    "rules": {
+      "transport": "char 79 · cycling"
+    }
+  },
+  "675168497020bf4a29d516340eed5e3c4144915ce2c506f1f9861ea782c6918d": {
+    "source": "https://doi.org/10.17605/osf.io/rfaet",
+    "matches": {
+      "business": "char 15 · CONSUMER"
+    },
+    "rules": {}
+  },
+  "b6ee7094a33a7f10842009ba9006eaff0bc8516670847fb6893fe4e30388ff29": {
+    "source": "https://doi.org/10.18739/a23b5w84q",
+    "matches": {},
+    "rules": {}
+  },
+  "9c24c62ddbbaa774660b7e643c85dec4dd0a6c9fa09a70b9030a350ad5e1d628": {
+    "source": "https://doi.org/10.5281/zenodo.24239452",
+    "matches": {
+      "economics": "char 67 · Market"
+    },
+    "rules": {
+      "economics": "char 67 · Market"
+    }
+  },
+  "0de6722f404682fd94960f492d3da136c690205fffef578cfb584d55e97ca750": {
+    "source": "https://doi.org/10.7910/dvn/os5n7u",
+    "matches": {
+      "earth science": "char 1 · Atmospheric",
+      "simulation": "char 22 · Monte Carlo"
+    },
+    "rules": {
+      "simulation": "char 22 · Monte Carlo"
+    }
+  },
+  "38f025f38600b29ba763ecb8422bfc86fb434d7deacf2478b72ac2cc97fc402f": {
+    "source": "https://doi.org/10.6084/m9.figshare.28418343",
+    "matches": {
+      "social science": "char 1 · Demographic",
+      "health": "char 26 · mortality",
+      "trend analysis": "char 36 · trends in"
+    },
+    "rules": {
+      "social science": "char 1 · Demographic",
+      "trend analysis": "char 36 · trends in"
+    }
+  },
+  "50bf5d5ecd521a9b2afa963268a99ce1add489993df65b5fbe2a44987545c6c9": {
+    "source": "examples/stac_item/create_stac.ipynb",
+    "matches": {},
+    "rules": {}
+  },
+  "174fa2b68dc57f54cf2903fe8bf700c1ff453af03509d1923ba8fc0f4fc2897c": {
+    "source": "https://doi.org/10.5284/1147769",
+    "matches": {},
+    "rules": {}
+  },
+  "f9ee2b308eabe7facfe72044f5541ad5b26c2a81d75e6ee020b86236f44c951e": {
+    "source": "https://doi.org/10.4211/hs.923cf9a7a3bb49369a4e65d48237002b",
+    "matches": {
+      "computer science": "char 90 · machine learning"
+    },
+    "rules": {}
+  },
+  "b7f730389ba65c0219ccfb87ef6a7d6b49258a01a52f6a46efad692a729265a1": {
+    "source": "dask/dataframe/io/tests/test_csv.py",
+    "matches": {},
+    "rules": {}
+  },
+  "50756a7e18a371be2bdeccdf891dde4180652f2172b811219487aa797166c941": {
+    "source": "plotting/plot_results_repeated_runs.ipynb",
+    "matches": {
+      "write": "cell15:L12"
+    },
+    "rules": {}
+  },
+  "b71ddcde506e6245b2e3033a05a44436ed9414500c9d82bbbe048dd4ab8ef6cc": {
+    "source": "https://doi.org/10.5281/zenodo.25052067",
+    "matches": {
+      "ecology": "char 59 · Species",
+      "earth science": "char 23 · Environmental"
+    },
+    "rules": {
+      "ecology": "char 59 · Species"
+    }
+  },
+  "22081502fa52a27a2946e267e7b929040b67050cd27bc53030b7fc9653c42a49": {
+    "source": "https://doi.org/10.6084/m9.figshare.25699540.v1",
+    "matches": {
+      "transport": "char 1 · commuting"
+    },
+    "rules": {}
+  },
+  "8646efb2c28416066ec4560daad479465b5e8036e5ea3f4723090f2085d06195": {
+    "source": "docs/source/examples/Widget List.ipynb",
+    "matches": {},
+    "rules": {
+      "read": "cell77:L1"
+    }
+  },
+  "bd698615ab9eff61b782a3066cd1e54bb6893f90d4bd9514dd867864ffac9fad": {
+    "source": "https://doi.org/10.5281/zenodo.23200419",
+    "matches": {
+      "transport": "char 40 · railway"
+    },
+    "rules": {
+      "transport": "char 40 · railway"
+    }
+  },
+  "5aa01b6986f369f15770cbb8ece567764561c7083d353e110804d4e41bda58f0": {
+    "source": "https://doi.org/10.1285/i20356609v7i2p258",
+    "matches": {
+      "business": "char 26 · consumer"
+    },
+    "rules": {}
+  },
+  "7e1cd7a81eb207ba5a34ce36951c5b89bb689c0b393627e9887c0a3a85eb284e": {
+    "source": "https://doi.org/10.5281/zenodo.21979612",
+    "matches": {
+      "astronomy": "char 63 · supernova",
+      "simulation": "char 73 · simulations"
+    },
+    "rules": {
+      "astronomy": "char 63 · supernova",
+      "simulation": "char 73 · simulation"
+    }
+  },
+  "066be13b46cb5e91e7c5645e01f3f5a2cdbcc2d656903e2efc4f9fdc582e2c3c": {
+    "source": "https://doi.org/10.6084/m9.figshare.6151130.v2",
+    "matches": {
+      "transport": "char 1 · Commuting"
+    },
+    "rules": {}
+  },
+  "adb0f2489f04bc9c9ca602cb8aab9442a0b9060c961aed9102f42b71a6589d86": {
+    "source": "src/claimed/components/transform/image-tiling-with-metadata_adjustment.ipynb",
+    "matches": {},
+    "rules": {}
+  },
+  "5739d319ccf8e549d984b027c5cad2b95ec0f7cbd45b0ef1ea0b3aa8739b3e10": {
+    "source": "https://doi.org/10.17632/g7zfwsmg64.2",
+    "matches": {
+      "ecology": "char 29 · species"
+    },
+    "rules": {
+      "ecology": "char 29 · species"
+    }
+  },
+  "ad017e8d00f059a67d7d45544d65726fb34e7d56a5286b10394413fbc9fdd9ba": {
+    "source": "https://doi.org/10.26093/cds/vizier.22470071",
+    "matches": {
+      "astronomy": "char 34 · galaxies"
+    },
+    "rules": {
+      "astronomy": "char 34 · galaxies"
+    }
+  },
+  "dea9936781e8ddec4d49d9a2640e829537e25fb4409f432d3397e7f089c60aab": {
+    "source": "tests/testthat/resources/readcsv.R",
+    "matches": {
+      "read": "L2"
+    },
+    "rules": {
+      "read": "L2"
+    }
+  },
+  "01d85e3ca24c93c5ddd17a2a832a8d21cb4a979c3f9df99695c85ccb2b4b75c7": {
+    "source": "examples/geospatial/plot_lines.py",
+    "matches": {
+      "read": "L37"
+    },
+    "rules": {}
+  },
+  "fa215ba44def59d19b49d3fd37514de9cd6f5569b9075823cbc6db2369a97987": {
+    "source": "tests/testthat/test-teardown/test-teardown.R",
+    "matches": {},
+    "rules": {}
+  },
+  "0ae18cfb3369dc0d09798cb8cdd850deff09f4ad51d86516eaed805560989e81": {
+    "source": "https://doi.org/10.13012/b2idb-9329464_v1",
+    "matches": {
+      "biology": "char 248 · plant"
+    },
+    "rules": {}
+  },
+  "d48cf423acbf0ae5a2c39fcea97bec564c6cc08db3397fd66c6630182124b93f": {
+    "source": "scipy/sparse/tests/test_matrix_io.py",
+    "matches": {},
+    "rules": {}
+  },
+  "29099c8a8dea46216b9a6506fb4e455ddf743f8f45c5729c77535a05aee37648": {
+    "source": "docs/source/user-guide/graph/w_g_migration.ipynb",
+    "matches": {},
+    "rules": {}
+  },
+  "c8b3907a817b02bd0fa0c7a0b1411cd5e661b84ed18366fb905d306a36a07f96": {
+    "source": "https://doi.org/10.5281/zenodo.24838105",
+    "matches": {
+      "ecology": "char 50 · species"
+    },
+    "rules": {
+      "ecology": "char 50 · species"
+    }
+  },
+  "1854cdcb596ae08527fd7542701349da8d697901c42e7d3bc7cfda0f0b1b3324": {
+    "source": "https://doi.org/10.5281/zenodo.19134015",
+    "matches": {},
+    "rules": {}
+  },
+  "f4927662bd1850721d9bc71b4f014728a8183a6dbf89b98c4e0544c9d3fcbe99": {
+    "source": "https://doi.org/10.5066/p14mtez3",
+    "matches": {
+      "data compilation": "char 36 · compilation of"
+    },
+    "rules": {
+      "data compilation": "char 36 · compilation of"
+    }
+  },
+  "fb6120fdb11e754b7750bf7b276abbf4214cf837d94a3fefe5972f11b4ab6570": {
+    "source": "https://doi.org/10.17632/66mdjy8mnx.1",
+    "matches": {
+      "health": "char 36 · Patient",
+      "survey": "char 44 · Questionnaire"
+    },
+    "rules": {
+      "survey": "char 44 · Questionnaire"
+    }
+  },
+  "5e4587628e529f0989b3fe20be557076d786de50a426297f4ae7a85d57d920b7": {
+    "source": "https://doi.org/10.1594/pangaea.972993",
+    "matches": {
+      "data compilation": "char 3 · compilation of"
+    },
+    "rules": {
+      "data compilation": "char 3 · compilation of"
+    }
+  },
+  "cbd300b91b8fd8fb75c9c29cf5b88edd67b605f9331f693f14081a5aedd4fed3": {
+    "source": "https://doi.org/10.5281/zenodo.23717992",
+    "matches": {
+      "ecology": "char 7 · Species"
+    },
+    "rules": {
+      "ecology": "char 7 · Species"
+    }
+  },
+  "049389f247140222b791c956135c4102b923fbac20a32f3ad477fb3790b2e4e7": {
+    "source": "https://doi.org/10.15468/psv8j2",
+    "matches": {
+      "ecology": "char 55 · Bird"
+    },
+    "rules": {
+      "ecology": "char 158 · species"
+    }
+  },
+  "761945b33496b4b1ee617561bd031a2081b989a869bb3a76644ec234ff504d08": {
+    "source": "https://doi.org/10.34740/kaggle/ds/3230477",
+    "matches": {
+      "business": "char 1 · Consumer"
+    },
+    "rules": {}
+  },
+  "49f40b7217b217ecc0af9e2c0b15ef5fa0ae4e66be625b19565f4429b41d4e68": {
+    "source": "https://doi.org/10.6084/m9.figshare.5129620.v1",
+    "matches": {
+      "health": "char 29 · Treatment",
+      "survey": "char 108 · Questionnaire"
+    },
+    "rules": {
+      "survey": "char 108 · Questionnaire"
+    }
+  },
+  "f1a5caaf1bd0f83e0ec05ef1b421cb38973d3413ed5096d15afdb052c556a733": {
+    "source": "https://doi.org/10.6084/m9.figshare.31645543.v2",
+    "matches": {
+      "transport": "char 33 · cycling"
+    },
+    "rules": {
+      "transport": "char 33 · cycling"
+    }
+  },
+  "249bc3caad80e0b1dcf3b1e6d41be0694fc0bb4c9d568f00ef03374f7c14ea44": {
+    "source": "https://doi.org/10.5281/zenodo.17064649",
+    "matches": {
+      "survey": "char 132 · survey"
+    },
+    "rules": {}
+  },
+  "4a9f143ffff0ba31fe615ef859d5171c47ad201e5028e8a5ba47e8a6574b6232": {
+    "source": "https://doi.org/10.7910/dvn/12ly6z",
+    "matches": {
+      "social science": "char 62 · Population Census",
+      "transport": "char 15 · Commuting"
+    },
+    "rules": {}
+  },
+  "1b781f34841976556d9ad3f1612ce954ba5c88ddec1eada3528d59142953a33a": {
+    "source": "https://doi.org/10.1594/pangaea.980764",
+    "matches": {
+      "ecology": "char 42 · species",
+      "data compilation": "char 17 · compilation of"
+    },
+    "rules": {
+      "ecology": "char 42 · species",
+      "data compilation": "char 17 · compilation of"
+    }
+  },
+  "bb07b7979baa10d3f5872c11e0959903a42d23b77cda0aaea8da6708ffd39946": {
+    "source": "https://doi.org/10.5281/zenodo.23538945",
+    "matches": {
+      "astronomy": "char 46 · supernova",
+      "classification": "char 56 · classification"
+    },
+    "rules": {
+      "astronomy": "char 46 · supernova"
+    }
+  },
+  "3348866ef898b4b1878cf092c5284e58ededc4a4a71685d05133b4463f9a1bf4": {
+    "source": "https://doi.org/10.3886/e182342v2",
+    "matches": {
+      "economics": "char 69 · Market"
+    },
+    "rules": {
+      "economics": "char 69 · Market"
+    }
+  },
+  "6133709f1c13a542a301fa3dd9717c5a69113e05f974fca5ebe43163872919fd": {
+    "source": "data-raw/dyn-surv-metrics/collect_metrics.R",
+    "matches": {},
+    "rules": {}
+  },
+  "0f145ee2be3767df3bd989af0ccf8bf0f962eb049ea6fc7d1edc0baddb4c28bf": {
+    "source": "https://doi.org/10.26093/cds/vizier.35980049",
+    "matches": {
+      "astronomy": "char 37 · galaxies"
+    },
+    "rules": {
+      "astronomy": "char 37 · galaxies"
+    }
+  },
+  "c25e5ab46b86ddd3b934da3a81886603746a94d604833cbfc399920ca00b83e9": {
+    "source": "https://doi.org/10.15468/j95m6t",
+    "matches": {
+      "ecology": "char 19 · species"
+    },
+    "rules": {
+      "ecology": "char 19 · species"
+    }
+  },
+  "cfa51fcfa0ff7b5301ad947e582832ffbd66645c7a7f027914139be2c9277257": {
+    "source": "docs/source/scripts/scheduling.py",
+    "matches": {
+      "write": "L91"
+    },
+    "rules": {}
+  },
+  "d75d0f4971db1933495c9b671c440492f59f5d81f5aab0d8d5786141fb6a96eb": {
+    "source": "https://doi.org/10.16904/envidat.395",
+    "matches": {},
+    "rules": {}
+  },
+  "85c459740748acada2726a127fab320321b3030744e1a38eb5e46f5d77768a5e": {
+    "source": "https://doi.org/10.7910/dvn/lgkqwt",
+    "matches": {
+      "business": "char 27 · Consumer",
+      "economics": "char 9 · Exchange Rate"
+    },
+    "rules": {
+      "economics": "char 9 · Exchange Rate"
+    }
+  },
+  "33429a8f215f157e3a73354bd5a1d74efb4f8800c81f2e7230aa4fd4110f793a": {
+    "source": "smoketests/test.R",
+    "matches": {},
+    "rules": {}
+  },
+  "0006bfce753350ee25690f4e7a58f8080d27fa80fab23288f6712616643603f8": {
+    "source": "https://doi.org/10.5878/cwns-5q81",
+    "matches": {
+      "ecology": "char 81 · species"
+    },
+    "rules": {
+      "ecology": "char 81 · species"
+    }
+  },
+  "96fe5d092947456b5b315a6a2eba8b1d0aaaa14a74331bf08d1ad54a89320b23": {
+    "source": "https://doi.org/10.5066/p9o69x6e",
+    "matches": {
+      "earth science": "char 107 · earthquake",
+      "data compilation": "char 36 · compilation of"
+    },
+    "rules": {
+      "data compilation": "char 36 · compilation of"
+    }
+  },
+  "8fb43e7471879928e30b95be71a50683e6bc1a3489c8e8f840babe21c007406c": {
+    "source": "scipy/special/_generate_pyx.py",
+    "matches": {},
+    "rules": {}
+  },
+  "1c746b560f8aa6f64438d5e520d31445988552f0281d211291424a56001c5305": {
+    "source": "https://doi.org/10.34740/kaggle/dsv/11960067",
+    "matches": {
+      "business": "char 10 · Consumer"
+    },
+    "rules": {}
+  },
+  "f01a4a944d38f6da5672b1af9d6d49e55aa3a035ac3edb672adca53d5b1f9224": {
+    "source": "plotting/plot_results_repeated_runs.ipynb",
+    "matches": {
+      "read": "cell5:L1"
+    },
+    "rules": {
+      "read": "cell5:L1"
+    }
+  },
+  "7ec8503b8412bbd37699563fa481edd1a782c4070d6fd89b4da51898fea23e01": {
+    "source": "plotting/plot_results_mlflow.ipynb",
+    "matches": {
+      "read": "cell3:L55"
+    },
+    "rules": {}
+  },
+  "58d728aaef54919cae172143d5cca86b83235235b5787ad60a743d75c3d23f2a": {
+    "source": "https://doi.org/10.6084/m9.figshare.30892127",
+    "matches": {
+      "ecology": "char 31 · species",
+      "earth science": "char 54 · climate"
+    },
+    "rules": {
+      "ecology": "char 31 · species"
+    }
+  },
+  "33ae6c7f36759d92963bb5541b1dc76613f1292824810863c7ec1410a186a1b4": {
+    "source": "https://doi.org/10.57760/sciencedb.019yq",
+    "matches": {
+      "biology": "char 51 · plant",
+      "ecology": "char 57 · species"
+    },
+    "rules": {
+      "ecology": "char 57 · species"
+    }
+  },
+  "25e31d11f5a066a66139127fd020268c2b450084e1c314c354db972cfdc17f10": {
+    "source": "https://doi.org/10.1594/pangaea.986730",
+    "matches": {
+      "data compilation": "char 10 · compilation of"
+    },
+    "rules": {
+      "data compilation": "char 10 · compilation of"
+    }
+  },
+  "4aa087f9dd122a730d7c0a2ef090af608e27f00c452fdb0f176b967ef81686e5": {
+    "source": "https://doi.org/10.15468/atqllv",
+    "matches": {
+      "ecology": "char 6 · Bird"
+    },
+    "rules": {}
+  },
+  "85b44fb01e386f1225ef24611c3642d7eb8036ed57370a4be545f6de41c2a747": {
+    "source": "https://doi.org/10.7284/169443",
+    "matches": {},
+    "rules": {}
+  },
+  "4bfec9fd8c566da7f617b7db58504ef4fac7fe618b35a299e75d647e57699486": {
+    "source": "tests/testthat/test-trace.R",
+    "matches": {},
+    "rules": {}
+  },
+  "35bbcf6309b9e5d8a4788b720000d07506f1f3019560421e62bc55bafc33276e": {
+    "source": "https://doi.org/10.5281/zenodo.22804730",
+    "matches": {
+      "transport": "char 40 · cycling"
+    },
+    "rules": {
+      "transport": "char 40 · cycling"
+    }
+  },
+  "dd1c8febee264e9663b2d7e77793a0cd9da81a4b123eac46237a887e7b25655f": {
+    "source": "https://doi.org/10.7910/dvn/l3jh6y/xkq0e4",
+    "matches": {
+      "business": "char 1 · Consumer"
+    },
+    "rules": {}
+  },
+  "ab3610bfadfdf7c688fcdbfbcf72a6177d2867e50bfb7ff581106f29f5fd386d": {
+    "source": "https://doi.org/10.5281/zenodo.25119755",
+    "matches": {
+      "transport": "char 83 · railway"
+    },
+    "rules": {
+      "transport": "char 83 · railway"
+    }
+  },
+  "47105f058aa9571e6b057f00a3c6db127c6c209f0f57ff6cb23d8ad694588fa7": {
+    "source": "R/release.R",
+    "matches": {},
+    "rules": {}
+  },
+  "c6a33137bd10ce7c595018ecfe17bafe7718341245207af24b12d279cd758dd0": {
+    "source": "https://doi.org/10.5281/zenodo.22646194",
+    "matches": {
+      "ecology": "char 26 · bird"
+    },
+    "rules": {}
+  },
+  "b532089f9437934ef65d1e98771600322428aa347833cc396b548a4baa3bc5d9": {
+    "source": "tests/testthat/test-file_exists.R",
+    "matches": {},
+    "rules": {}
+  },
+  "d44cdcbe78e3310b9e2e201d0faa91f2080817a42c7d8ec73b95055f97f85ac3": {
+    "source": "https://doi.org/10.6084/m9.figshare.34901793",
+    "matches": {
+      "health": "char 1 · Patient",
+      "survey": "char 21 · Questionnaire"
+    },
+    "rules": {
+      "survey": "char 21 · Questionnaire"
+    }
+  },
+  "34b1fcd2d854f4e7edfa07544609dc00e82b4efa6bb4c9b5d060326cf3c4c541": {
+    "source": "https://doi.org/10.15468/8m4ve7",
+    "matches": {
+      "ecology": "char 23 · bird"
+    },
+    "rules": {}
+  },
+  "82889624b9da2a6a06a3547810683be040dc5acc64ee1bb717b0b7b05db14225": {
+    "source": "https://doi.org/10.3886/e154541v1",
+    "matches": {
+      "social science": "char 9 · Education",
+      "economics": "char 29 · Market"
+    },
+    "rules": {
+      "economics": "char 29 · Market"
+    }
+  },
+  "5aa76b29a794fd96b610b8983af3678446732e43f30f5c505f0e59a42f3dbff9": {
+    "source": "https://doi.org/10.57760/sciencedb.18500",
+    "matches": {
+      "simulation": "char 1 · Monte Carlo"
+    },
+    "rules": {
+      "simulation": "char 1 · Monte Carlo"
+    }
+  },
+  "4952dd656239144075c70078d29ea7949e9f86ae264ae5a07b4d0a66fe96243e": {
+    "source": "https://doi.org/10.6084/m9.figshare.12211286.v1",
+    "matches": {
+      "health": "char 33 · clinical",
+      "survey": "char 64 · questionnaire"
+    },
+    "rules": {
+      "health": "char 33 · clinical trial",
+      "survey": "char 64 · questionnaire"
+    }
+  },
+  "4c491d670137ecd28a9de18d172bc83f0ce72b29db49d85c7ee224e3ef95441b": {
+    "source": "https://doi.org/10.26093/cds/vizier.51480075",
+    "matches": {
+      "astronomy": "char 19 · galaxies"
+    },
+    "rules": {
+      "astronomy": "char 19 · galaxies"
+    }
+  },
+  "f3207e725dfcdb5d07313726a9933359c58cc9878e21c26cd079db0ca9d7a067": {
+    "source": "https://doi.org/10.5281/zenodo.24207458",
+    "matches": {
+      "business": "char 33 · Consumer",
+      "economics": "char 89 · Inflation"
+    },
+    "rules": {
+      "economics": "char 89 · Inflation"
+    }
+  },
+  "ce686d39f1c3d8f74489c4fd7ab9398b9762ffc2d928f75f2e592bedd2d7d142": {
+    "source": "https://doi.org/10.5067/namma/gauge/data201",
+    "matches": {},
+    "rules": {}
+  },
+  "c242f03706d898b0cf2ca180820aeebf38c332f3d36c5222bd8341cce337681e": {
+    "source": "https://doi.org/10.48668/kfrzfi",
+    "matches": {
+      "health": "char 30 · mortality",
+      "trend analysis": "char 40 · trends of"
+    },
+    "rules": {}
+  },
+  "5078639be2b89968fb1d6c0eb22d75d50e9c2fcd097b3b7466f2b1c9963f9f6b": {
+    "source": "R/reporter-check.R",
+    "matches": {
+      "write": "L71"
+    },
+    "rules": {}
+  },
+  "df7c4753ba1a3ac38d9a13ccd15f5f3e22992c6aca98c63cc580d9e5cb77154f": {
+    "source": "https://doi.org/10.26093/cds/vizier.72381171",
+    "matches": {
+      "astronomy": "char 29 · Galaxies"
+    },
+    "rules": {
+      "astronomy": "char 29 · Galaxies"
+    }
+  },
+  "edd7c947d8d0e3be99c5ac737ee34a86ae2cb1a845a2a53e9e531ce3f10562d7": {
+    "source": "https://doi.org/10.6073/pasta/65eb08bb384389c8e427dd108d82ca75",
+    "matches": {},
+    "rules": {}
+  },
+  "d3ae6cf257c7bc8b304ca13d8bb224f9eb54f4f7d079fa61f5e71a3992a933ed": {
+    "source": "src/claimed/components/input/input-codenet-LangClass.ipynb",
+    "matches": {},
+    "rules": {}
+  },
+  "61e364d951dfb8438e217f70ec533588a7344aa4d5459afe93f043914415a0f3": {
+    "source": "https://doi.org/10.6084/m9.figshare.29609615",
+    "matches": {
+      "transport": "char 35 · railway"
+    },
+    "rules": {
+      "transport": "char 35 · railway"
+    }
+  },
+  "443533cb5c514ba792edd395a63291fbb2b8512abd0924b9eff3ee76f89542b5": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "0437be822ad3dbdd8ed0f6e71cff821c487380eb050a8baf027409ede558ebdf": {
+    "source": "x.py",
+    "matches": {
+      "read": "L1"
+    },
+    "rules": {
+      "read": "L1"
+    }
+  },
+  "9146cd705a7ddb4e0afea756df08306845e1452480aa6c1dec86ba141517ce69": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "ab3183759a7123f27ed84e1bfe4f9244c9575ac5c00c796f4014b1ae86c591cb": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {
+      "read": "L1"
+    }
+  },
+  "bda209bbf509a8aa9998ca153e6e94c1334c2167a61c70acfc0a512b69341d03": {
+    "source": "x.R",
+    "matches": {},
+    "rules": {}
+  },
+  "bfa33c16229982fa851e7b4f2377b0833bffa5b9f730a4742727dda39eedf0fb": {
+    "source": "x.R",
+    "matches": {
+      "read": "L1"
+    },
+    "rules": {}
+  },
+  "8760f751f65e71bb05360a8d819374ff5a707c0bb1d8a38e190b85e06bb9df4f": {
+    "source": "x.R",
+    "matches": {},
+    "rules": {}
+  },
+  "6807d367cb39014a3244622ac1e94e317808c106213da1d07e19da79f195d65f": {
+    "source": "x.R",
+    "matches": {
+      "write": "L1"
+    },
+    "rules": {
+      "write": "L1"
+    }
+  },
+  "2600b20837b860b5527acd199dc5d4a1f886dd029488daad00cb633dffa1b06b": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "b33a1034b4b795c271e4276eef4e75115012f53cc971e2f540a5fa51e4cb654c": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {
+      "write": "L1"
+    }
+  },
+  "3049d3ee89d740e706fc05ddaa41be1934921e29d273a6dea69c925f95d6c68e": {
+    "source": "x.R",
+    "matches": {},
+    "rules": {}
+  },
+  "c300adf7f67825c0a563dc0a32ebb2f4c9d9c6f8a192b031e12e8dfa2fc2023a": {
+    "source": "x.R",
+    "matches": {
+      "read": "L1"
+    },
+    "rules": {
+      "read": "L1"
+    }
+  },
+  "786d21c85ae80f81c61c18bae45195a406b5fea103e9df7c8a545024cd3729d5": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "40a8d903167792cd66f333975899a7a1642f297603f5e35524ab53e2f97e8d40": {
+    "source": "x.py",
+    "matches": {
+      "write": "L1"
+    },
+    "rules": {
+      "write": "L1"
+    }
+  },
+  "6cb2ddaaf57f6520e3de33ab5e4fb5bcebfe697dfd7baa54324f57319767dba6": {
+    "source": "x.R",
+    "matches": {},
+    "rules": {}
+  },
+  "646f51886ce44d22c6eb0a47934810e05dabb21d5559484e084ca962f0dc3646": {
+    "source": "x.R",
+    "matches": {
+      "read": "L1"
+    },
+    "rules": {
+      "read": "L1"
+    }
+  },
+  "84302a5a66cc75cf8972d403e5dc476a0a07b1b7302072e60cc4eee3cf4766ce": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "15ec47ce1966a9296ec5c57e9598ea1861b1aacb315ec08ee6de0a3b9fad5f2a": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {
+      "write": "L1"
+    }
+  },
+  "92492ded64e01f79415b89169fc259883a92c8660d67cfd175f4c78eb65ff02e": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "5eeab6b6c7388b12fe2afca7af28c2b7e81130e167ab0fb3ef3ecec44f7a98d8": {
+    "source": "x.py",
+    "matches": {
+      "read": "L1",
+      "write": "L2",
+      "both": "L1 + L2"
+    },
+    "rules": {
+      "read": "L1",
+      "write": "L2",
+      "both": "L1 + L2"
+    }
+  },
+  "e0b9058977a2f12a46e6c509321d96a1816976a602907065e2b4e61f4f19adaa": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "850c46d2e6b38f860a500c627b73f69a237123fd9cb31120f44569fe13ff99c1": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {
+      "read": "L1"
+    }
+  },
+  "69a9fba720123f5f92fe7a2c7f41e7cb9bafa567bacef32ae4f5972e26227a3a": {
+    "source": "x.R",
+    "matches": {},
+    "rules": {}
+  },
+  "307e8cb894fb6c716c530fa73344b7ebe45c871e361c04de894cdb6d6c27dcb2": {
+    "source": "x.R",
+    "matches": {
+      "write": "L1"
+    },
+    "rules": {}
+  },
+  "367d475940fd5413d205eabae11ff1cd90ee93b9fb73416779c6cc61a2e7c60c": {
+    "source": "man/Affairs.Rd",
+    "matches": {
+      "social science": "char 1355 · education",
+      "classification": "char 1717 · classification",
+      "survey": "char 155 · survey"
+    },
+    "rules": {}
+  },
+  "289d71bf2d50650f081439405f41795d6dd79747fd8ef8629c365e8cdb87a764": {
+    "source": "man/ais.Rd",
+    "matches": {
+      "health": "char 1374 · Medicine"
+    },
+    "rules": {}
+  },
+  "72dbb0486ce0a01307dc1fe814374d8c1ef10ccd72d128332fb0ef4512040c12": {
+    "source": "man/BudgetFood.Rd",
+    "matches": {
+      "social science": "char 93 · Households",
+      "economics": "char 1070 · Economics"
+    },
+    "rules": {}
+  },
+  "7772d4215c8442a57a5e98cf1cd28052645a6afed16e30a61edf42f2f414fa64": {
+    "source": "man/Galton.Rd",
+    "matches": {
+      "regression": "char 478 · Regression"
+    },
+    "rules": {}
+  },
+  "6fcf223902b100fcc4649dfe4c780ef747c08ef8c9b0bb2be21d4d96606a776e": {
+    "source": "man/Auto.Rd",
+    "matches": {
+      "transport": "char 133 · vehicles"
+    },
+    "rules": {}
+  },
+  "5b053eafd6916c5e871cb88d60d9a7ff0b513f3ee5615299d9506ffd1a53d0b9": {
+    "source": "man/People.Rd",
+    "matches": {},
+    "rules": {}
+  },
+  "4e1f5ff3cb5def5256f51dbde2b390aa343fdfddbdf764169d75bcd447e193cd": {
+    "source": "man/ACS.Rd",
+    "matches": {
+      "social science": "char 902 · households",
+      "economics": "char 377 · Income",
+      "health": "char 654 · health",
+      "survey": "char 65 · Survey"
+    },
+    "rules": {}
+  },
+  "97a02f3889715b79bde49aac0904fa79bd15131b4654b4d212a4349a251e19c2": {
+    "source": "man/Animals.Rd",
+    "matches": {
+      "ecology": "char 157 · Species",
+      "regression": "char 545 · Regression"
+    },
+    "rules": {
+      "ecology": "char 157 · Species"
+    }
+  },
+  "5131f8ed0220c9c85b4ca467261ff036a358ffecaae74946e35b1d9df1657328": {
+    "source": "man/NHANES.Rd",
+    "matches": {
+      "ecology": "char 1042 · population of",
+      "health": "char 611 · Health",
+      "survey": "char 559 · survey"
+    },
+    "rules": {}
+  },
+  "7eeb5b30590d59069a44a253def20b03fbfeba3245ef596cdb78937a2b29066c": {
+    "source": "man/Backpack.Rd",
+    "matches": {
+      "survey": "char 767 · survey"
+    },
+    "rules": {}
+  },
+  "76d2334f6fcd7d4c7570a67be26a21b3915b9ec650818146e5bec2331ab864de": {
+    "source": "man/ratkowsky.onions.Rd",
+    "matches": {
+      "biology": "char 285 · plants",
+      "regression": "char 474 · linear Regression"
+    },
+    "rules": {
+      "regression": "char 474 · linear Regression"
+    }
+  },
+  "814d59297d1c2de3cd0b103644e0002c077d80dc960aa260017372b691844eed": {
+    "source": "man/babynames.Rd",
+    "matches": {},
+    "rules": {}
+  },
+  "8b8c3970620f00ec935b4ad8c31097c4012922eb97e2e2ca125561291f94a49d": {
+    "source": "man/Davis.Rd",
+    "matches": {
+      "social science": "char 618 · Education",
+      "regression": "char 853 · Regression"
+    },
+    "rules": {}
+  },
+  "ae05645030e1a558595e823e467e123c1477ba824ee2605299cda766815de349": {
+    "source": "man/avocado.Rd",
+    "matches": {
+      "business": "char 172 · sales"
+    },
+    "rules": {}
+  },
+  "143be2d1902a69a02a946b467b553042beadaccf54cbf0bd35d1f6c8c6f5b702": {
+    "source": "man/movies.Rd",
+    "matches": {},
+    "rules": {}
+  },
+  "03f5db96470e3d38a7cb80899ba8e0fb99cf1224576e2b16fd2aa0850af93141": {
+    "source": "man/hflights.Rd",
+    "matches": {
+      "transport": "char 23 · flights",
+      "earth science": "char 1532 · weather"
+    },
+    "rules": {
+      "transport": "char 23 · flights"
+    }
+  },
+  "f0ecc5f94c2bb84b9fd98c8020f252017931843466eef2023f530f051b397f7c": {
+    "source": "man/sleepstudy.Rd",
+    "matches": {},
+    "rules": {}
+  },
+  "cedda056023af9c633e8b5aa1b21d1491e8e77253008e78e67f3f4bb00b3dd55": {
+    "source": "man/mydata.Rd",
+    "matches": {
+      "data compilation": "char 337 · compiled from"
+    },
+    "rules": {}
+  },
+  "e0e78e0f20b376f6ab0f38ae9a4dce99b991d396d88fbbb9722571c174df56cc": {
+    "source": "man/LOTI.Rd",
+    "matches": {
+      "earth science": "char 141 · Ocean"
+    },
+    "rules": {
+      "earth science": "char 374 · temperature anomal"
+    }
+  },
+  "49a27552a7ba58418025c2fa9057f0925a6eb108ece6603b6ab4f1a6e0a3667b": {
+    "source": "man/pbc.Rd",
+    "matches": {
+      "health": "char 151 · disease"
+    },
+    "rules": {}
+  },
+  "9193703499844290985d0c4e1fbeb5af847c0f123667f730914a6f5739862b89": {
+    "source": "man/mite.Rd",
+    "matches": {
+      "ecology": "char 429 · species",
+      "earth science": "char 486 · environmental"
+    },
+    "rules": {
+      "ecology": "char 429 · species"
+    }
+  },
+  "f2edf581a16e965045eb750f9da495c07a44685fd042dc3471cc75a4a03e2867": {
+    "source": "man/wage1.Rd",
+    "matches": {
+      "social science": "char 289 · education",
+      "business": "char 967 · retail",
+      "economics": "char 228 · wage",
+      "survey": "char 1559 · Survey"
+    },
+    "rules": {}
+  },
+  "a5a11c2471438247999245b3318bd9bf9a52d95ac986136075d62fc776c8df9c": {
+    "source": "man/fat.Rd",
+    "matches": {
+      "social science": "char 1246 · Education"
+    },
+    "rules": {}
+  },
+  "1cfebde8b8bcf76db34dfa685bf416111c75472097d00d46fd5586ffb439cd44": {
+    "source": "man/HELPrct.Rd",
+    "matches": {
+      "health": "char 146 · Health"
+    },
+    "rules": {
+      "health": "char 455 · Epidemiolog"
+    }
+  },
+  "a5fd33d2b97643a7becc058b13273b4a2846eeeaccc700e2ecd8e88058623bd6": {
+    "source": "man/tongue.Rd",
+    "matches": {},
+    "rules": {}
+  },
+  "1f4be31e61373470a8ced1cb2b946d7c47c1f0859d63c9c6d1253a1c1856982a": {
+    "source": "man/starsCYG.Rd",
+    "matches": {
+      "astronomy": "char 92 · Star",
+      "regression": "char 1204 · Regression"
+    },
+    "rules": {}
+  },
+  "eb92d407af04f76143539cdb9855350a8a07b90f7bc3d8c2a95ef179fcd932a2": {
+    "source": "man/BostonHousing.Rd",
+    "matches": {
+      "computer science": "char 1842 · Machine Learning",
+      "business": "char 761 · retail"
+    },
+    "rules": {}
+  },
+  "5b30bcda49472037f61179aff327b9e7ce8fac3b239f36b1df99045674cc2e1b": {
+    "source": "man/Arthritis.Rd",
+    "matches": {
+      "health": "char 68 · Treatment"
+    },
+    "rules": {
+      "health": "char 150 · clinical trial"
+    }
+  },
+  "6e6840dc1fd000b416b5ea750264eb9cf6502a3cc0c4ac9c2c08a1bee4696018": {
+    "source": "man/Heights.Rd",
+    "matches": {
+      "regression": "char 834 · Linear Regression"
+    },
+    "rules": {
+      "regression": "char 834 · Linear Regression"
+    }
+  },
+  "3779340a22adb3c8fbda3656f05330efcb208d5514f46a528687698ebb6da083": {
+    "source": "man/ice.river.Rd",
+    "matches": {
+      "earth science": "char 662 · precipitation"
+    },
+    "rules": {}
+  },
+  "1b0eafb088a65630a798e34d13e6299982365cf7ad09293085cbebd80747acb1": {
+    "source": "x.R",
+    "matches": {
+      "write": "L1"
+    },
+    "rules": {
+      "write": "L1"
+    }
+  },
+  "e770a78f1cc42745de634478c9a7ee4058eeca639986234824c0c2816b401d4d": {
+    "source": "x.R",
+    "matches": {
+      "read": "L1"
+    },
+    "rules": {
+      "read": "L1"
+    }
+  },
+  "723e6a372cbb368bcc4de489e3877e1292422e4b32e787dee85f9d5d7eb0598e": {
+    "source": "x.py",
+    "matches": {
+      "read": "L1"
+    },
+    "rules": {
+      "read": "L2",
+      "write": "L3",
+      "both": "L2 + L3"
+    }
+  },
+  "e0d9e3e2ce2786a647320f07a1ad801ef4026b725f15c284bca55b3f711bca01": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {
+      "read": "L1"
+    }
+  },
+  "bfa2549dd6b4b87a15a9f51295d026a12e422885d8c134b6263a6a99b6cbccaf": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {
+      "write": "L1"
+    }
+  },
+  "1c7ba81f153049cb460db95d33049cb50f0939f74f8bfb1fc79e31ec3927c0ab": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "de5f3056f49215aedc7fd908ccdf74f8de25745b561ad9ae061626034250c4c6": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "2da9f2011743f81ed129cf9e215e6546340baa5ead4c35961115ae8145ee3f77": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "0b2ca72734d9189e64c52aab8f1d75ed13ec41ecc7d2ea3de7aa74bc90d9985c": {
+    "source": "x.R",
+    "matches": {},
+    "rules": {}
+  },
+  "f31578b982ab6455d01d1319d22a3ad828d2993d34224e43102c33b8a72de532": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {}
+  },
+  "26fd863edc339fd134dd3f3edd4bdaf9ceae7535d029ef6378c09eab2eed0614": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {
+      "read": "L2"
+    }
+  },
+  "f352c959103aaa05125cd9131bb76f4dcd1e1a34d71bbef5594c78fc41e91675": {
+    "source": "x.py",
+    "matches": {},
+    "rules": {
+      "write": "L2"
+    }
+  },
+  "f2d40bcf725ec4ce08063d08b6684b08223df82370f091c3d86e8b4242d8ea38": {
+    "source": "https://archive.ics.uci.edu/dataset/1/abalone",
+    "matches": {},
+    "rules": {}
+  },
+  "f3e84110624b8c4315f937db208c9b5c42888f46e3847fdcc6bcdda0cc5840b7": {
+    "source": "https://archive.ics.uci.edu/dataset/2/adult",
+    "matches": {
+      "social science": "char 79 · census data",
+      "economics": "char 30 · income"
+    },
+    "rules": {
+      "social science": "char 79 · census data"
+    }
+  },
+  "c3d3e75617e5dc64fb4fb221036088fac02805047fbe3597d6d4e29334a875a9": {
+    "source": "https://archive.ics.uci.edu/dataset/3/annealing",
+    "matches": {},
+    "rules": {}
+  },
+  "cda626b6f4852ceb57a4de2b9d42ccd2fdd9a99ed7685bdf3f69ac6016eb223e": {
+    "source": "https://archive.ics.uci.edu/dataset/8/audiology+standardized",
+    "matches": {},
+    "rules": {}
+  },
+  "105bac891ec40248088ac869f3892d48d7a6355b8427c572981863d0e796ff03": {
+    "source": "https://archive.ics.uci.edu/dataset/12/balance+scale",
+    "matches": {},
+    "rules": {}
+  },
+  "8cfc07b7734c6d06eba145728482b7b7b4eae4babe98f029295f0fff201519e0": {
+    "source": "https://archive.ics.uci.edu/dataset/13/balloons",
+    "matches": {},
+    "rules": {}
+  },
+  "1f0592555187dc9298135d9ce35372ab273f02f74da38d58661ff07a303e0e83": {
+    "source": "https://archive.ics.uci.edu/dataset/14/breast+cancer",
+    "matches": {
+      "computer science": "char 236 · machine learning",
+      "health": "char 8 · Cancer"
+    },
+    "rules": {}
+  },
+  "cf6b371bd5af224a17b4d137f3cdd5ff17a4e45f19ac9e69a649d685e300db4c": {
+    "source": "https://archive.ics.uci.edu/dataset/15/breast+cancer+wisconsin+original",
+    "matches": {
+      "health": "char 8 · Cancer"
+    },
+    "rules": {}
+  },
+  "3a3fb1e217b4137d4ebc5fbe698d364888887a6f35199156a9803f0ff9a5e25b": {
+    "source": "https://archive.ics.uci.edu/dataset/16/breast+cancer+wisconsin+prognostic",
+    "matches": {
+      "health": "char 8 · Cancer"
+    },
+    "rules": {}
+  },
+  "973f634515ade0659923bcfabfdaf4cfd488e57891cd1bf1be4bb21ebd0a57a4": {
+    "source": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+    "matches": {
+      "health": "char 8 · Cancer"
+    },
+    "rules": {}
+  },
+  "3650c59a5b96d6df2ff53d60616abd4008131cf34b25657a7e22d99097e88585": {
+    "source": "https://archive.ics.uci.edu/dataset/20/census+income",
+    "matches": {
+      "social science": "char 63 · census data",
+      "economics": "char 8 · Income"
+    },
+    "rules": {
+      "social science": "char 63 · census data"
+    }
+  },
+  "098adbc6853133f97cab5fc75d602e363ba6797fcffcd51306c05a6543ac9c60": {
+    "source": "https://archive.ics.uci.edu/dataset/22/chess+king+rook+vs+king+pawn",
+    "matches": {
+      "games": "char 1 · Chess"
+    },
+    "rules": {
+      "games": "char 1 · Chess"
+    }
+  },
+  "8ce01f9f49ccc044943619b9df00c920f1d640657eda1170735b8a907699c128": {
+    "source": "https://archive.ics.uci.edu/dataset/23/chess+king+rook+vs+king",
+    "matches": {
+      "games": "char 1 · Chess"
+    },
+    "rules": {
+      "games": "char 1 · Chess"
+    }
+  },
+  "42da1f3ba69a305dfd6abfbe0c72249e353a0a60da6bf2390859924f3a4ff51e": {
+    "source": "https://archive.ics.uci.edu/dataset/26/connect+4",
+    "matches": {},
+    "rules": {}
+  },
+  "99c51aaa467dffc90d994181d8f0534d81d8a64b15a337eb89adfefc6239320d": {
+    "source": "https://archive.ics.uci.edu/dataset/27/credit+approval",
+    "matches": {},
+    "rules": {}
+  },
+  "d1451e17d11bcb3964142680d69f7469557cd83778865ab03bd6cbe447b5359c": {
+    "source": "https://archive.ics.uci.edu/dataset/28/japanese+credit+screening",
+    "matches": {},
+    "rules": {}
+  },
+  "1e8ade1c4bf6c78e1f44b33da82cc0847739664c83a40b5ce9de0a62e54324e5": {
+    "source": "https://archive.ics.uci.edu/dataset/29/computer+hardware",
+    "matches": {},
+    "rules": {}
+  },
+  "495fc2faf189f83a6d2a1608fb4d9f9aacae1bd566d9d4fedfcae17c5ec842c8": {
+    "source": "https://archive.ics.uci.edu/dataset/30/contraceptive+method+choice",
+    "matches": {
+      "survey": "char 105 · Survey"
+    },
+    "rules": {}
+  },
+  "2fbbc00bb81bff30cb3f2135561287c5718f91a7680bf7b46fb245bd128aadab": {
+    "source": "https://archive.ics.uci.edu/dataset/31/covertype",
+    "matches": {
+      "classification": "char 11 · Classification"
+    },
+    "rules": {}
+  },
+  "7118901ea2101d6b96f30e9214bb174c9784711dd218ef89f89cf141c9ae9e39": {
+    "source": "https://archive.ics.uci.edu/dataset/32/cylinder+bands",
+    "matches": {},
+    "rules": {}
+  },
+  "cd09dec40e3d8b5f28caea234913071507a846df63acb626527c871cbad10357": {
+    "source": "https://archive.ics.uci.edu/dataset/33/dermatology",
+    "matches": {
+      "health": "char 81 · Disease"
+    },
+    "rules": {}
+  },
+  "a5fbf5f1b839800d798fe3a5c751a6c253d80b74cefd31c6e3532e0a0b12910b": {
+    "source": "https://archive.ics.uci.edu/dataset/38/echocardiogram",
+    "matches": {
+      "health": "char 40 · patients",
+      "classification": "char 25 · classifying"
+    },
+    "rules": {}
+  },
+  "9555587991543cf56a80e6ec0aa5a1f0b84e8439256161e6f3fcc1e4b724daa6": {
+    "source": "https://archive.ics.uci.edu/dataset/39/ecoli",
+    "matches": {
+      "biology": "char 26 · protein"
+    },
+    "rules": {}
+  },
+  "3e37c80a8179eb345876065732adac690c7810ca978d34bfc7561f1bf1fc48be": {
+    "source": "https://archive.ics.uci.edu/dataset/42/glass+identification",
+    "matches": {},
+    "rules": {}
+  },
+  "6c6cc42d4a457d1419f14172b7bd2f27ba1b1faa1dafa9372c9a05345f98075d": {
+    "source": "https://archive.ics.uci.edu/dataset/43/haberman+s+survival",
+    "matches": {
+      "health": "char 84 · patients"
+    },
+    "rules": {}
+  },
+  "c256b75078614f25e0a9d71706695771b3e3d0a50fd401c082409e82f16382dd": {
+    "source": "https://archive.ics.uci.edu/dataset/44/hayes+roth",
+    "matches": {},
+    "rules": {}
+  },
+  "771d64515116989e60eec917ab6a9373569a11a2bdd13b8fe1e614201c6783eb": {
+    "source": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+    "matches": {
+      "health": "char 7 · Disease"
+    },
+    "rules": {}
+  },
+  "f181b85295f720b9e6983598d417f224935aca07643e362a58c01618eb356172": {
+    "source": "https://archive.ics.uci.edu/dataset/46/hepatitis",
+    "matches": {},
+    "rules": {}
+  },
+  "e666dfa986428839daa3647afcb4c8830ac4ffa9b678fcdcbe140ef8d14ec7ea": {
+    "source": "https://archive.ics.uci.edu/dataset/47/horse+colic",
+    "matches": {},
+    "rules": {}
+  },
+  "846fcd3eaa213099c8715639f7a038b14eacd7c927a434dcb006dc63da8173d7": {
+    "source": "https://archive.ics.uci.edu/dataset/52/ionosphere",
+    "matches": {
+      "classification": "char 12 · Classification"
+    },
+    "rules": {}
+  },
+  "9ad83589f33c7c3eb8210a45c4e2789b72a75bf76573a1afaaac7317440fcb0d": {
+    "source": "https://archive.ics.uci.edu/dataset/53/iris",
+    "matches": {
+      "classification": "char 104 · classification"
+    },
+    "rules": {}
+  },
+  "be1524ec04518d0682b556882937dd0fc5948692a2eab9f4793021db7df8d0a2": {
+    "source": "https://archive.ics.uci.edu/dataset/54/isolet",
+    "matches": {
+      "classification": "char 61 · classification"
+    },
+    "rules": {
+      "classification": "char 61 · classification task"
+    }
+  },
+  "73eccf5ff624cb913bccafb026611286ff6436ec425cbd04a349b41b8239d7ad": {
+    "source": "https://archive.ics.uci.edu/dataset/59/letter+recognition",
+    "matches": {},
+    "rules": {}
+  },
+  "efe024c9e3d5308382f90247cf0c89facd71f691bff90607647f215453b6225b": {
+    "source": "https://archive.ics.uci.edu/dataset/60/liver+disorders",
+    "matches": {
+      "health": "char 22 · Medical"
+    },
+    "rules": {}
+  },
+  "8cefe66392d7b9c153e2719eb969244fb49e24978f62710abfbacba9f4153547": {
+    "source": "https://archive.ics.uci.edu/dataset/62/lung+cancer",
+    "matches": {
+      "health": "char 6 · Cancer"
+    },
+    "rules": {}
+  },
+  "78b7aa7070c09f08205b8c9ff33d139c8c278fe95e3a4a26b68287b0adff0765": {
+    "source": "https://archive.ics.uci.edu/dataset/63/lymphography",
+    "matches": {
+      "health": "char 72 · Medical"
+    },
+    "rules": {}
+  },
+  "bbcdbf82a886095f72044d968b95faedc137a5fab09eda0ff798c1252b2b7c0d": {
+    "source": "https://archive.ics.uci.edu/dataset/69/molecular+biology+splice+junction+gene+sequences",
+    "matches": {
+      "biology": "char 1 · Molecular Biology"
+    },
+    "rules": {
+      "biology": "char 1 · Molecular Biology"
+    }
+  },
+  "670662c8d674081aca4335b84addf8ad9b8cfd4b603b25bee460693b2cd67953": {
+    "source": "https://archive.ics.uci.edu/dataset/73/mushroom",
+    "matches": {
+      "classification": "char 102 · classification"
+    },
+    "rules": {}
+  },
+  "dad384bfccf8a867b867b2a52474e2bf77082e98a8ee88ec17eba52e38ee93a9": {
+    "source": "https://archive.ics.uci.edu/dataset/74/musk+version+1",
+    "matches": {
+      "physics and chemistry": "char 62 · molecules"
+    },
+    "rules": {}
+  },
+  "39edd6e2e1fbe734e33e19ec1690653cebec636a35f6ab594928af5b4efeb5c9": {
+    "source": "https://archive.ics.uci.edu/dataset/76/nursery",
+    "matches": {},
+    "rules": {}
+  },
+  "03be2625d9818a9418e151e06cd2fc3d490be294296376f5ba9d42d949cd98ee": {
+    "source": "https://archive.ics.uci.edu/dataset/78/page+blocks+classification",
+    "matches": {
+      "classification": "char 13 · Classification"
+    },
+    "rules": {}
+  },
+  "324bac60eb034dd74c0e7858919667e50867df3e98227b970265504b63376b46": {
+    "source": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits",
+    "matches": {},
+    "rules": {}
+  },
+  "9b2c1f619255d91ab040de3617d936a9721b5fcef3b776aa7ea83f04e5ea4e31": {
+    "source": "https://archive.ics.uci.edu/dataset/81/pen+based+recognition+of+handwritten+digits",
+    "matches": {},
+    "rules": {}
+  },
+  "392b27545ebd45903ad47456922c788aaf3aa0beb0718b70bf18228bbac8a6be": {
+    "source": "https://archive.ics.uci.edu/dataset/82/post+operative+patient",
+    "matches": {
+      "health": "char 16 · Patient"
+    },
+    "rules": {}
+  },
+  "09ef0e3891f0b5b8abbde10e1096b0bca591c45e254dcdba43d9b8e01e7b38f4": {
+    "source": "https://archive.ics.uci.edu/dataset/83/primary+tumor",
+    "matches": {},
+    "rules": {}
+  },
+  "b47078e8fc25ef4835dd3fa8e498d11c20878f93133b2c81aec58008895ed7d4": {
+    "source": "https://archive.ics.uci.edu/dataset/87/servo",
+    "matches": {
+      "simulation": "char 23 · simulation"
+    },
+    "rules": {
+      "simulation": "char 23 · simulation"
+    }
+  },
+  "1cbfc86ed4d37bce320cde1dfae59b2957b6051376e6e70a9d76e3eb8a0ee580": {
+    "source": "https://archive.ics.uci.edu/dataset/88/shuttle+landing+control",
+    "matches": {},
+    "rules": {}
+  },
+  "bb98bbf6125c886a4016793c6a1a3ccafa2e718d9500644024ec709849c8d4cf": {
+    "source": "https://archive.ics.uci.edu/dataset/89/solar+flare",
+    "matches": {},
+    "rules": {}
+  },
+  "0df69e8f72c4c49348f71edbca65e959a89fc02e195c91f54ea41aeec3cc59d4": {
+    "source": "https://archive.ics.uci.edu/dataset/90/soybean+large",
+    "matches": {
+      "health": "char 44 · disease"
+    },
+    "rules": {}
+  },
+  "0a310740b30460f94866107da0a96363ae535170e24d89bb088f180c9b02cc82": {
+    "source": "https://archive.ics.uci.edu/dataset/92/challenger+usa+space+shuttle+o+ring",
+    "matches": {
+      "transport": "char 111 · flight"
+    },
+    "rules": {
+      "transport": "char 111 · flight"
+    }
+  },
+  "e6b63dabbe3396386eeb46b2aee5836174ced924923e7d1c0ff224ece0f5a3ec": {
+    "source": "https://archive.ics.uci.edu/dataset/94/spambase",
+    "matches": {
+      "classification": "char 10 · Classifying"
+    },
+    "rules": {}
+  },
+  "d3b79b9adc2be787cdfa9d350758f064a3c851304683f00ee0c523a5d67c95b4": {
+    "source": "https://archive.ics.uci.edu/dataset/95/spect+heart",
+    "matches": {
+      "health": "char 93 · patient"
+    },
+    "rules": {}
+  },
+  "ed41412c0cc42902548fad276e43593eeae7b2cddb0e6632e8744a9e951f2030": {
+    "source": "https://archive.ics.uci.edu/dataset/101/tic+tac+toe+endgame",
+    "matches": {
+      "games": "char 1 · Tic-Tac-Toe",
+      "classification": "char 21 · Binary classification"
+    },
+    "rules": {
+      "games": "char 1 · Tic-Tac-Toe",
+      "classification": "char 21 · Binary classification"
+    }
+  },
+  "c840cf5aeade0f65b0854a2a1d332db246721b454124b195a9761f321704c4b6": {
+    "source": "https://archive.ics.uci.edu/dataset/105/congressional+voting+records",
+    "matches": {
+      "social science": "char 15 · Voting",
+      "classification": "char 79 · Classify"
+    },
+    "rules": {}
+  },
+  "70aa54398bff7cc549bf38991208480ca1a6302f55898f34fb0962df03670ed8": {
+    "source": "https://archive.ics.uci.edu/dataset/107/waveform+database+generator+version+1",
+    "matches": {},
+    "rules": {}
+  },
+  "e90bf38785c04dd74af2ab0a8d9dafb36873c08f33054ce9368a1f29f19437d6": {
+    "source": "https://archive.ics.uci.edu/dataset/109/wine",
+    "matches": {
+      "physics and chemistry": "char 12 · chemical"
+    },
+    "rules": {}
+  },
+  "02fe27d88c79b3827a080dc5b3ed8c303fa7ab7674e7693e01f37256fec6c99f": {
+    "source": "https://archive.ics.uci.edu/dataset/110/yeast",
+    "matches": {
+      "biology": "char 22 · Cellular"
+    },
+    "rules": {}
+  },
+  "c7156af6b35f60bd9d7c5110e6d2a0145d3f3a436b7b418d3789aee04c42c1a7": {
+    "source": "https://archive.ics.uci.edu/dataset/111/zoo",
+    "matches": {},
+    "rules": {}
+  },
+  "6c9dd17a3ddf5d857b9febcbaac7739bceaf4292d2cea0cfeac7a598d1cef038": {
+    "source": "https://archive.ics.uci.edu/dataset/116/us+census+data+1990",
+    "matches": {
+      "social science": "char 4 · Census Data"
+    },
+    "rules": {
+      "social science": "char 4 · Census Data"
+    }
+  },
+  "b83d4fef14d5f568bd1767e4a67f1bd92e7316f812e7c20adf20a8c1123fa286": {
+    "source": "https://archive.ics.uci.edu/dataset/117/census+income+kdd",
+    "matches": {
+      "social science": "char 53 · census data",
+      "economics": "char 8 · Income",
+      "survey": "char 117 · surveys"
+    },
+    "rules": {
+      "social science": "char 53 · census data"
+    }
+  },
+  "082a23fe75c8b9445390b13963cbec5589dfacd8f0f35f0d3546aad337db479a": {
+    "source": "https://archive.ics.uci.edu/dataset/122/el+nino",
+    "matches": {
+      "earth science": "char 57 · meteorological"
+    },
+    "rules": {}
+  },
+  "c72801bcbff36ba537469d31d10fd226208cad2a18b6da7c4b339be6014f7ed2": {
+    "source": "https://archive.ics.uci.edu/dataset/143/statlog+australian+credit+approval",
+    "matches": {},
+    "rules": {}
+  },
+  "729bc1be9ae38fb4af95aad167a34bf82959ccaf4d6cab1f6cecbb5039bf8e39": {
+    "source": "https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data",
+    "matches": {},
+    "rules": {}
+  },
+  "12c9632f52c13f9e045525b09973cc77bf536d73b1685a16930e4bbe9ae22ebd": {
+    "source": "https://archive.ics.uci.edu/dataset/145/statlog+heart",
+    "matches": {
+      "health": "char 41 · disease"
+    },
+    "rules": {}
+  },
+  "a2945ed5eeb9797182a8f22d27a5e64be3db0b448c9f3775baef0e461c01f631": {
+    "source": "https://archive.ics.uci.edu/dataset/146/statlog+landsat+satellite",
+    "matches": {
+      "classification": "char 113 · classification"
+    },
+    "rules": {}
+  },
+  "c426b9e7171d31d061920e496dc0d599b2dfbd2ba913657a500c76ebaefc942c": {
+    "source": "https://archive.ics.uci.edu/dataset/148/statlog+shuttle",
+    "matches": {},
+    "rules": {}
+  },
+  "03f64141dedd954990be3e92880d85bf8af9560e57143b5f70d2204e47b676a9": {
+    "source": "https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks",
+    "matches": {
+      "transport": "char 61 · train"
+    },
+    "rules": {}
+  },
+  "7ecdf92f0bcf987ba7a1405edca8fa4f22ceb3f7d6fbd992864f4ec6e396e2f4": {
+    "source": "https://archive.ics.uci.edu/dataset/155/cloud",
+    "matches": {},
+    "rules": {}
+  },
+  "17df6206092bd41db2378815451d8eb0584c66c411362d5c4fdfe43c292c9f4d": {
+    "source": "https://archive.ics.uci.edu/dataset/158/poker+hand",
+    "matches": {
+      "games": "char 1 · Poker"
+    },
+    "rules": {}
+  },
+  "e12b3238a90c147cfd9184d136fb8ad4fa4874621e3c13e5db9eaf7cc7916ef8": {
+    "source": "https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope",
+    "matches": {
+      "physics and chemistry": "char 91 · particles",
+      "earth science": "char 107 · atmospheric",
+      "astronomy": "char 13 · Telescope",
+      "simulation": "char 48 · simulate"
+    },
+    "rules": {}
+  },
+  "f6dded01737ba37a8ff5206e7afd70e67b043242ff004f3e160ddb96d90bbb0c": {
+    "source": "https://archive.ics.uci.edu/dataset/161/mammographic+mass",
+    "matches": {
+      "health": "char 114 · patient"
+    },
+    "rules": {}
+  },
+  "c5a3071a0ea264905e4aba7c28a89821c85f09375aab226a12dccf4f66406579": {
+    "source": "https://archive.ics.uci.edu/dataset/162/forest+fires",
+    "matches": {
+      "earth science": "char 158 · meteorological",
+      "regression": "char 34 · regression"
+    },
+    "rules": {
+      "regression": "char 34 · regression task"
+    }
+  },
+  "c12b2de1ed1803b8e5cd0bca8c5e16fa3f50970e22d23e06a011b7f0ed36d1bd": {
+    "source": "https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength",
+    "matches": {
+      "engineering": "char 80 · engineering"
+    },
+    "rules": {
+      "engineering": "char 80 · engineering"
+    }
+  },
+  "152b3e8132856bfab2e70341da6f83781942faf3f31c35ecd782a6c1297808c0": {
+    "source": "https://archive.ics.uci.edu/dataset/172/ozone+level+detection",
+    "matches": {},
+    "rules": {}
+  },
+  "19527273444ffc34eb99909446b1c83fbcd09ced03756b48c82b4e4449dcc1b3": {
+    "source": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+    "matches": {
+      "health": "char 31 · Disease"
+    },
+    "rules": {}
+  },
+  "4e7864e7968ecdab6ce6b5a929513e98d35823bc22eb773ffb1f6c8caf23c077": {
+    "source": "https://archive.ics.uci.edu/dataset/176/blood+transfusion+service+center",
+    "matches": {
+      "classification": "char 127 · classification"
+    },
+    "rules": {}
+  },
+  "9f3e523a612e19dcf1e48f0920e91882b6f8a06acc4f95464a5c60948712106a": {
+    "source": "https://archive.ics.uci.edu/dataset/183/communities+and+crime",
+    "matches": {
+      "economics": "char 85 · economic",
+      "survey": "char 168 · survey"
+    },
+    "rules": {}
+  },
+  "9e9789a502c0094afec033198a4dc0dc2474754277c1f715e2b4eb2aed6ff7f5": {
+    "source": "https://archive.ics.uci.edu/dataset/184/acute+inflammations",
+    "matches": {
+      "health": "char 47 · medical"
+    },
+    "rules": {}
+  },
+  "d5a1e724ad06f85a43976713ad7c6cf26033d8372e85d24ac168059459634e3a": {
+    "source": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+    "matches": {},
+    "rules": {}
+  },
+  "7607510ae666fa557aa3a0aca40ee5d67984de652a8f342ed7db38259625154e": {
+    "source": "https://archive.ics.uci.edu/dataset/189/parkinsons+telemonitoring",
+    "matches": {
+      "health": "char 46 · Disease"
+    },
+    "rules": {}
+  },
+  "a3862c27b3693d59acd6e93dd8ac4aaea30391ffbf83a8b0db497b71b0103794": {
+    "source": "https://archive.ics.uci.edu/dataset/193/cardiotocography",
+    "matches": {},
+    "rules": {}
+  },
+  "b910e8fcadb7f06717a4989836c9be1c7d20646339fa89ea9989f9216edfc420": {
+    "source": "https://archive.ics.uci.edu/dataset/198/steel+plates+faults",
+    "matches": {
+      "computer science": "char 115 · machine learning",
+      "transport": "char 109 · train"
+    },
+    "rules": {}
+  },
+  "839df1b80d6dc732ab2f0bb39c3803f35e872a7dc40bf22c1052161c2bfefcec": {
+    "source": "https://archive.ics.uci.edu/dataset/211/communities+and+crime+unnormalized",
+    "matches": {
+      "economics": "char 79 · economic",
+      "survey": "char 192 · survey"
+    },
+    "rules": {}
+  },
+  "a2979334fe7e3e0671ca01a5aff08e61119fbc4af71cb9a255a1a2450e4b4d36": {
+    "source": "https://archive.ics.uci.edu/dataset/212/vertebral+column",
+    "matches": {
+      "health": "char 105 · patients",
+      "classification": "char 84 · classify"
+    },
+    "rules": {}
+  },
+  "8487bad93d5ed5cf0981ac5007b3621706ba04996975f598d7ced3bd4bd48f69": {
+    "source": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+    "matches": {
+      "business": "char 6 · Marketing",
+      "economics": "char 6 · Market",
+      "classification": "char 123 · classification"
+    },
+    "rules": {
+      "business": "char 48 · marketing campaign",
+      "economics": "char 6 · Market"
+    }
+  },
+  "3f3bdcf4ed023ef3b6bb10b6e181ade06c0836435999923f1a595adc24c5645d": {
+    "source": "https://archive.ics.uci.edu/dataset/225/ilpd+indian+liver+patient+dataset",
+    "matches": {
+      "biology": "char 745 · enzymes",
+      "health": "char 20 · Patient"
+    },
+    "rules": {}
+  },
+  "617ac6717a8feccfbdb22517c77102e5af52b71df7a13b9f2c1fce342bb4c554": {
+    "source": "https://archive.ics.uci.edu/dataset/229/skin+segmentation",
+    "matches": {},
+    "rules": {}
+  },
+  "0d8dee3f87ad19397dc965436c8cbefdd4847ad13ba8c7ef2beca25c79e4073c": {
+    "source": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+    "matches": {
+      "social science": "char 12 · Household",
+      "engineering": "char 184 · electrical"
+    },
+    "rules": {}
+  },
+  "f6894207b54cc4935d04ec7e9a2eed22f750bff05e0203f2b8d81d6b6a44537d": {
+    "source": "https://archive.ics.uci.edu/dataset/242/energy+efficiency",
+    "matches": {},
+    "rules": {}
+  },
+  "6a1f144b1cfcd00ac1468c8e366da54b5bd41fe4de2cec5df343867ddd1df122": {
+    "source": "https://archive.ics.uci.edu/dataset/244/fertility",
+    "matches": {
+      "social science": "char 135 · demographic",
+      "earth science": "char 153 · environmental",
+      "health": "char 176 · health"
+    },
+    "rules": {
+      "social science": "char 135 · demographic"
+    }
+  },
+  "4d1bcdf45796f1415c4e0b435203548feb2dba8f93fd4b41bb0353bd1d13ef8b": {
+    "source": "https://archive.ics.uci.edu/dataset/247/istanbul+stock+exchange",
+    "matches": {
+      "economics": "char 10 · STOCK"
+    },
+    "rules": {
+      "economics": "char 10 · STOCK"
+    }
+  },
+  "8588fb6f34a00095903b12d94315dfa1ce6ac0f04b717754d48100d7f8fa3846": {
+    "source": "https://archive.ics.uci.edu/dataset/257/user+knowledge+modeling",
+    "matches": {
+      "engineering": "char 106 · Electrical"
+    },
+    "rules": {}
+  },
+  "6aa90dd9bc092be6e2c161b8ba086e81cfdb8de628f993487595dda381ab2fd0": {
+    "source": "https://archive.ics.uci.edu/dataset/264/eeg+eye+state",
+    "matches": {},
+    "rules": {}
+  },
+  "1485f390bd8bdca6485fae886746d5b8d352b6e3821a0f0c11f43673d2961e36": {
+    "source": "https://archive.ics.uci.edu/dataset/267/banknote+authentication",
+    "matches": {},
+    "rules": {}
+  },
+  "9419c38319e2d21a8d1517dc81a18f14dd6f4cd747da03827c68100c5593a082": {
+    "source": "https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations",
+    "matches": {
+      "physics and chemistry": "char 101 · chemical"
+    },
+    "rules": {}
+  },
+  "7a007b596a687911d499946b40d1f02354d5f2d654e327dbf38c25f710fab5da": {
+    "source": "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
+    "matches": {
+      "earth science": "char 158 · weather"
+    },
+    "rules": {}
+  },
+  "425ef607f311b6e4a5a23540b2957ed4c92c37fcca13deb7657bd4fa66ee7af1": {
+    "source": "https://archive.ics.uci.edu/dataset/277/thoracic+surgery+data",
+    "matches": {
+      "health": "char 129 · cancer",
+      "classification": "char 48 · classification"
+    },
+    "rules": {}
+  },
+  "3a4026896e97180f69608d3c481cd5a559cbd150c64dd2a52f2cc13f944e4805": {
+    "source": "https://archive.ics.uci.edu/dataset/291/airfoil+self+noise",
+    "matches": {},
+    "rules": {}
+  },
+  "f008adcbb2642ac93d18f305c6eaad3ad47c743e6b2a998cad130212ed461d32": {
+    "source": "https://archive.ics.uci.edu/dataset/292/wholesale+customers",
+    "matches": {
+      "business": "char 11 · customers",
+      "economics": "char 115 · monetary"
+    },
+    "rules": {}
+  },
+  "1bcd38245041d69414ca6eeb96a9660136c7cf040dca5a94a4949655f503f2cb": {
+    "source": "https://archive.ics.uci.edu/dataset/294/combined+cycle+power+plant",
+    "matches": {
+      "biology": "char 22 · Plant"
+    },
+    "rules": {}
+  },
+  "f19544e7fd75ef13f018fe09796461d864435dee32b61530810c12f97fe60cda": {
+    "source": "https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008",
+    "matches": {
+      "health": "char 1 · Diabetes"
+    },
+    "rules": {}
+  },
+  "1ffcceaf82f0ad1377d81a23470b7bf577ebda07a60f6e6290648987f5c0cb72": {
+    "source": "https://archive.ics.uci.edu/dataset/312/dow+jones+index",
+    "matches": {
+      "engineering": "char 69 · Industrial"
+    },
+    "rules": {}
+  },
+  "8d5f6f889e69a6894f35ab0cd795d1d6364dce5ac6d32a2610066fb9305465cd": {
+    "source": "https://archive.ics.uci.edu/dataset/320/student+performance",
+    "matches": {
+      "social science": "char 62 · education"
+    },
+    "rules": {}
+  },
+  "833c2a04e5eb034be52e0b1e08a4eed950acf33bef908828267b388886c3c792": {
+    "source": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
+    "matches": {},
+    "rules": {}
+  },
+  "8dc1cd4faf3960c98f8ea29c3ed8375248c4cfa5f94b57e3189c91bb547e4cad": {
+    "source": "https://archive.ics.uci.edu/dataset/329/diabetic+retinopathy+debrecen",
+    "matches": {},
+    "rules": {}
+  },
+  "4cf22fd631b9a0aca61c5cb4f9062cc54e5756e14eb7ffb868c2bab898a101a1": {
+    "source": "https://archive.ics.uci.edu/dataset/332/online+news+popularity",
+    "matches": {},
+    "rules": {}
+  },
+  "fd84245f2b51062c9897d96cc122555e380ce289f0e7cf83b89bdeb867d001fe": {
+    "source": "https://archive.ics.uci.edu/dataset/342/mice+protein+expression",
+    "matches": {
+      "biology": "char 6 · Protein"
+    },
+    "rules": {}
+  },
+  "6e444b2aecc4c20982282598c23eda38833344678ff53c785b32c81d93b3e794": {
+    "source": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+    "matches": {
+      "business": "char 67 · customers"
+    },
+    "rules": {}
+  },
+  "776e98712ead0a080f9e31b2dc0f852388dc0c0bbdddf0f9cc1c875265a3f0ac": {
+    "source": "https://archive.ics.uci.edu/dataset/352/online+retail",
+    "matches": {
+      "business": "char 8 · Retail"
+    },
+    "rules": {}
+  },
+  "289e7243e4b728fc326fa28ad021c1f5ab21edc35f99c88a7925f2d5d037cee1": {
+    "source": "https://archive.ics.uci.edu/dataset/357/occupancy+detection",
+    "matches": {
+      "classification": "char 48 · binary classification"
+    },
+    "rules": {
+      "classification": "char 48 · binary classification"
+    }
+  },
+  "cf3ce4a0519fb96b44902010192ed3cac675dbbc980513ec6c507a08fd3c4071": {
+    "source": "https://archive.ics.uci.edu/dataset/360/air+quality",
+    "matches": {},
+    "rules": {}
+  },
+  "476f66e16aae5549489e3dd57f56b111414166149c787605168703375e4558b8": {
+    "source": "https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data",
+    "matches": {},
+    "rules": {}
+  },
+  "d874d7d4c5edda4397c9439fbb0f99d741c95e2ad7e8d5085b813de4d2749296": {
+    "source": "https://archive.ics.uci.edu/dataset/367/dota2+games+results",
+    "matches": {
+      "games": "char 7 · Games"
+    },
+    "rules": {}
+  },
+  "748b1e9c6f4cf4a234e1260639a961b2f6e71a620c049bde3d55238f5d42ece7": {
+    "source": "https://archive.ics.uci.edu/dataset/368/facebook+metrics",
+    "matches": {
+      "business": "char 72 · brand"
+    },
+    "rules": {}
+  },
+  "334852ed3c2a94a44e89a73619330e95e2d7023d73d99f103af8688134acc9af": {
+    "source": "https://archive.ics.uci.edu/dataset/372/htru2",
+    "matches": {
+      "astronomy": "char 81 · star",
+      "survey": "char 51 · survey"
+    },
+    "rules": {}
+  },
+  "43cd64b858e7e43e3038300f12970a21adbc645da32397647d6ff422e9f82ca0": {
+    "source": "https://archive.ics.uci.edu/dataset/373/drug+consumption+quantified",
+    "matches": {
+      "business": "char 53 · consumer",
+      "classification": "char 31 · Classify"
+    },
+    "rules": {}
+  },
+  "56dbf25609f4469abb24bf6340a371b9bfc8d45e96a863923589406655315e60": {
+    "source": "https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction",
+    "matches": {
+      "regression": "char 63 · regression"
+    },
+    "rules": {}
+  },
+  "251e88ee986cfc089efadbbcdc0f02cbd677fdf91d69f4f889842d5e6b944702": {
+    "source": "https://archive.ics.uci.edu/dataset/380/youtube+spam+collection",
+    "matches": {},
+    "rules": {}
+  },
+  "0cecfaf764185694e9d2c0017b582606afe04bab78e37e0a218169faa89c9325": {
+    "source": "https://archive.ics.uci.edu/dataset/381/beijing+pm2+5+data",
+    "matches": {
+      "transport": "char 152 · Airport",
+      "earth science": "char 97 · meteorological"
+    },
+    "rules": {
+      "transport": "char 152 · Airport"
+    }
+  },
+  "eb568e7c46530cb165dcfcb0597acbe6fe5601f4ea9264c8f88f4106b502dcf1": {
+    "source": "https://archive.ics.uci.edu/dataset/383/cervical+cancer+risk+factors",
+    "matches": {
+      "social science": "char 134 · demographic",
+      "health": "char 10 · Cancer"
+    },
+    "rules": {
+      "social science": "char 134 · demographic"
+    }
+  },
+  "f6e19fe7564214ee8a3525c8e7e6ba4675f01938b55931b9b410322e48ed1dea": {
+    "source": "https://archive.ics.uci.edu/dataset/390/stock+portfolio+performance",
+    "matches": {
+      "economics": "char 1 · Stock"
+    },
+    "rules": {
+      "economics": "char 1 · Stock"
+    }
+  },
+  "bec3a106b1d37d6fc3627aa3a3b60ef33d2ae09f39578a1096c6454af3656bca": {
+    "source": "https://archive.ics.uci.edu/dataset/396/sales+transactions+dataset+weekly",
+    "matches": {
+      "business": "char 1 · Sales"
+    },
+    "rules": {}
+  },
+  "79168d2c4a0b9193facd972589c80448c40a8c42541f7705d99123aeff98ea05": {
+    "source": "https://archive.ics.uci.edu/dataset/409/daily+demand+forecasting+orders",
+    "matches": {},
+    "rules": {}
+  },
+  "93a60fa62b7f561d57898727c6de0a2122ea19912dd20eb54e7520ee13759084": {
+    "source": "https://archive.ics.uci.edu/dataset/419/autistic+spectrum+disorder+screening+data+for+children",
+    "matches": {
+      "classification": "char 104 · classification"
+    },
+    "rules": {}
+  },
+  "25f3505a19eb264576650a69848a36e99659cc923f46cfac1288e4a868fe22d1": {
+    "source": "https://archive.ics.uci.edu/dataset/426/autism+screening+adult",
+    "matches": {
+      "classification": "char 104 · classification"
+    },
+    "rules": {}
+  },
+  "53e1d70d77c280ceab059843b201dd33e17496826bb1c861a7d7802bf89dae39": {
+    "source": "https://archive.ics.uci.edu/dataset/445/absenteeism+at+work",
+    "matches": {},
+    "rules": {}
+  },
+  "32e99b9460a1f6ee9d12170b86afcc3d9e51134e0f604e3ef682df50f2c07fad": {
+    "source": "https://archive.ics.uci.edu/dataset/451/breast+cancer+coimbra",
+    "matches": {
+      "health": "char 8 · Cancer"
+    },
+    "rules": {}
+  },
+  "e2a125d33e93060b53e05a17e4b6d8fc200ded5893d94994b45ce72c1f8af5a6": {
+    "source": "https://archive.ics.uci.edu/dataset/461/drug+review+dataset+druglib+com",
+    "matches": {
+      "health": "char 49 · patient"
+    },
+    "rules": {}
+  },
+  "e74a7c58dc0a86cfd6c822525bfc66d72eed765d6cd18b969955919d28114d22": {
+    "source": "https://archive.ics.uci.edu/dataset/464/superconductivty+data",
+    "matches": {},
+    "rules": {}
+  },
+  "ba9ebb498fba4f6cb1663a7b356f0b68c6daa5569ea9dd0d2c4cd726692fd107": {
+    "source": "https://archive.ics.uci.edu/dataset/467/student+academics+performance",
+    "matches": {
+      "economics": "char 123 · economic"
+    },
+    "rules": {}
+  },
+  "d5aaa06998046500afe403b7829c5e64f9428cf201d67295bdbc17ba504b9ea1": {
+    "source": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+    "matches": {},
+    "rules": {}
+  },
+  "a1d84a306c7aceb7f35adbdb597e0d4ef80492058fd0839b2c26c79a8121595e": {
+    "source": "https://archive.ics.uci.edu/dataset/471/electrical+grid+stability+simulated+data",
+    "matches": {
+      "engineering": "char 1 · Electrical",
+      "astronomy": "char 85 · star",
+      "simulation": "char 27 · Simulated"
+    },
+    "rules": {}
+  },
+  "fa4cacb6583cd4112592b327e4e5279a973597d009ad8cf870fab12462440f77": {
+    "source": "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+    "matches": {
+      "economics": "char 78 · market",
+      "regression": "char 54 · regression"
+    },
+    "rules": {
+      "economics": "char 78 · market"
+    }
+  },
+  "63bbda3295046c16f2bea3c0756533304863a8a37103eb858ad471650419d4a5": {
+    "source": "https://archive.ics.uci.edu/dataset/488/facebook+live+sellers+in+thailand",
+    "matches": {
+      "business": "char 83 · retail"
+    },
+    "rules": {}
+  },
+  "21032a2bba147e258059a87bff9b521d99a0483b836020a5d5df187c11b984dd": {
+    "source": "https://archive.ics.uci.edu/dataset/503/hepatitis+c+virus+hcv+for+egyptian+patients",
+    "matches": {
+      "health": "char 38 · patients"
+    },
+    "rules": {}
+  },
+  "c255a112c1f940584e3aae223b00d5c9e6268fb63491abd930d523e610324a73": {
+    "source": "https://archive.ics.uci.edu/dataset/519/heart+failure+clinical+records",
+    "matches": {
+      "health": "char 15 · Clinical"
+    },
+    "rules": {}
+  },
+  "3a1fae23c25444ffb0fd653d96223e80d91ce638d31217818feac6d69e381256": {
+    "source": "https://archive.ics.uci.edu/dataset/529/early+stage+diabetes+risk+prediction+dataset",
+    "matches": {
+      "health": "char 13 · Diabetes"
+    },
+    "rules": {}
+  },
+  "53c6395c654d91cdd9f34cd369f7a6a7d334d9cdd63e238a007f18aaae62062f": {
+    "source": "https://archive.ics.uci.edu/dataset/536/pedestrian+in+traffic+dataset",
+    "matches": {
+      "transport": "char 16 · Traffic"
+    },
+    "rules": {}
+  },
+  "8f6e445d7a2847c8395a77ff1f638c8bac13025afc8150a016e5e505b2368861": {
+    "source": "https://archive.ics.uci.edu/dataset/537/cervical+cancer+behavior+risk",
+    "matches": {
+      "health": "char 10 · Cancer",
+      "survey": "char 169 · respondent"
+    },
+    "rules": {}
+  },
+  "74badedf365b44c0fbeace6b02f76dac8bbd85a265022a965c908b6007f28e22": {
+    "source": "https://archive.ics.uci.edu/dataset/544/estimation+of+obesity+levels+based+on+eating+habits+and+physical+condition",
+    "matches": {},
+    "rules": {}
+  },
+  "53b96d9aec86879ca0e4c1efe5a505db61b75e9bd6532325bd499382af1d7186": {
+    "source": "https://archive.ics.uci.edu/dataset/545/rice+cammeo+and+osmancik",
+    "matches": {
+      "ecology": "char 87 · species"
+    },
+    "rules": {
+      "ecology": "char 87 · species"
+    }
+  },
+  "7cec30f0a7896c92862432077ea9c6358a2654bb7ee76562557dad2ebcfffb8e": {
+    "source": "https://archive.ics.uci.edu/dataset/547/algerian+forest+fires+dataset",
+    "matches": {},
+    "rules": {}
+  },
+  "b4fdf02286c274aeea2a85c69b86ba9213e93e909a4ff7955b31e34702c09a96": {
+    "source": "https://archive.ics.uci.edu/dataset/551/gas+turbine+co+and+nox+emission+data+set",
+    "matches": {
+      "engineering": "char 5 · Turbine"
+    },
+    "rules": {}
+  },
+  "f46c941db6a81a76e621c3ab01236a6a30251e49bbda4e0ded27fd891550f3c7": {
+    "source": "https://archive.ics.uci.edu/dataset/555/apartment+for+rent+classified",
+    "matches": {},
+    "rules": {}
+  },
+  "72c931a2ae06d4f27ac1005a95d58d7b0ef10194dc7c078c39e8b1edac8f9154": {
+    "source": "https://archive.ics.uci.edu/dataset/560/seoul+bike+sharing+demand",
+    "matches": {
+      "transport": "char 64 · bicycle",
+      "earth science": "char 142 · weather"
+    },
+    "rules": {
+      "transport": "char 64 · bicycle"
+    }
+  },
+  "bd540541565940ab484cd1d9a8ea6d28c2ee18133729a872ce30b65cee995e03": {
+    "source": "https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset",
+    "matches": {},
+    "rules": {}
+  },
+  "7e6f42df181835dde38e0e18e66a9626b9552f6a037c7b33074a525108fabc5a": {
+    "source": "https://archive.ics.uci.edu/dataset/565/bone+marrow+transplant+children",
+    "matches": {
+      "health": "char 67 · patients"
+    },
+    "rules": {}
+  },
+  "632ee9e3d19ee06a232b104845b72503c7407dc851206dfd552fcbc610546a58": {
+    "source": "https://archive.ics.uci.edu/dataset/567/covid+19+surveillance",
+    "matches": {
+      "health": "char 35 · Disease"
+    },
+    "rules": {}
+  },
+  "6f4dfecdcdfd2154bad0832ea67494ee6d09418e067cf8efe1326df87c203ef7": {
+    "source": "https://archive.ics.uci.edu/dataset/571/hcv+data",
+    "matches": {
+      "social science": "char 95 · demographic",
+      "health": "char 82 · patients"
+    },
+    "rules": {
+      "social science": "char 95 · demographic"
+    }
+  },
+  "f9a5852dab34e6c7dfffba41a456c33ee89e21098a8b6c27e1f731140083a150": {
+    "source": "https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction",
+    "matches": {
+      "business": "char 162 · business",
+      "economics": "char 73 · Economic"
+    },
+    "rules": {
+      "economics": "char 197 · Stock"
+    }
+  },
+  "4cc4579d3dabb0fd98ca6946f4b07e588d6bed5586dc3ef86da3e79f60a83a37": {
+    "source": "https://archive.ics.uci.edu/dataset/579/myocardial+infarction+complications",
+    "matches": {},
+    "rules": {}
+  },
+  "9e93556364768737d7478cecdd64344aa6fac4c054f95f2ae122f27a9525f713": {
+    "source": "https://archive.ics.uci.edu/dataset/582/student+performance+on+an+entrance+examination",
+    "matches": {
+      "health": "char 111 · medical"
+    },
+    "rules": {}
+  },
+  "7574fbfc71337e96d6f7c889f22ced21e489926e25c7bfcaa24be1cb39887a92": {
+    "source": "https://archive.ics.uci.edu/dataset/591/gender+by+name",
+    "matches": {},
+    "rules": {}
+  },
+  "a78c0ef5c61b7ae5be2a6ae9d64a7a9ffaa42807bd2573811b75a5661a84da4e": {
+    "source": "https://archive.ics.uci.edu/dataset/597/productivity+prediction+of+garment+employees",
+    "matches": {
+      "engineering": "char 104 · manufacturing"
+    },
+    "rules": {
+      "engineering": "char 104 · manufacturing process"
+    }
+  },
+  "c8fb8433cd2a2bb57d6570a4a2104b3e4ef8ec88c4cf308ab78235863e7892b5": {
+    "source": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+    "matches": {},
+    "rules": {}
+  },
+  "6ff1713d8f8164cc4103a5af8a2bae77db98f0a8b210cad26dd93c84c67a5c87": {
+    "source": "https://archive.ics.uci.edu/dataset/602/dry+bean+dataset",
+    "matches": {},
+    "rules": {}
+  },
+  "5530d912de7176aa77a2f25733b9e6b716e53ab9ea7ea206f9832352ae1c8881": {
+    "source": "https://archive.ics.uci.edu/dataset/603/in+vehicle+coupon+recommendation",
+    "matches": {
+      "transport": "char 4 · Vehicle"
+    },
+    "rules": {}
+  },
+  "823617c8f8e6d471c3a1cf4477ecd6b9cf45ba54b27b404177db20ee513d7ebe": {
+    "source": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+    "matches": {
+      "social science": "char 80 · education",
+      "economics": "char 428 · economic",
+      "classification": "char 557 · classification"
+    },
+    "rules": {
+      "social science": "char 403 · demographic",
+      "classification": "char 675 · classification task"
+    }
+  },
+  "61958daa28e267da53f74f559c8b2ca74ea597ad054f1f08da5e97614c6a2103": {
+    "source": "https://archive.ics.uci.edu/dataset/713/auction+verification",
+    "matches": {},
+    "rules": {}
+  },
+  "1cdb5caaf647683d984536bcb042ea7ee7fa1eca1a013bfd245b054b7f9f64d1": {
+    "source": "https://archive.ics.uci.edu/dataset/722/naticusdroid+android+permissions+dataset",
+    "matches": {},
+    "rules": {}
+  },
+  "874982eae310cb77c6589f07b06374e8257c1aa8258e2e844372d613c147f9c1": {
+    "source": "https://archive.ics.uci.edu/dataset/728/toxicity-2",
+    "matches": {
+      "biology": "char 93 · protein",
+      "physics and chemistry": "char 35 · molecules"
+    },
+    "rules": {}
+  },
+  "a266d70e905e90a4821ca0f615cedb6330e301e79a8407ca36592013d8fdd7f1": {
+    "source": "https://archive.ics.uci.edu/dataset/732/darwin",
+    "matches": {
+      "health": "char 139 · disease",
+      "classification": "char 80 · classification"
+    },
+    "rules": {
+      "classification": "char 80 · classification task"
+    }
+  },
+  "94b5094d878397b679e839953b2b4465d96b14d892ebd647e6729fe877c88728": {
+    "source": "https://archive.ics.uci.edu/dataset/755/accelerometer+gyro+mobile+phone+dataset",
+    "matches": {},
+    "rules": {}
+  },
+  "fc7a4735b9d2fb968c1e026b90b856153673d689010681af3ec0fcd1e4e00e84": {
+    "source": "https://archive.ics.uci.edu/dataset/759/glioma+grading+clinical+and+mutation+features+dataset",
+    "matches": {
+      "health": "char 16 · Clinical"
+    },
+    "rules": {}
+  },
+  "1e6117a151045e0560107ce474a1b36a4a478ba5952828f0924aba2b014bdd6f": {
+    "source": "https://archive.ics.uci.edu/dataset/760/multivariate+gait+data",
+    "matches": {},
+    "rules": {}
+  },
+  "2c9be00cea7ce27241c4ffa2da280a67034100f80ecb8a3d11551fa231e23f81": {
+    "source": "https://archive.ics.uci.edu/dataset/763/land+mines-1",
+    "matches": {
+      "physics and chemistry": "char 444 · magnetic field",
+      "computer science": "char 305 · algorithm"
+    },
+    "rules": {}
+  },
+  "52beb0dc79069dcaeef1dd4a658ce79757ad95d4267508bace273e84fdacade0": {
+    "source": "https://archive.ics.uci.edu/dataset/799/single+elder+home+monitoring+gas+and+position",
+    "matches": {},
+    "rules": {}
+  },
+  "582774c47d16cf0838428245c8bf27d1a4ec6ad6085eb5bd0d103f05d61b8b15": {
+    "source": "https://archive.ics.uci.edu/dataset/827/sepsis+survival+minimal+clinical+records",
+    "matches": {
+      "health": "char 25 · Clinical"
+    },
+    "rules": {}
+  },
+  "6532d7a429889487e2e1308e4497a5c457618592eae68c959b8874602d0a3eea": {
+    "source": "https://archive.ics.uci.edu/dataset/848/secondary+mushroom+dataset",
+    "matches": {
+      "classification": "char 55 · binary classification",
+      "simulation": "char 31 · simulated"
+    },
+    "rules": {
+      "classification": "char 55 · binary classification"
+    }
+  },
+  "cf3cb281efddf8b92035e0e85e4ffbd4c3e85dc20ff29c715729e20d1c1b73e7": {
+    "source": "https://archive.ics.uci.edu/dataset/849/power+consumption+of+tetouan+city",
+    "matches": {},
+    "rules": {}
+  },
+  "d391e07615bccec660587387d2563e61030e60d01da28b65581c1efa43a615d1": {
+    "source": "https://archive.ics.uci.edu/dataset/850/raisin",
+    "matches": {},
+    "rules": {}
+  },
+  "1b57bb696322447e8361e61a54a0b678c4cc213c600944e85f35d09506d82255": {
+    "source": "https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption",
+    "matches": {},
+    "rules": {}
+  },
+  "1d323394bba0d0c6f5169c2faeafb8e6c0c0e73961c63a717587d67dd723a241": {
+    "source": "https://archive.ics.uci.edu/dataset/856/higher+education+students+performance+evaluation",
+    "matches": {
+      "social science": "char 8 · Education",
+      "engineering": "char 93 · Engineering"
+    },
+    "rules": {
+      "engineering": "char 93 · Engineering"
+    }
+  },
+  "f866d45a1e939aea1ac036158f6f89e649a9416033f07638f4eba3fa44004bd4": {
+    "source": "https://archive.ics.uci.edu/dataset/857/risk+factor+prediction+of+chronic+kidney+disease",
+    "matches": {
+      "health": "char 42 · Disease"
+    },
+    "rules": {}
+  },
+  "3700cfcdd7678c2293729bb3c5d0911d33786696f4a84c7af8d0ac79919bd19d": {
+    "source": "https://archive.ics.uci.edu/dataset/863/maternal+health+risk",
+    "matches": {
+      "health": "char 10 · Health"
+    },
+    "rules": {}
+  },
+  "fe100510a21b317f8b20a81b5c7d36ee08ff2514aba0dc60345cc620d2c22310": {
+    "source": "https://archive.ics.uci.edu/dataset/864/room+occupancy+estimation",
+    "matches": {
+      "earth science": "char 122 · environmental"
+    },
+    "rules": {}
+  },
+  "6b302b1cb49f795d63b03ec3c65d6f46643f5c12ab3551c2acb63cedf4092a6c": {
+    "source": "https://archive.ics.uci.edu/dataset/878/cirrhosis+patient+survival+prediction+dataset-1",
+    "matches": {
+      "health": "char 11 · Patient"
+    },
+    "rules": {}
+  },
+  "e161e24a72166b87055e52a928bb46938734179a223ab9d5b3197f89e1882922": {
+    "source": "https://archive.ics.uci.edu/dataset/880/support2",
+    "matches": {
+      "social science": "char 617 · demographic",
+      "engineering": "char 866 · mechanical",
+      "health": "char 64 · patients"
+    },
+    "rules": {
+      "social science": "char 617 · demographic"
+    }
+  },
+  "66a8df4f60874822fa8d180e462056c43ca5a4a5305ee40cd0750329401d8b93": {
+    "source": "https://archive.ics.uci.edu/dataset/887/national+health+and+nutrition+health+survey+2013-2014+(nhanes)+age+prediction+subset",
+    "matches": {
+      "health": "char 10 · Health",
+      "survey": "char 38 · Survey"
+    },
+    "rules": {}
+  },
+  "322158338148b865a67f365579240ad05e57f89e9fea834d467a600df445e5ba": {
+    "source": "https://archive.ics.uci.edu/dataset/890/aids+clinical+trials+group+study+175",
+    "matches": {
+      "health": "char 6 · Clinical"
+    },
+    "rules": {
+      "health": "char 6 · Clinical Trial"
+    }
+  },
+  "832be8862a3a219e44f6b04745f767b6c29a65e759ccae23147fd4672e60df3d": {
+    "source": "https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators",
+    "matches": {
+      "social science": "char 231 · demographic",
+      "health": "char 5 · Diabetes",
+      "classification": "char 337 · classification",
+      "survey": "char 116 · survey"
+    },
+    "rules": {
+      "social science": "char 231 · demographic"
+    }
+  },
+  "60849a21bbea516d01503dde0d819713080c5bb28626ef5c8cdcadd5df1a23bf": {
+    "source": "https://archive.ics.uci.edu/dataset/911/recipe+reviews+and+user+feedback+dataset",
+    "matches": {
+      "astronomy": "char 649 · star"
+    },
+    "rules": {}
+  },
+  "3497d19eaddfe94f04e5afcda66d955998e9cdff5bedd75da097c67ea83cf208": {
+    "source": "https://archive.ics.uci.edu/dataset/915/differentiated+thyroid+cancer+recurrence",
+    "matches": {
+      "health": "char 24 · Cancer"
+    },
+    "rules": {}
+  },
+  "1a5069f59e00c64f0ab0be6bbbc62471cce9baa016015dda9be6b275f30ab571": {
+    "source": "https://archive.ics.uci.edu/dataset/925/infrared+thermography+temperature+dataset",
+    "matches": {
+      "health": "char 156 · patients",
+      "regression": "char 423 · regression"
+    },
+    "rules": {
+      "regression": "char 423 · regression task"
+    }
+  },
+  "67461bc122aeb7131325b8891cb14d00c9ff8fe7c44571b0692086668544f86f": {
+    "source": "https://archive.ics.uci.edu/dataset/936/national+poll+on+healthy+aging+(npha)",
+    "matches": {
+      "computer science": "char 114 · machine learning",
+      "survey": "char 181 · survey"
+    },
+    "rules": {}
+  },
+  "a8ced9c6fff92922e2dd4480380d34e71d763362c22b62c685b1547f96eabc02": {
+    "source": "https://archive.ics.uci.edu/dataset/938/regensburg+pediatric+appendicitis",
+    "matches": {
+      "health": "char 93 · patients"
+    },
+    "rules": {}
+  },
+  "c4efe00f2f32025ef8513f1c8d96bd92b78d30e1e3bc84dc41c9271b10ab9b99": {
+    "source": "https://archive.ics.uci.edu/dataset/942/rt-iot2022",
+    "matches": {
+      "transport": "char 654 · traffic",
+      "simulation": "char 459 · simulated"
+    },
+    "rules": {}
+  },
+  "c0eaf56715c57e3e2600c15529bb483d30856b17a4470d922e8ac199ce4ac922": {
+    "source": "https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset",
+    "matches": {},
+    "rules": {}
+  }
+}

@@ -1,0 +1,189 @@
+id,title,creators,DOI,source
+uci-1,Abalone,"Warwick Nash, Tracy Sellers, Simon Talbot, Andrew Cawthorn, Wes Ford",https://doi.org/10.24432/c55c7w,https://archive.ics.uci.edu/dataset/1/abalone
+uci-2,Adult,"Barry Becker, Ronny Kohavi",https://doi.org/10.24432/c5xw20,https://archive.ics.uci.edu/dataset/2/adult
+uci-3,Annealing,,https://doi.org/10.24432/c5rw2f,https://archive.ics.uci.edu/dataset/3/annealing
+uci-8,Audiology (Standardized),,https://doi.org/10.24432/c5tp4r,https://archive.ics.uci.edu/dataset/8/audiology+standardized
+uci-12,Balance Scale,R. Siegler,https://doi.org/10.24432/c5488x,https://archive.ics.uci.edu/dataset/12/balance+scale
+uci-13,Balloons,Michael Pazzani,https://doi.org/10.24432/c5bp4d,https://archive.ics.uci.edu/dataset/13/balloons
+uci-14,Breast Cancer,"Matjaz Zwitter, Milan Soklic",https://doi.org/10.24432/c51p4m,https://archive.ics.uci.edu/dataset/14/breast+cancer
+uci-15,Breast Cancer Wisconsin (Original),WIlliam Wolberg,https://doi.org/10.24432/c5hp4z,https://archive.ics.uci.edu/dataset/15/breast+cancer+wisconsin+original
+uci-16,Breast Cancer Wisconsin (Prognostic),"William Wolberg, W. Street, Olvi Mangasarian",https://doi.org/10.24432/c5gk50,https://archive.ics.uci.edu/dataset/16/breast+cancer+wisconsin+prognostic
+uci-17,Breast Cancer Wisconsin (Diagnostic),"William Wolberg, Olvi Mangasarian, Nick Street, W. Street",https://doi.org/10.24432/c5dw2b,https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
+uci-20,Census Income,Ron Kohavi,https://doi.org/10.24432/c5gp7s,https://archive.ics.uci.edu/dataset/20/census+income
+uci-22,Chess (King-Rook vs. King-Pawn),Alen Shapiro,https://doi.org/10.24432/c5dk5c,https://archive.ics.uci.edu/dataset/22/chess+king+rook+vs+king+pawn
+uci-23,Chess (King-Rook vs. King),"Michael Bain, Arthur Hoff",https://doi.org/10.24432/c57w2s,https://archive.ics.uci.edu/dataset/23/chess+king+rook+vs+king
+uci-26,Connect-4,John Tromp,https://doi.org/10.24432/c59p43,https://archive.ics.uci.edu/dataset/26/connect+4
+uci-27,Credit Approval,J. R. Quinlan,https://doi.org/10.24432/c5fs30,https://archive.ics.uci.edu/dataset/27/credit+approval
+uci-28,Japanese Credit Screening,Chiharu Sano,https://doi.org/10.24432/c5259n,https://archive.ics.uci.edu/dataset/28/japanese+credit+screening
+uci-29,Computer Hardware,Jacob Feldmesser,https://doi.org/10.24432/c5830d,https://archive.ics.uci.edu/dataset/29/computer+hardware
+uci-30,Contraceptive Method Choice,Tjen-Sien Lim,https://doi.org/10.24432/c59w2d,https://archive.ics.uci.edu/dataset/30/contraceptive+method+choice
+uci-31,Covertype,Jock Blackard,https://doi.org/10.24432/c50k5n,https://archive.ics.uci.edu/dataset/31/covertype
+uci-32,Cylinder Bands,Bob Evans,https://doi.org/10.24432/c50c7b,https://archive.ics.uci.edu/dataset/32/cylinder+bands
+uci-33,Dermatology,"Nilsel Ilter, H. Guvenir",https://doi.org/10.24432/c5fk5p,https://archive.ics.uci.edu/dataset/33/dermatology
+uci-38,Echocardiogram,,https://doi.org/10.24432/c5qw24,https://archive.ics.uci.edu/dataset/38/echocardiogram
+uci-39,Ecoli,Kenta Nakai,https://doi.org/10.24432/c5388m,https://archive.ics.uci.edu/dataset/39/ecoli
+uci-42,Glass Identification,B. German,https://doi.org/10.24432/c5ww2p,https://archive.ics.uci.edu/dataset/42/glass+identification
+uci-43,Haberman's Survival,S. Haberman,https://doi.org/10.24432/c5xk51,https://archive.ics.uci.edu/dataset/43/haberman+s+survival
+uci-44,Hayes-Roth,"Barbara Hayes-Roth, Frederick Hayes-Roth",https://doi.org/10.24432/c5501t,https://archive.ics.uci.edu/dataset/44/hayes+roth
+uci-45,Heart Disease,"Andras Janosi, William Steinbrunn, Matthias Pfisterer, Robert Detrano",https://doi.org/10.24432/c52p4x,https://archive.ics.uci.edu/dataset/45/heart+disease
+uci-46,Hepatitis,,https://doi.org/10.24432/c5q59j,https://archive.ics.uci.edu/dataset/46/hepatitis
+uci-47,Horse Colic,"Mary McLeish, Matt Cecile",https://doi.org/10.24432/c58w23,https://archive.ics.uci.edu/dataset/47/horse+colic
+uci-52,Ionosphere,"V. Sigillito, S. Wing, L. Hutton, K. Baker",https://doi.org/10.24432/c5w01b,https://archive.ics.uci.edu/dataset/52/ionosphere
+uci-53,Iris,R. A. Fisher,https://doi.org/10.24432/c56c76,https://archive.ics.uci.edu/dataset/53/iris
+uci-54,ISOLET,"Ron Cole, Mark Fanty",https://doi.org/10.24432/c51g69,https://archive.ics.uci.edu/dataset/54/isolet
+uci-59,Letter Recognition,David Slate,https://doi.org/10.24432/c5zp40,https://archive.ics.uci.edu/dataset/59/letter+recognition
+uci-60,Liver Disorders,,https://doi.org/10.24432/c54g67,https://archive.ics.uci.edu/dataset/60/liver+disorders
+uci-62,Lung Cancer,"Z.Q. Hong, J.Y Yang",https://doi.org/10.24432/c57596,https://archive.ics.uci.edu/dataset/62/lung+cancer
+uci-63,Lymphography,"M. Zwitter, M. Soklic",https://doi.org/10.24432/c54598,https://archive.ics.uci.edu/dataset/63/lymphography
+uci-69,Molecular Biology (Splice-junction Gene Sequences),,https://doi.org/10.24432/c5m888,https://archive.ics.uci.edu/dataset/69/molecular+biology+splice+junction+gene+sequences
+uci-73,Mushroom,,https://doi.org/10.24432/c5959t,https://archive.ics.uci.edu/dataset/73/mushroom
+uci-74,Musk (Version 1),"David Chapman, Ajay Jain",https://doi.org/10.24432/c5zk5b,https://archive.ics.uci.edu/dataset/74/musk+version+1
+uci-76,Nursery,Vladislav Rajkovic,https://doi.org/10.24432/c5p88w,https://archive.ics.uci.edu/dataset/76/nursery
+uci-78,Page Blocks Classification,Donato Malerba,https://doi.org/10.24432/c5j590,https://archive.ics.uci.edu/dataset/78/page+blocks+classification
+uci-80,Optical Recognition of Handwritten Digits,"E. Alpaydin, C. Kaynak",https://doi.org/10.24432/c50p49,https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits
+uci-81,Pen-Based Recognition of Handwritten Digits,"E. Alpaydin, Fevzi. Alimoglu",https://doi.org/10.24432/c5mg6k,https://archive.ics.uci.edu/dataset/81/pen+based+recognition+of+handwritten+digits
+uci-82,Post-Operative Patient,"Sharon Summers, Linda Woolery",https://doi.org/10.24432/c5dg6q,https://archive.ics.uci.edu/dataset/82/post+operative+patient
+uci-83,Primary Tumor,"M. Zwitter, M. Soklic",https://doi.org/10.24432/c5wk5q,https://archive.ics.uci.edu/dataset/83/primary+tumor
+uci-87,Servo,Karl Ulrich,https://doi.org/10.24432/c5q30f,https://archive.ics.uci.edu/dataset/87/servo
+uci-88,Shuttle Landing Control,,https://doi.org/10.24432/c57s34,https://archive.ics.uci.edu/dataset/88/shuttle+landing+control
+uci-89,Solar Flare,,https://doi.org/10.24432/c5530g,https://archive.ics.uci.edu/dataset/89/solar+flare
+uci-90,Soybean (Large),"R.S. Michalski, R.L. Chilausky",https://doi.org/10.24432/c5jg6z,https://archive.ics.uci.edu/dataset/90/soybean+large
+uci-92,Challenger USA Space Shuttle O-Ring,David Draper,https://doi.org/10.24432/c5pw2t,https://archive.ics.uci.edu/dataset/92/challenger+usa+space+shuttle+o+ring
+uci-94,Spambase,"Mark Hopkins, Erik Reeber, George Forman, Jaap Suermondt",https://doi.org/10.24432/c53g6x,https://archive.ics.uci.edu/dataset/94/spambase
+uci-95,SPECT Heart,"Krzysztof Cios, Lukasz Kurgan, Lucy Goodenday",https://doi.org/10.24432/c5p304,https://archive.ics.uci.edu/dataset/95/spect+heart
+uci-101,Tic-Tac-Toe Endgame,David Aha,https://doi.org/10.24432/c5688j,https://archive.ics.uci.edu/dataset/101/tic+tac+toe+endgame
+uci-105,Congressional Voting Records,,https://doi.org/10.24432/c5c01p,https://archive.ics.uci.edu/dataset/105/congressional+voting+records
+uci-107,Waveform Database Generator (Version 1),"L. Breiman, C.J. Stone",https://doi.org/10.24432/c5cs3c,https://archive.ics.uci.edu/dataset/107/waveform+database+generator+version+1
+uci-109,Wine,"Stefan Aeberhard, M. Forina",https://doi.org/10.24432/c5pc7j,https://archive.ics.uci.edu/dataset/109/wine
+uci-110,Yeast,Kenta Nakai,https://doi.org/10.24432/c5kg68,https://archive.ics.uci.edu/dataset/110/yeast
+uci-111,Zoo,Richard Forsyth,https://doi.org/10.24432/c5r59v,https://archive.ics.uci.edu/dataset/111/zoo
+uci-116,US Census Data (1990),"Chris Meek, Bo Thiesson, David Heckerman",https://doi.org/10.24432/c5vp42,https://archive.ics.uci.edu/dataset/116/us+census+data+1990
+uci-117,Census-Income (KDD),,https://doi.org/10.24432/c5n30t,https://archive.ics.uci.edu/dataset/117/census+income+kdd
+uci-122,El Nino,,https://doi.org/10.24432/c5wg62,https://archive.ics.uci.edu/dataset/122/el+nino
+uci-143,Statlog (Australian Credit Approval),Ross Quinlan,https://doi.org/10.24432/c59012,https://archive.ics.uci.edu/dataset/143/statlog+australian+credit+approval
+uci-144,Statlog (German Credit Data),Hans Hofmann,https://doi.org/10.24432/c5nc77,https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data
+uci-145,Statlog (Heart),,https://doi.org/10.24432/c57303,https://archive.ics.uci.edu/dataset/145/statlog+heart
+uci-146,Statlog (Landsat Satellite),Ashwin Srinivasan,https://doi.org/10.24432/c55887,https://archive.ics.uci.edu/dataset/146/statlog+landsat+satellite
+uci-148,Statlog (Shuttle),,https://doi.org/10.24432/c5ws31,https://archive.ics.uci.edu/dataset/148/statlog+shuttle
+uci-151,"Connectionist Bench (Sonar, Mines vs. Rocks)","Terry Sejnowski, R. Gorman",https://doi.org/10.24432/c5t01q,https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks
+uci-155,Cloud,Philippe Collard,https://doi.org/10.24432/c5359z,https://archive.ics.uci.edu/dataset/155/cloud
+uci-158,Poker Hand,"Robert Cattral, Franz Oppacher",https://doi.org/10.24432/c5kw38,https://archive.ics.uci.edu/dataset/158/poker+hand
+uci-159,MAGIC Gamma Telescope,R. Bock,https://doi.org/10.24432/c52c8b,https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope
+uci-161,Mammographic Mass,Matthias Elter,https://doi.org/10.24432/c53k6z,https://archive.ics.uci.edu/dataset/161/mammographic+mass
+uci-162,Forest Fires,"Paulo Cortez, Anbal Morais",https://doi.org/10.24432/c5d88d,https://archive.ics.uci.edu/dataset/162/forest+fires
+uci-165,Concrete Compressive Strength,I-Cheng Yeh,https://doi.org/10.24432/c5pk67,https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength
+uci-172,Ozone Level Detection,"Kun Zhang, Wei Fan, XiaoJing Yuan",https://doi.org/10.24432/c5ng6w,https://archive.ics.uci.edu/dataset/172/ozone+level+detection
+uci-174,Parkinsons,Max Little,https://doi.org/10.24432/c59c74,https://archive.ics.uci.edu/dataset/174/parkinsons
+uci-176,Blood Transfusion Service Center,I-Cheng Yeh,https://doi.org/10.24432/c5gs39,https://archive.ics.uci.edu/dataset/176/blood+transfusion+service+center
+uci-183,Communities and Crime,Michael Redmond,https://doi.org/10.24432/c53w3x,https://archive.ics.uci.edu/dataset/183/communities+and+crime
+uci-184,Acute Inflammations,Jacek Czerniak,https://doi.org/10.24432/c5v59s,https://archive.ics.uci.edu/dataset/184/acute+inflammations
+uci-186,Wine Quality,"Paulo Cortez, A. Cerdeira, F. Almeida, T. Matos, J. Reis",https://doi.org/10.24432/c56s3t,https://archive.ics.uci.edu/dataset/186/wine+quality
+uci-189,Parkinsons Telemonitoring,"Athanasios Tsanas, Max Little",https://doi.org/10.24432/c5zs3n,https://archive.ics.uci.edu/dataset/189/parkinsons+telemonitoring
+uci-193,Cardiotocography,"D. Campos, J. Bernardes",https://doi.org/10.24432/c51s4n,https://archive.ics.uci.edu/dataset/193/cardiotocography
+uci-198,Steel Plates Faults,"M Buscema, S Terzi, W Tastle",https://doi.org/10.24432/c5j88n,https://archive.ics.uci.edu/dataset/198/steel+plates+faults
+uci-211,Communities and Crime Unnormalized,Michael Redmond,https://doi.org/10.24432/c5pc8x,https://archive.ics.uci.edu/dataset/211/communities+and+crime+unnormalized
+uci-212,Vertebral Column,"Guilherme Barreto, Ajalmar Neto",https://doi.org/10.24432/c5k89b,https://archive.ics.uci.edu/dataset/212/vertebral+column
+uci-222,Bank Marketing,"S. Moro, P. Rita, P. Cortez",https://doi.org/10.24432/c5k306,https://archive.ics.uci.edu/dataset/222/bank+marketing
+uci-225,ILPD (Indian Liver Patient Dataset),"Bendi Ramana, N. Venkateswarlu",https://doi.org/10.24432/c5d02c,https://archive.ics.uci.edu/dataset/225/ilpd+indian+liver+patient+dataset
+uci-229,Skin Segmentation,"Rajen Bhatt, Abhinav Dhall",https://doi.org/10.24432/c5t30c,https://archive.ics.uci.edu/dataset/229/skin+segmentation
+uci-235,Individual Household Electric Power Consumption,"Georges Hebrail, Alice Berard",https://doi.org/10.24432/c58k54,https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption
+uci-242,Energy Efficiency,"Athanasios Tsanas, Angeliki Xifara",https://doi.org/10.24432/c51307,https://archive.ics.uci.edu/dataset/242/energy+efficiency
+uci-244,Fertility,"David Gil, Jose Girela",https://doi.org/10.24432/c5z01z,https://archive.ics.uci.edu/dataset/244/fertility
+uci-247,ISTANBUL STOCK EXCHANGE,Oguz Akbilgic,https://doi.org/10.24432/c54p4j,https://archive.ics.uci.edu/dataset/247/istanbul+stock+exchange
+uci-257,User Knowledge Modeling,"Hamdi Kahraman, Ilhami Colak, Seref Sagiroglu",https://doi.org/10.24432/c5231x,https://archive.ics.uci.edu/dataset/257/user+knowledge+modeling
+uci-264,EEG Eye State,Oliver Roesler,https://doi.org/10.24432/c57g7j,https://archive.ics.uci.edu/dataset/264/eeg+eye+state
+uci-267,Banknote Authentication,Volker Lohweg,https://doi.org/10.24432/c55p57,https://archive.ics.uci.edu/dataset/267/banknote+authentication
+uci-270,Gas Sensor Array Drift at Different Concentrations,Alexander Vergara,https://doi.org/10.24432/c5mk6m,https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations
+uci-275,Bike Sharing,Hadi Fanaee-T,https://doi.org/10.24432/c5w894,https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
+uci-277,Thoracic Surgery Data,"Marek Lubicz, Konrad Pawelczyk, Adam Rzechonek, Jerzy Kolodziej",https://doi.org/10.24432/c5z60n,https://archive.ics.uci.edu/dataset/277/thoracic+surgery+data
+uci-291,Airfoil Self-Noise,"Thomas Brooks, D. Pope, Michael Marcolini",https://doi.org/10.24432/c5vw2c,https://archive.ics.uci.edu/dataset/291/airfoil+self+noise
+uci-292,Wholesale customers,Margarida Cardoso,https://doi.org/10.24432/c5030x,https://archive.ics.uci.edu/dataset/292/wholesale+customers
+uci-294,Combined Cycle Power Plant,"Pnar Tfekci, Heysem Kaya",https://doi.org/10.24432/c5002n,https://archive.ics.uci.edu/dataset/294/combined+cycle+power+plant
+uci-296,Diabetes 130-US Hospitals for Years 1999-2008,"John Clore, Krzysztof Cios, Jon DeShazo, Beata Strack",https://doi.org/10.24432/c5230j,https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008
+uci-312,Dow Jones Index,Michael Brown,https://doi.org/10.24432/c5788v,https://archive.ics.uci.edu/dataset/312/dow+jones+index
+uci-320,Student Performance,Paulo Cortez,https://doi.org/10.24432/c5tg7t,https://archive.ics.uci.edu/dataset/320/student+performance
+uci-327,Phishing Websites,"Rami Mohammad, Lee McCluskey",https://doi.org/10.24432/c51w2x,https://archive.ics.uci.edu/dataset/327/phishing+websites
+uci-329,Diabetic Retinopathy Debrecen,"Balint Antal, Andras Hajdu",https://doi.org/10.24432/c5xp4p,https://archive.ics.uci.edu/dataset/329/diabetic+retinopathy+debrecen
+uci-332,Online News Popularity,"Kelwin Fernandes, Pedro Vinagre, Paulo Cortez, Pedro Sernadela",https://doi.org/10.24432/c5ns3v,https://archive.ics.uci.edu/dataset/332/online+news+popularity
+uci-342,Mice Protein Expression,"Clara Higuera, Katheleen Gardiner, Krzysztof Cios",https://doi.org/10.24432/c50s3z,https://archive.ics.uci.edu/dataset/342/mice+protein+expression
+uci-350,Default of Credit Card Clients,I-Cheng Yeh,https://doi.org/10.24432/c55s3h,https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
+uci-352,Online Retail,Daqing Chen,https://doi.org/10.24432/c5bw33,https://archive.ics.uci.edu/dataset/352/online+retail
+uci-357,Occupancy Detection,Luis Candanedo,https://doi.org/10.24432/c5x01n,https://archive.ics.uci.edu/dataset/357/occupancy+detection
+uci-360,Air Quality,Saverio Vito,https://doi.org/10.24432/c59k5f,https://archive.ics.uci.edu/dataset/360/air+quality
+uci-365,Polish Companies Bankruptcy,Sebastian Tomczak,https://doi.org/10.24432/c5f600,https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data
+uci-367,Dota2 Games Results,Stephen Tridgell,https://doi.org/10.24432/c5w593,https://archive.ics.uci.edu/dataset/367/dota2+games+results
+uci-368,Facebook Metrics,"Srgio Moro, Paulo Rita, Bernardo Vala",https://doi.org/10.24432/c5qk55,https://archive.ics.uci.edu/dataset/368/facebook+metrics
+uci-372,HTRU2,Robert Lyon,https://doi.org/10.24432/c5dk6r,https://archive.ics.uci.edu/dataset/372/htru2
+uci-373,Drug Consumption (Quantified),"Elaine Fehrman, Vincent Egan, Evgeny Mirkes",https://doi.org/10.24432/c5tc7s,https://archive.ics.uci.edu/dataset/373/drug+consumption+quantified
+uci-374,Appliances Energy Prediction,Luis Candanedo,https://doi.org/10.24432/c5vc8g,https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction
+uci-380,YouTube Spam Collection,"T.C. Alberto, J.V. Lochter",https://doi.org/10.24432/c58885,https://archive.ics.uci.edu/dataset/380/youtube+spam+collection
+uci-381,Beijing PM2.5,Song Chen,https://doi.org/10.24432/c5js49,https://archive.ics.uci.edu/dataset/381/beijing+pm2+5+data
+uci-383,Cervical Cancer (Risk Factors),"Kelwin Fernandes, Jaime Cardoso, Jessica Fernandes",https://doi.org/10.24432/c5z310,https://archive.ics.uci.edu/dataset/383/cervical+cancer+risk+factors
+uci-390,Stock Portfolio Performance,I-Cheng Yeh,https://doi.org/10.24432/c5sc7g,https://archive.ics.uci.edu/dataset/390/stock+portfolio+performance
+uci-396,Sales Transactions Weekly,James Tan,https://doi.org/10.24432/c5xs4q,https://archive.ics.uci.edu/dataset/396/sales+transactions+dataset+weekly
+uci-409,Daily Demand Forecasting Orders,"Ricardo Ferreira, Andrea Martiniano, Arthur Ferreira, Aleister Ferreira, Renato Sassi",https://doi.org/10.24432/c5bc8t,https://archive.ics.uci.edu/dataset/409/daily+demand+forecasting+orders
+uci-419,Autistic Spectrum Disorder Screening Data for Children,Fadi Thabtah,https://doi.org/10.24432/c5659w,https://archive.ics.uci.edu/dataset/419/autistic+spectrum+disorder+screening+data+for+children
+uci-426,Autism Screening Adult,Fadi Thabtah,https://doi.org/10.24432/c5f019,https://archive.ics.uci.edu/dataset/426/autism+screening+adult
+uci-445,Absenteeism at work,"Andrea Martiniano, Ricardo Ferreira",https://doi.org/10.24432/c5x882,https://archive.ics.uci.edu/dataset/445/absenteeism+at+work
+uci-451,Breast Cancer Coimbra,"Miguel Patrcio, Jos Pereira, Joana Crisstomo, Paulo Matafome, Raquel Seia, Francisco Caramelo",https://doi.org/10.24432/c52p59,https://archive.ics.uci.edu/dataset/451/breast+cancer+coimbra
+uci-461,Drug Reviews (Druglib.com),"Surya Kallumadi, Felix Grer",https://doi.org/10.24432/c55g6j,https://archive.ics.uci.edu/dataset/461/drug+review+dataset+druglib+com
+uci-464,Superconductivty Data,Kam Hamidieh,https://doi.org/10.24432/c53p47,https://archive.ics.uci.edu/dataset/464/superconductivty+data
+uci-467,Student Academics Performance,Sadiq Hussain,https://doi.org/10.24432/c50w30,https://archive.ics.uci.edu/dataset/467/student+academics+performance
+uci-468,Online Shoppers Purchasing Intention Dataset,"C. Sakar, Yomi Kastro",https://doi.org/10.24432/c5f88q,https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset
+uci-471,Electrical Grid Stability Simulated Data,Vadim Arzamasov,https://doi.org/10.24432/c5pg66,https://archive.ics.uci.edu/dataset/471/electrical+grid+stability+simulated+data
+uci-477,Real Estate Valuation,I-Cheng Yeh,https://doi.org/10.24432/c5j30w,https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set
+uci-488,Facebook Live Sellers in Thailand,Nassim Dehouche,https://doi.org/10.24432/c5r60s,https://archive.ics.uci.edu/dataset/488/facebook+live+sellers+in+thailand
+uci-503,Hepatitis C Virus (HCV) for Egyptian patients,"Sanaa Kamal, Mohamed ElEleimy, Doaa Hegazy, Mahmoud Nasr",https://doi.org/10.24432/c5989v,https://archive.ics.uci.edu/dataset/503/hepatitis+c+virus+hcv+for+egyptian+patients
+uci-519,Heart Failure Clinical Records,,https://doi.org/10.24432/c5z89r,https://archive.ics.uci.edu/dataset/519/heart+failure+clinical+records
+uci-529,Early Stage Diabetes Risk Prediction,,https://doi.org/10.24432/c5vg8h,https://archive.ics.uci.edu/dataset/529/early+stage+diabetes+risk+prediction+dataset
+uci-536,Pedestrians in Traffic,,https://doi.org/10.24432/c5189c,https://archive.ics.uci.edu/dataset/536/pedestrian+in+traffic+dataset
+uci-537,Cervical Cancer Behavior Risk,,https://doi.org/10.24432/c5402w,https://archive.ics.uci.edu/dataset/537/cervical+cancer+behavior+risk
+uci-544,Estimation of Obesity Levels Based On Eating Habits and Physical Condition,,https://doi.org/10.24432/c5h31z,https://archive.ics.uci.edu/dataset/544/estimation+of+obesity+levels+based+on+eating+habits+and+physical+condition
+uci-545,Rice (Cammeo and Osmancik),,https://doi.org/10.24432/c5mw4z,https://archive.ics.uci.edu/dataset/545/rice+cammeo+and+osmancik
+uci-547,Algerian Forest Fires, Faroudja Abid,https://doi.org/10.24432/c5kw4n,https://archive.ics.uci.edu/dataset/547/algerian+forest+fires+dataset
+uci-551,Gas Turbine CO and NOx Emission Data Set,,https://doi.org/10.24432/c5wc95,https://archive.ics.uci.edu/dataset/551/gas+turbine+co+and+nox+emission+data+set
+uci-555,Apartment for Rent Classified,,https://doi.org/10.24432/c5x623,https://archive.ics.uci.edu/dataset/555/apartment+for+rent+classified
+uci-560,Seoul Bike Sharing Demand,Sathishkumar Veerappampalayam  Easwaramoorthy,https://doi.org/10.24432/c5f62r,https://archive.ics.uci.edu/dataset/560/seoul+bike+sharing+demand
+uci-563,Iranian Churn,,https://doi.org/10.24432/c5jw3z,https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset
+uci-565,Bone marrow transplant: children,"Marek Sikora, Łukasz Wróbel, Adam Gudyś",https://doi.org/10.24432/c5np6z,https://archive.ics.uci.edu/dataset/565/bone+marrow+transplant+children
+uci-567,COVID-19 Surveillance,,https://doi.org/10.24432/c5tc85,https://archive.ics.uci.edu/dataset/567/covid+19+surveillance
+uci-571,HCV data,"Ralf Lichtinghagen, Frank Klawonn, Georg Hoffmann",https://doi.org/10.24432/c5d612,https://archive.ics.uci.edu/dataset/571/hcv+data
+uci-572,Taiwanese Bankruptcy Prediction,,https://doi.org/10.24432/c5004d,https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction
+uci-579,Myocardial infarction complications,"S.E. Golovenkin, V.A. Shulman, D.A. Rossiev, P.A. Shesternya, S.Yu. Nikulina, Yu.V. Orlova, V.F. Voino-Yasenetsky",https://doi.org/10.24432/c53p5m,https://archive.ics.uci.edu/dataset/579/myocardial+infarction+complications
+uci-582,Student Performance on an Entrance Examination,,https://doi.org/10.24432/c58d0h,https://archive.ics.uci.edu/dataset/582/student+performance+on+an+entrance+examination
+uci-591,Gender by Name,,https://doi.org/10.24432/c55g7x,https://archive.ics.uci.edu/dataset/591/gender+by+name
+uci-597,Productivity Prediction of Garment Employees,,https://doi.org/10.24432/c51s6d,https://archive.ics.uci.edu/dataset/597/productivity+prediction+of+garment+employees
+uci-601,AI4I 2020 Predictive Maintenance Dataset,,https://doi.org/10.24432/c5hs5c,https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
+uci-602,Dry Bean,,https://doi.org/10.24432/c50s4b,https://archive.ics.uci.edu/dataset/602/dry+bean+dataset
+uci-603,In-Vehicle Coupon Recommendation,,https://doi.org/10.24432/c5gs4p,https://archive.ics.uci.edu/dataset/603/in+vehicle+coupon+recommendation
+uci-697,Predict Students' Dropout and Academic Success,"Valentim Realinho, Mónica Vieira Martins, Jorge Machado, Luís Baptista",https://doi.org/10.24432/c5mc89,https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success
+uci-713,Auction Verification,"Elaheh Ordoni, Jakob Bach, Ann-Katrin Fleck, Jakob Bach",https://doi.org/10.24432/c52k6n,https://archive.ics.uci.edu/dataset/713/auction+verification
+uci-722,NATICUSdroid (Android Permissions),Akshay Mathur,https://doi.org/10.24432/c5fs64,https://archive.ics.uci.edu/dataset/722/naticusdroid+android+permissions+dataset
+uci-728,Toxicity,"Şeref Gül, FATIH RAHIM",https://doi.org/10.24432/c59313,https://archive.ics.uci.edu/dataset/728/toxicity-2
+uci-732,DARWIN,Francesco Fontanella,https://doi.org/10.24432/c55d0k,https://archive.ics.uci.edu/dataset/732/darwin
+uci-755,Accelerometer Gyro Mobile Phone,Abdullah AlSahly,https://doi.org/https://doi.org/10.3390/s22176513,https://archive.ics.uci.edu/dataset/755/accelerometer+gyro+mobile+phone+dataset
+uci-759,Glioma Grading Clinical and Mutation Features,"Erdal Tasci, Kevin Camphausen, Andra Valentina Krauze, Ying Zhuge",https://doi.org/10.24432/c5r62j,https://archive.ics.uci.edu/dataset/759/glioma+grading+clinical+and+mutation+features+dataset
+uci-760,Multivariate Gait Data,"Nathaniel Helwig, Elizabeth Hsiao-Wecksler",https://doi.org/10.24432/c5861t,https://archive.ics.uci.edu/dataset/760/multivariate+gait+data
+uci-763,Land Mines,Hamdi Tolga KAHRAMAN,https://doi.org/10.24432/c54c8z,https://archive.ics.uci.edu/dataset/763/land+mines-1
+uci-799,Single Elder Home Monitoring: Gas and Position,"Daniel Marín López, Daniel Marín, Jordi Fonollosa, Joshua Llano, Alexandre Perera, Zouhair Haddi",https://doi.org/10.24432/c5762w,https://archive.ics.uci.edu/dataset/799/single+elder+home+monitoring+gas+and+position
+uci-827,Sepsis Survival Minimal Clinical Records,"Davide Chicco, Giuseppe Jurman",https://doi.org/10.24432/c53c8n,https://archive.ics.uci.edu/dataset/827/sepsis+survival+minimal+clinical+records
+uci-848,Secondary Mushroom,"Dennis Wagner, D. Heider, Georges Hattab",https://doi.org/10.24432/c5fp5q,https://archive.ics.uci.edu/dataset/848/secondary+mushroom+dataset
+uci-849,Power Consumption of Tetouan City,"Abdulwahed Salam, Abdelaaziz El Hibaoui",https://doi.org/10.24432/c5b034,https://archive.ics.uci.edu/dataset/849/power+consumption+of+tetouan+city
+uci-850,Raisin,"İ̇lkay Çinar, Murat Koklu, Sakir Tasdemir",https://doi.org/10.24432/c5660t,https://archive.ics.uci.edu/dataset/850/raisin
+uci-851,Steel Industry Energy Consumption,"Sathishkumar V E, Changsun Shin, Yongyun Cho",https://doi.org/10.24432/c52g8c,https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption
+uci-856,Higher Education Students Performance Evaluation,"Nevriye Yilmaz, Boran Şekeroğlu",https://doi.org/10.24432/c51g82,https://archive.ics.uci.edu/dataset/856/higher+education+students+performance+evaluation
+uci-857,Risk Factor Prediction of Chronic Kidney Disease,"Md. Ashiqul Islam, Shamima Akter",https://doi.org/10.24432/c5wp64,https://archive.ics.uci.edu/dataset/857/risk+factor+prediction+of+chronic+kidney+disease
+uci-863,Maternal Health Risk,Marzia Ahmed,https://doi.org/10.24432/c5dp5d,https://archive.ics.uci.edu/dataset/863/maternal+health+risk
+uci-864,Room Occupancy Estimation,"Adarsh Pal Singh, Sachin Chaudhari",https://doi.org/10.24432/c5p605,https://archive.ics.uci.edu/dataset/864/room+occupancy+estimation
+uci-878,Cirrhosis Patient Survival Prediction,"E. Dickson, P. Grambsch, T. Fleming, L. Fisher, A. Langworthy",https://doi.org/10.24432/c5r02g,https://archive.ics.uci.edu/dataset/878/cirrhosis+patient+survival+prediction+dataset-1
+uci-880,SUPPORT2,Frank Harrel,https://doi.org/10.3886/icpsr02957.v2,https://archive.ics.uci.edu/dataset/880/support2
+uci-887,National Health and Nutrition Health Survey 2013-2014 (NHANES) Age Prediction Subset,NA NA,https://doi.org/10.24432/c5bs66,https://archive.ics.uci.edu/dataset/887/national+health+and+nutrition+health+survey+2013-2014+(nhanes)+age+prediction+subset
+uci-890,AIDS Clinical Trials Group Study 175,"S. Hammer, D. Katzenstein, M. Hughes, H. Gundacker, R. Schooley, R. Haubrich, W. K., M. Lederman, J. Phair, M. Niu, M. Hirsch, T. Merigan",https://doi.org/10.24432/c5zg8f,https://archive.ics.uci.edu/dataset/890/aids+clinical+trials+group+study+175
+uci-891,CDC Diabetes Health Indicators,,https://doi.org/10.24432/c53919,https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators
+uci-911,Recipe Reviews and User Feedback,"Amir Ali, Stanislaw  Matuszewski, Jacek Czupyt",https://doi.org/10.24432/c5fg95,https://archive.ics.uci.edu/dataset/911/recipe+reviews+and+user+feedback+dataset
+uci-915,Differentiated Thyroid Cancer Recurrence,"Shiva Borzooei, Aidin Tarokhian",https://doi.org/10.24432/c5632j,https://archive.ics.uci.edu/dataset/915/differentiated+thyroid+cancer+recurrence
+uci-925,Infrared Thermography Temperature,"Quanzeng Wang, Yangling Zhou, Pejman Ghassemi, David McBride, J. Casamento, T. Pfefer, Quanzeng Wang, Yangling Zhou, Pejman Ghassemi, David McBride, J. Casamento, T. Pfefer",https://doi.org/10.13026/9ay4-2c37,https://archive.ics.uci.edu/dataset/925/infrared+thermography+temperature+dataset
+uci-936,National Poll on Healthy Aging (NPHA),,https://doi.org/https://doi.org/10.3886/icpsr37305.v1,https://archive.ics.uci.edu/dataset/936/national+poll+on+healthy+aging+(npha)
+uci-938,Regensburg Pediatric Appendicitis,"Ricards Marcinkevics, Patricia Reis, Ugne Klimiene, Ece Ozkan, Kieran Chin-Cheong, Alyssia Paschke, Julia Zerres, Markus Denzinger, David Niederberger, S. Wellmann, C. Knorr, Julia E.",https://doi.org/10.5281/zenodo.7669442,https://archive.ics.uci.edu/dataset/938/regensburg+pediatric+appendicitis
+uci-942,RT-IoT2022,"B. S., Rohini Nagapadma",https://doi.org/10.24432/c5p338,https://archive.ics.uci.edu/dataset/942/rt-iot2022
+uci-967,PhiUSIIL Phishing URL (Website),"Arvind Prasad, Shalini Chandra",https://doi.org/https://doi.org/10.1016/j.cose.2023.103545,https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset

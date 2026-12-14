@@ -1,0 +1,19 @@
+{
+  "schema": "crateprep-run/1",
+  "runs": [
+    {
+      "name": "Compute station means",
+      "instrument": "analysis.py",
+      "inputs": [
+        "data/temperatures.csv"
+      ],
+      "outputs": [
+        "results/means.csv"
+      ],
+      "startTime": "2026-12-14T12:48:12.133617+00:00",
+      "endTime": "2026-12-14T12:48:12.246732+00:00",
+      "exitCode": 0,
+      "status": "completed"
+    }
+  ]
+}

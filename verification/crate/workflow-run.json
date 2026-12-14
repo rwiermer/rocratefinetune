@@ -1,0 +1,33 @@
+{
+  "schema": "crateprep-run/1",
+  "runs": [
+    {
+      "name": "clean.py",
+      "instrument": "clean.py",
+      "inputs": [
+        "data/raw.csv"
+      ],
+      "outputs": [
+        "intermediate/clean.csv"
+      ],
+      "startTime": "2026-01-01T10:00:00+00:00",
+      "endTime": "2026-01-01T10:00:30+00:00",
+      "status": "completed",
+      "exitCode": 0
+    },
+    {
+      "name": "summarize.py",
+      "instrument": "summarize.py",
+      "inputs": [
+        "intermediate/clean.csv"
+      ],
+      "outputs": [
+        "results/means.csv"
+      ],
+      "startTime": "2026-01-01T10:01:00+00:00",
+      "endTime": "2026-01-01T10:01:30+00:00",
+      "status": "completed",
+      "exitCode": 0
+    }
+  ]
+}

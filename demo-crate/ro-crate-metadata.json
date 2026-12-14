@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.2/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "./"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.2"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "datePublished": "2026-01-01",
+      "description": "Annual mean temperatures for two fictional stations.",
+      "hasPart": [
+        {
+          "@id": "README.md"
+        },
+        {
+          "@id": "analysis.py"
+        },
+        {
+          "@id": "data/temperatures.csv"
+        },
+        {
+          "@id": "results/means.csv"
+        }
+      ],
+      "license": "CC0-1.0",
+      "name": "Station means"
+    },
+    {
+      "@id": "README.md",
+      "@type": "File",
+      "contentSize": "70",
+      "encodingFormat": "text/markdown",
+      "name": "README.md",
+      "sha256": "4525d50c65d47e2332ea50622e839d4571a3c39577372da9baa48fbb2166ed19"
+    },
+    {
+      "@id": "analysis.py",
+      "@type": "File",
+      "contentSize": "455",
+      "mentions": [
+        {
+          "@id": "data/temperatures.csv"
+        },
+        {
+          "@id": "results/means.csv"
+        }
+      ],
+      "name": "analysis.py",
+      "sha256": "3904e5ad3c866ababf440a6ca4d10c2d94c41dfe7ba33fbcab60763aa715c024"
+    },
+    {
+      "@id": "data/temperatures.csv",
+      "@type": "File",
+      "contentSize": "36",
+      "encodingFormat": "text/csv",
+      "name": "temperatures.csv",
+      "sha256": "043480ff2b2a798ca68ef6a471e56a3060485772949affbfa401af754cab5ecf"
+    },
+    {
+      "@id": "results/means.csv",
+      "@type": "File",
+      "contentSize": "23",
+      "encodingFormat": "text/csv",
+      "name": "means.csv",
+      "sha256": "e8ff3c2cd8e76b6444f7da436d75c94b13580f3fb56b2d7699424e1bb2f6fea3"
+    }
+  ]
+}

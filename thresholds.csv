@@ -1,0 +1,13 @@
+model,field,cutoff,eligible,accepted,correct,eligible_negative
+baseline,domain,0.6045982241630554,53,53,48,0
+baseline,method,0.5601401925086975,28,11,10,0
+baseline,access,0.479609876871109,13,11,11,0
+control,domain,0.3368598222732544,53,53,49,0
+control,method,0.48901328444480896,28,13,12,0
+control,access,0.47803691029548645,13,11,11,0
+expanded,domain,0.755562961101532,53,33,30,0
+expanded,method,,28,0,0,0
+expanded,access,,13,0,0,0
+balanced,domain,0.7134644985198975,53,37,34,0
+balanced,method,0.5233491063117981,28,17,16,0
+balanced,access,0.7544782757759094,13,12,12,0

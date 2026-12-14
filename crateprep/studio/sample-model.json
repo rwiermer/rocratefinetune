@@ -1,0 +1,26 @@
+{
+  "model": [
+    "earth science",
+    "field observation"
+  ],
+  "model_sha256": "88fe301d9238bf08ea4b179e8d65ec1ee69e3410d2141f8a03767b2f61a6e2e9",
+  "model_decisions": [
+    {
+      "target": null,
+      "field": "domain",
+      "raw": "earth science",
+      "confidence": 0.8869319558143616,
+      "threshold": 0.7134644985198975,
+      "selected": "earth science"
+    },
+    {
+      "target": null,
+      "field": "method",
+      "raw": "field observation",
+      "confidence": 0.6483720541000366,
+      "threshold": 0.5233491063117981,
+      "selected": "field observation"
+    }
+  ],
+  "prompt": "a504553a1087b8ae2ab0c0ad94cb2e19d2db9172a1e93cb51db40cb3cd7c93a3"
+}

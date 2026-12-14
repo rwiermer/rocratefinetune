@@ -1,0 +1,261 @@
+[
+  {
+    "id": "palmerpenguins",
+    "repo": "allisonhorst/palmerpenguins",
+    "commit": "8957207b78d6ccd1b4654a9dd9c9041b657478ab",
+    "url": "https://github.com/allisonhorst/palmerpenguins/tree/8957207b78d6ccd1b4654a9dd9c9041b657478ab",
+    "tree_sha256": "ca009c72d464ec8f3653fe0aaf77602b7a1e61c9171df76afea0734b4fa288a9",
+    "domain": "Polar ecology",
+    "names": [
+      "palmerpenguins",
+      "Palmer Archipelago (Antarctica) Penguin Data"
+    ],
+    "name_source": "DESCRIPTION:1-2",
+    "description_sources": [
+      "DESCRIPTION:22-22"
+    ],
+    "description_hashes": [
+      "614bbc12f669fae625f2521d0f31935524ea6a3507908124ac9c6512a009a275"
+    ],
+    "review_summary": "Body measurements and other traits of three Antarctic penguin species.",
+    "code_or_notebook": "data-raw/penguins.R",
+    "related_files": [
+      "inst/extdata/penguins_raw.csv",
+      "inst/extdata/penguins.csv"
+    ]
+  },
+  {
+    "id": "PortalData",
+    "repo": "weecology/PortalData",
+    "commit": "9faa67ebd7fd15a37bbf3757efaecd4de139d94c",
+    "url": "https://github.com/weecology/PortalData/tree/9faa67ebd7fd15a37bbf3757efaecd4de139d94c",
+    "tree_sha256": "8d961cf601ad9c15eadf2a13ed43add58af34f7276e1344be066fbf8d761d85d",
+    "domain": "Desert ecology",
+    "names": [
+      "PortalData",
+      "Portal Project Data"
+    ],
+    "name_source": "README.md:1-10",
+    "description_sources": [
+      "README.md:10-10",
+      "README.md:16-16"
+    ],
+    "description_hashes": [
+      "5b2ccd51fdce657f34ad0f9421ba5879632c3f3ae740577061ecc68ada4693d4",
+      "eb39595ad2d764271ead0cbe225cb3d24ec23e42e6f175c80c6045b635198288"
+    ],
+    "review_summary": "Long-term ecological observations from the Portal field site in the Chihuahuan Desert.",
+    "code_or_notebook": "DataCleaningScripts/NDVI.py",
+    "related_files": [
+      "Ants/Portal_ant_bait.csv",
+      "NDVI/monthly_NDVI.csv"
+    ]
+  },
+  {
+    "id": "SeattleBike",
+    "repo": "jakevdp/SeattleBike",
+    "commit": "ef4391ce4e6ee60580c7ecddbcae496b0abb064f",
+    "url": "https://github.com/jakevdp/SeattleBike/tree/ef4391ce4e6ee60580c7ecddbcae496b0abb064f",
+    "tree_sha256": "42882a05e9e99b9a5830b13dd68c1fc64432ac2dc054de88d63c4c4cf048e67a",
+    "domain": "Urban mobility",
+    "names": [
+      "Cycling Trends in Seattle"
+    ],
+    "name_source": "README.md:1-2",
+    "description_sources": [
+      "README.md:8-8"
+    ],
+    "description_hashes": [
+      "b855e70816ce5f283f77541650196decc7afa4f336a9327a3923249ca45aaf9b"
+    ],
+    "review_summary": "Seattle bicycle count trends with weather and daylight as potential explanations.",
+    "code_or_notebook": "SeattleCycling.ipynb",
+    "related_files": [
+      "FremontHourly.csv",
+      "SeaTacWeather.csv"
+    ]
+  },
+  {
+    "id": "gapminder",
+    "repo": "jennybc/gapminder",
+    "commit": "391b5a40d3574c3b89d889dd7d72f7f3fdb4a70c",
+    "url": "https://github.com/jennybc/gapminder/tree/391b5a40d3574c3b89d889dd7d72f7f3fdb4a70c",
+    "tree_sha256": "f3879c30e79fcfb7b3c5b59eecbc2799d4f8652488d4e08564cd01365a5c0680",
+    "domain": "Development economics",
+    "names": [
+      "gapminder",
+      "Data from Gapminder"
+    ],
+    "name_source": "README.md:4-4",
+    "description_sources": [
+      "DESCRIPTION:7-9",
+      "README.md:15-21"
+    ],
+    "description_hashes": [
+      "124ed038b8113daec093702994b15077e7df3dfa2aae09a8ca3002844da20d75",
+      "5f74d67744fe6562c9a412a1010b2486e77bb5e9ed49c66e9865b0edfe785856"
+    ],
+    "review_summary": "Country-level time series of population, per-capita GDP and life expectancy.",
+    "code_or_notebook": "data-raw/04_merge-pop-lifeExp-gdpPercap.R",
+    "related_files": [
+      "data/gapminder.rdata",
+      "inst/extdata/gapminder.tsv"
+    ]
+  },
+  {
+    "id": "finance-vix",
+    "repo": "datasets/finance-vix",
+    "commit": "46b60beb159c7162c71d781248abe7cf284b91a0",
+    "url": "https://github.com/datasets/finance-vix/tree/46b60beb159c7162c71d781248abe7cf284b91a0",
+    "tree_sha256": "b3769049e57201b85914b210ee1df1b150ff5c8582edfe9aff8e3d0f4d9321c5",
+    "domain": "Finance",
+    "names": [
+      "Finance VIX",
+      "VIX: the stock market's fear gauge"
+    ],
+    "name_source": "README.md:3-3",
+    "description_sources": [
+      "README.md:5-5",
+      "datapackage.json:9-9"
+    ],
+    "description_hashes": [
+      "7c20ead48fdd506d195ea8888709f50e6e13b183b6b07fe82f46c43c19d25608",
+      "7c20ead48fdd506d195ea8888709f50e6e13b183b6b07fe82f46c43c19d25608"
+    ],
+    "review_summary": "CBOE market volatility measurements in daily and monthly series.",
+    "code_or_notebook": "scripts/process.py",
+    "related_files": [
+      "data/vix-daily.csv",
+      "data/vix-monthly.csv"
+    ]
+  },
+  {
+    "id": "global-temp",
+    "repo": "datasets/global-temp",
+    "commit": "299820b3fd75843d0f7e54d3761be9f34b0ee5d6",
+    "url": "https://github.com/datasets/global-temp/tree/299820b3fd75843d0f7e54d3761be9f34b0ee5d6",
+    "tree_sha256": "ab7ea18020fa171ecfea41cca2b4443664df507bed678ad2034344eba63d585b",
+    "domain": "Climate",
+    "names": [
+      "Global Temperature Time Series"
+    ],
+    "name_source": "datapackage.json:83-83",
+    "description_sources": [
+      "README.md:3-3",
+      "datapackage.json:7-7"
+    ],
+    "description_hashes": [
+      "2f5a3d8b367376a2c2512f02a38c031ce0a85a2402f71f1ea334683127966204",
+      "5cf99f2910bdf84f05279c0ac902bfac910c1913c4d135da12318386f6024663"
+    ],
+    "review_summary": "Surface temperature anomalies in two independently maintained global time series.",
+    "code_or_notebook": "scripts/process.py",
+    "related_files": [
+      "data/monthly.csv",
+      "data/annual.csv"
+    ]
+  },
+  {
+    "id": "tardis",
+    "repo": "TARDIS-SN/tardis",
+    "commit": "38f698d038c02949478f845c9d63b8aa028ae941",
+    "url": "https://github.com/TARDIS-SN/tardis/tree/38f698d038c02949478f845c9d63b8aa028ae941",
+    "tree_sha256": "b9d8018bb8aa66042c611f31b137c050f3d1a50d273b65ea0fc3f874a44faa72",
+    "domain": "Astrophysics",
+    "names": [
+      "TARDIS"
+    ],
+    "name_source": "README.rst:2-2",
+    "description_sources": [
+      "README.rst:18-19"
+    ],
+    "description_hashes": [
+      "824a848303d415417ed1cc7174a757fc142cdb21d834b444ed02646b41c5f189"
+    ],
+    "review_summary": "Simulation software for the spectra of supernovae.",
+    "code_or_notebook": "benchmarks/run_tardis.py",
+    "related_files": [
+      "tardis/model/tests/data/custom_density_tardis.dat",
+      "docs/analyzing_tardis/spectrum/spectrum-visualization-notebook.ipynb"
+    ]
+  },
+  {
+    "id": "big-mac-data",
+    "repo": "TheEconomist/big-mac-data",
+    "commit": "0d9710454755a71d7f0c03e662e580b271be456d",
+    "url": "https://github.com/TheEconomist/big-mac-data/tree/0d9710454755a71d7f0c03e662e580b271be456d",
+    "tree_sha256": "9b9ddcf36f7fb3ca80c45be66daecdbe9736ecd90ae277a03dc0b1c205b1487f",
+    "domain": "Purchasing power",
+    "names": [
+      "The Big Mac index"
+    ],
+    "name_source": "README.md:1-1",
+    "description_sources": [
+      "README.md:3-3"
+    ],
+    "description_hashes": [
+      "3c2450df2e41932b5e26c9559cb5685f7e9eff31d8c1f8a78400c2c28f4f04af"
+    ],
+    "review_summary": "International price comparison with calculation code and derived index tables.",
+    "code_or_notebook": "data-generator-v3.R",
+    "related_files": [
+      "source-data/big-mac-source-data.csv",
+      "output-data/big-mac-full-index.csv"
+    ]
+  },
+  {
+    "id": "nycflights13",
+    "repo": "tidyverse/nycflights13",
+    "commit": "df98ef215aa8216fe0838a0b8ac5bada646d814c",
+    "url": "https://github.com/tidyverse/nycflights13/tree/df98ef215aa8216fe0838a0b8ac5bada646d814c",
+    "tree_sha256": "3f7f3045bafd2c58fa8c4756330de4ca0a8182b4bc2eb079490b0072d567def9",
+    "domain": "Aviation",
+    "names": [
+      "nycflights13",
+      "Flights that Departed NYC in 2013"
+    ],
+    "name_source": "README.md:1-1",
+    "description_sources": [
+      "DESCRIPTION:8-10",
+      "README.md:11-15"
+    ],
+    "description_hashes": [
+      "2882694c3a5bfc956a1ad1162697093ce83bd2bef3b2c5a9928e4b41114ddf5e",
+      "b803fff0b52855c31a5536f9c8b991a6f5e7a56397b2dbcb607f74a19eee2fc2"
+    ],
+    "review_summary": "2013 New York flight departures with supporting weather and aviation tables.",
+    "code_or_notebook": "data-raw/flights.R",
+    "related_files": [
+      "data/flights.rda",
+      "data/weather.rda"
+    ]
+  },
+  {
+    "id": "global-carbon-budget",
+    "repo": "openclimatedata/global-carbon-budget",
+    "commit": "c73e7e3185a055654e09e8da24341ad3137757e7",
+    "url": "https://github.com/openclimatedata/global-carbon-budget/tree/c73e7e3185a055654e09e8da24341ad3137757e7",
+    "tree_sha256": "6497b75d298da09a0c6d8f82fdfc439fc9e1acc64e3db66408a466b894a29525",
+    "domain": "Carbon accounting",
+    "names": [
+      "Global Carbon Budget"
+    ],
+    "name_source": "README.md:1-3",
+    "description_sources": [
+      "README.md:1-3",
+      "README.md:1-5",
+      "README.md:5-5"
+    ],
+    "description_hashes": [
+      "0a2b1963c1149ea3f9ed5eaea98e142806ad2c661d4545ba0ba4876b68ee485b",
+      "92c8f0539df0f4fbb63e887c46d7066ffc726d4a6a3366e119a70bc6b2e7fd39",
+      "71c4e0ca053cd6f9950a8705a621a10e7a8514b1d8cfd6a3547b0dffd8768f2a"
+    ],
+    "review_summary": "Conversion of annual global carbon source and sink estimates from spreadsheets to CSV.",
+    "code_or_notebook": "scripts/generate.py",
+    "related_files": [
+      "data/global-carbon-budget-2018-fossil-emissions.csv",
+      "data/global-carbon-budget-2025-ocean-sink-gcb.csv"
+    ]
+  }
+]

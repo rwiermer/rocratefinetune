@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RO-Crate 0.10 · Selective prediction</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:3vw;max-width:1180px;background:#f6f7f5;font:16px/1.5 system-ui;color:#162f38}h1{font-size:clamp(29px,4.2vw,53px);letter-spacing:-.045em;line-height:1.08;margin:.35em 0}h2{font-size:21px;margin:26px 0 8px}small{font-weight:700;letter-spacing:.13em;color:#007069}select{font:inherit;background:white;padding:8px;border-radius:5px;border:1px solid #99aeaf;max-width:100%}label{display:inline-block;margin:4px 14px 5px 0}article{margin:12px 0;border-radius:9px;overflow:auto;background:white;border:1px solid #dfe5e6}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #e4e9e9;white-space:nowrap}th{font-size:14px;background:#e6eeef}tr.highlight{background:#e8f7f3;font-weight:650}p{max-width:86ch}a{color:#006460}.miss{color:#777}.bad{color:#ac3113;font-weight:600}.hit{color:#006c5f;font-weight:600}summary{cursor:pointer;white-space:normal;min-width:220px;max-width:315px}details p{white-space:normal;max-width:315px;font-size:14px}#limits{font-size:14px;color:#234957}
+</style>
+<small>RO-CRATE &nbsp; / &nbsp; 0.10.0 &nbsp; / &nbsp; TRANSFER TEST</small>
+<h1>Can balanced training recover lost accuracy?</h1>
+<p>Four Qwen2.5 1.5B adapters use the same test cases. Balanced reserves 303 examples for checkpoint selection and changes the batch mix. Control and expanded share the earlier training recipe. The earlier baseline used a different objective. Thresholds come from 154 validation examples. Grounded adds a source check. A matching phrase can still support the wrong interpretation.</p>
+<label>Collection <select id="suite"><option value="uci">UCI · 188 datasets</option><option value="holdout">R · 30 projects</option><option value="challenge">Access · 12 challenges</option><option value="stress">Access · 24 hard cases</option><option value="validation">Calibration · 154 examples</option></select></label>
+<label>Field <select id="field"></select></label>
+<article><table><thead><tr><th>System</th><th>Correct / known</th><th>Wrong claims</th><th>Missing</th><th>Precision</th><th>Unscored claims</th><th id="false">False access</th></tr></thead><tbody id="metrics"></tbody></table></article>
+<p id="info"></p><p id="limits"></p>
+<h2>Inspect the decisions</h2>
+<label>Adapter <select id="arm"><option value="balanced">Balanced · epoch 5</option><option value="expanded">Expanded · 3,285</option><option value="control">Control · 672</option><option value="baseline">Earlier · 672</option></select></label>
+<label><input type="checkbox" id="changes"> Only changes caused by grounding</label>
+<label><input type="checkbox" id="mistakes"> Only wrong claims after grounding</label>
+<article><table><thead><tr><th>Case</th><th>Reference</th><th>Rules</th><th>Model</th><th>Confidence</th><th>Hybrid</th><th>Selective</th><th>Grounded</th><th>Source / evidence</th></tr></thead><tbody id="detail"></tbody></table></article>
+<p>Hybrid keeps rule decisions and adds eligible model answers. Selective adds a confidence check to that step. Missing means the reference requires a value or access and the system supplies none. Precision excludes abstentions, correct negatives and fields without a usable reference. Expand a project title to inspect its evidence or source link.</p>
+<script>
+const [metrics,rows,limits,docs]=PAYLOAD;
+const $=id=>document.getElementById(id);
+const names={balanced:'Balanced',baseline:'Earlier',control:'Control',expanded:'Expanded'},stages={rules:'Rules',model:'Model alone',hybrid:'Hybrid',selective:'Selective',grounded:'Grounded'};
+function add(row,value,style=''){const c=row.insertCell();c.textContent=value;c.className=style;return c}
+function fields(){
+ const old=$('field').value; $('field').replaceChildren();
+ for(const f of new Set(metrics.filter(r=>r.suite===$('suite').value).map(r=>r.field)))$('field').add(new Option(f,f));
+ if([...$('field').options].some(o=>o.value===old))$('field').value=old;
+}
+function render(){
+ const s=$('suite').value,f=$('field').value,a=$('arm').value;
+ const matches=r=>r.suite===s&&r.field===f;
+ $('metrics').replaceChildren();$('detail').replaceChildren();
+ for(const r of metrics.filter(matches)){
+ if(r.stage==='rules'&&r.arm!=='baseline')continue;
+ const row=$('metrics').insertRow();if(r.stage==='grounded')row.className='highlight';
+ for(const item of [r.stage==='rules'?'Rules':names[r.arm]+' · '+stages[r.stage],r.correct+' / '+r.known,r.wrong_claims,r.missing,r.precision===''?'—':(100*r.precision).toFixed(1)+'%',r.unscored_claims,f==='access'?r.false_access:'—'])add(row,item)
+ }
+ $('info').textContent=({uci:'UCI areas serve as external domain labels. A single supported prediction task is a proxy for method. Forty-five method references are unscored. These catalogue labels have not undergone independent human review for this study.',holdout:'The original R project holdout has 21 known domains and six known methods. It has been used in earlier iterations.',stress:'Exploratory paired snippets intentionally challenge abstention. Twelve are negatives. They do not estimate operational error rates.',challenge:'Rules and eligibility checks resolve the original challenge. Use the model-alone rows to see differences.',validation:'Calibration data determined the thresholds. These results cannot estimate performance on new projects.'})[s];
+ $('limits').textContent=limits.filter(r=>r.field===f).map(r=>names[r.model]+' cutoff '+(r.cutoff===null?'disabled':r.cutoff.toFixed(4))+' · '+r.correct+' correct among '+r.accepted+' accepted in calibration').join('   /   ');
+ for(const r of rows.filter(matches).filter(r=>r.arm===a)){
+ const style=v=>r.gold==='unknown'?'':v===r.gold?'hit':['unknown','none'].includes(v)?'miss':'bad';
+ if($('changes').checked&&r.selective===r.grounded||$('mistakes').checked&&style(r.grounded)!=='bad')continue;
+ const tr=$('detail').insertRow(),cell=add(tr,r.id);
+ if(['uci','holdout'].includes(s)){
+ let [title,url,abstract]=docs[r.id],d=document.createElement('details'),head=document.createElement('summary'),p=document.createElement('p'),link=document.createElement('a');
+ head.textContent=title;p.textContent=abstract;link.href=url;link.textContent='View source';d.append(head,p,link);cell.replaceChildren(d)
+ }
+ add(tr,r.gold==='unknown'?'Unscored':r.gold);add(tr,r.rules);add(tr,r.prediction);add(tr,r.confidence.toFixed(4));add(tr,r.hybrid,style(r.hybrid));add(tr,r.selective,style(r.selective));add(tr,r.grounded,style(r.grounded));add(tr,[r.source,r.citation].filter(Boolean).join(' · '))
+ }
+ if(!$('detail').rows.length)add($('detail').insertRow(),'No matching cases.');
+}
+$('suite').onchange=fields;document.addEventListener('change',render);fields();render()
+</script></html>

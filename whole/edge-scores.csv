@@ -1,0 +1,30 @@
+project,script,file,reference,location,prediction,correct
+palmerpenguins,data-raw/penguins.R,inst/extdata/penguins_raw.csv,W,L25,W,True
+palmerpenguins,data-raw/penguins.R,inst/extdata/penguins.csv,W,L51,W,True
+PortalData,DataCleaningScripts/clean_plant_quadrat_data.R,Plants/Portal_plant_species.csv,R,L39,R,True
+PortalData,DataCleaningScripts/clean_plant_quadrat_data.R,Plants/Portal_plant_census_dates.csv,B,"L99,L109",B,True
+PortalData,DataCleaningScripts/clean_plant_quadrat_data.R,Plants/Portal_plant_quadrats.csv,W,L126,W,True
+PortalData,DataCleaningScripts/clean_plant_quadrat_data.R,Plants/Portal_plant_censuses.csv,N,no corresponding call,N,True
+SeattleBike,SeattleCycling.ipynb,FremontHourly.csv,R,cell12:L3,R,True
+SeattleBike,SeattleCycling.ipynb,SeaTacWeather.csv,R,cell48:L2,R,True
+gapminder,data-raw/04_merge-pop-lifeExp-gdpPercap.R,data-raw/01_pop.tsv,R,L14,R,True
+gapminder,data-raw/04_merge-pop-lifeExp-gdpPercap.R,data-raw/02_lifeExp.tsv,R,L20,R,True
+gapminder,data-raw/04_merge-pop-lifeExp-gdpPercap.R,data-raw/03_gdpPercap.tsv,R,L29,R,True
+gapminder,data-raw/04_merge-pop-lifeExp-gdpPercap.R,data-raw/04_gap-merged.tsv,W,L143,W,True
+gapminder,data-raw/04_merge-pop-lifeExp-gdpPercap.R,data-raw/05_gap-merged-with-china-1952.tsv,N,later processing step,N,True
+finance-vix,scripts/process.py,data/vix-daily.csv,B,"L6,L12",B,True
+finance-vix,scripts/process.py,data/vix-monthly.csv,W,L22,W,True
+global-temp,scripts/process.py,data/annual.csv,W,"L35,L154",W,True
+global-temp,scripts/process.py,data/monthly.csv,W,"L35,L155",W,True
+tardis,tardis/visualization/tools/tests/test_sdec_plot.py,tardis/visualization/tools/tests/data/observed_spectrum_test_data.dat,R,L108-110,R,True
+tardis,tardis/visualization/tools/tests/test_sdec_plot.py,tardis/model/tests/data/custom_density_tardis.dat,N,different model test,N,True
+big-mac-data,data-generator-v3.R,source-data/big-mac-source-data-v2.csv,R,L14,R,True
+big-mac-data,data-generator-v3.R,output-data/big-mac-raw-index.csv,W,L47,W,True
+big-mac-data,data-generator-v3.R,output-data/big-mac-adjusted-index.csv,W,L115,W,True
+big-mac-data,data-generator-v3.R,output-data/big-mac-full-index.csv,W,L123,W,True
+big-mac-data,data-generator-v3.R,source-data/big-mac-source-data.csv,N,older version,N,True
+nycflights13,data-raw/airports.R,data-raw/airports.dat,R,L12,R,True
+nycflights13,data-raw/airports.R,data-raw/airports.csv,W,L35,W,True
+nycflights13,data-raw/airports.R,data-raw/airlines.csv,N,different generator,N,True
+global-carbon-budget,scripts/generate.py,data/global-carbon-budget-2025-fossil-emissions.csv,W,"L20,L41-73,CSV header",N,False
+global-carbon-budget,scripts/generate.py,data/global-carbon-budget-2025-historical-budget.csv,W,"L19,L41-73,CSV header",N,False

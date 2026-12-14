@@ -1,0 +1,176 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.2/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "./"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.2"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "author": [
+        {
+          "@id": "#record-3-author-0"
+        }
+      ],
+      "datePublished": "2026-12-14",
+      "description": "Annual mean temperatures for two fictional stations.",
+      "hasPart": [
+        {
+          "@id": "CITATION.cff"
+        },
+        {
+          "@id": "Makefile"
+        },
+        {
+          "@id": "README.md"
+        },
+        {
+          "@id": "analysis.py"
+        },
+        {
+          "@id": "data/temperatures.csv"
+        },
+        {
+          "@id": "datapackage.json"
+        },
+        {
+          "@id": "results/means.csv"
+        },
+        {
+          "@id": "workflow-run.json"
+        }
+      ],
+      "license": "CC0-1.0",
+      "mentions": [
+        {
+          "@id": "Makefile"
+        },
+        {
+          "@id": "#record-7"
+        }
+      ],
+      "name": "Station means"
+    },
+    {
+      "@id": "CITATION.cff",
+      "@type": "File",
+      "contentSize": "173",
+      "name": "CITATION.cff",
+      "sha256": "c99740f67f7eb79221c08d06ae09b7b473881003946e20125e5094b6eb21813f"
+    },
+    {
+      "@id": "Makefile",
+      "@type": "File",
+      "contentSize": "73",
+      "description": "Workflow definition",
+      "mentions": [
+        {
+          "@id": "data/temperatures.csv"
+        },
+        {
+          "@id": "analysis.py"
+        },
+        {
+          "@id": "results/means.csv"
+        }
+      ],
+      "name": "Makefile",
+      "sha256": "abd1e8b78381b7cfe68283a0726a6f464e5acf4b47be1f91821c86656f6378f8"
+    },
+    {
+      "@id": "README.md",
+      "@type": "File",
+      "contentSize": "70",
+      "encodingFormat": "text/markdown",
+      "name": "README.md",
+      "sha256": "4525d50c65d47e2332ea50622e839d4571a3c39577372da9baa48fbb2166ed19"
+    },
+    {
+      "@id": "analysis.py",
+      "@type": "File",
+      "contentSize": "455",
+      "mentions": [
+        {
+          "@id": "data/temperatures.csv"
+        },
+        {
+          "@id": "results/means.csv"
+        }
+      ],
+      "name": "analysis.py",
+      "sha256": "3904e5ad3c866ababf440a6ca4d10c2d94c41dfe7ba33fbcab60763aa715c024"
+    },
+    {
+      "@id": "data/temperatures.csv",
+      "@type": "File",
+      "contentSize": "36",
+      "encodingFormat": "text/csv",
+      "license": "CC0-1.0",
+      "name": "temperatures.csv",
+      "sha256": "043480ff2b2a798ca68ef6a471e56a3060485772949affbfa401af754cab5ecf"
+    },
+    {
+      "@id": "datapackage.json",
+      "@type": "File",
+      "contentSize": "202",
+      "encodingFormat": "application/json",
+      "name": "datapackage.json",
+      "sha256": "133f9689bd2f23a36ae9c1eae037734ca9d117a92f08dd1aaec8827aa7b6377b"
+    },
+    {
+      "@id": "results/means.csv",
+      "@type": "File",
+      "contentSize": "26",
+      "encodingFormat": "text/csv",
+      "license": "CC0-1.0",
+      "name": "means.csv",
+      "sha256": "584f354b11834d6afb5143c723db41cd91d9a0fe0eef6ab7a7f2a62a88d535c7"
+    },
+    {
+      "@id": "workflow-run.json",
+      "@type": "File",
+      "contentSize": "408",
+      "encodingFormat": "application/json",
+      "mentions": [
+        {
+          "@id": "#record-7"
+        }
+      ],
+      "name": "workflow-run.json",
+      "sha256": "594df0a3e2a3c712dd9966210ac45a3eb0c6857d6cb480580d68a9b31ee94d68"
+    },
+    {
+      "@id": "#record-3-author-0",
+      "@type": "Person",
+      "name": "Jane Example"
+    },
+    {
+      "@id": "#record-7",
+      "@type": "CreateAction",
+      "actionStatus": "http://schema.org/CompletedActionStatus",
+      "endTime": "2026-12-14T12:48:12.246732+00:00",
+      "instrument": {
+        "@id": "analysis.py"
+      },
+      "name": "Compute station means",
+      "object": [
+        {
+          "@id": "data/temperatures.csv"
+        }
+      ],
+      "result": [
+        {
+          "@id": "results/means.csv"
+        }
+      ],
+      "startTime": "2026-12-14T12:48:12.133617+00:00"
+    }
+  ]
+}

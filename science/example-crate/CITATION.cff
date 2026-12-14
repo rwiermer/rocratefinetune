@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+type: dataset
+message: This is a fictional example for integration testing.
+title: Coastal station temperatures
+authors:
+  - family-names: Example
+    given-names: Jane

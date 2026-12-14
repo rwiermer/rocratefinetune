@@ -1,0 +1,307 @@
+[
+  {
+    "project": "idea-labs/comsldpsy",
+    "revision": "702d9b666d599ee0d17eb78169726a1c34d87715",
+    "files": 690,
+    "sha256": {
+      "README.md": "db2b969ca2bdaef6d60fe1d5f8784d68b832c19176abf92827dc0a18d7266ba9",
+      "R/stats.R": "3026f03f938aa13bd3f953e2f3feaa5f3719c000dcae907ca132933bd6b050e6",
+      "inst/analysis_dir/analysis/data/data_orig.rds": "341f6943bad437fd7e8f85eeeb513fe4a858746ee23059c2a6c4c850c3a63acd",
+      "inst/analysis_dir/analysis/figures/figure_1.tiff": "5e688c555577ccf95a3560b91570bfb99fbe2b0b29db40144483a639c625d1eb"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "location": "L4",
+        "text": "# comsldpsy"
+      },
+      {
+        "path": "README.md",
+        "location": "L6",
+        "text": "This repository contains a reproducible research compendium for our"
+      },
+      {
+        "path": "README.md",
+        "location": "L7",
+        "text": "paper:"
+      },
+      {
+        "path": "README.md",
+        "location": "L10",
+        "text": "> Hasselhorn, M., & Schulte-K\u00f6rne, G. (2020). Comorbidities between"
+      },
+      {
+        "path": "README.md",
+        "location": "L11",
+        "text": "> specific learning disorders and psychopathology in elementary school"
+      },
+      {
+        "path": "README.md",
+        "location": "L12",
+        "text": "> children in Germany. *Frontiers in Psychiatry*."
+      },
+      {
+        "path": "R/stats.R",
+        "location": "L122",
+        "text": "#' Computes trend test based on the generalized linear model with logit link"
+      },
+      {
+        "path": "R/stats.R",
+        "location": "L123",
+        "text": "#'   function (logistic regression) and the Wald test statistic."
+      },
+      {
+        "path": "R/stats.R",
+        "location": "L143",
+        "text": "model <- stats::glm("
+      },
+      {
+        "path": "R/stats.R",
+        "location": "L149",
+        "text": "betahat <- summary(model)$coefficients[2, 1]"
+      }
+    ],
+    "domain": "health",
+    "method": "regression"
+  },
+  {
+    "project": "mbjoseph/wildfire-extremes",
+    "revision": "8ef1ff15dba746f1b237c0e3755ac5c998deed75",
+    "files": 66,
+    "sha256": {
+      "README.md": "7d6128f32aad451f4d54b5a531a8f9106719fcb34e1dc05ac6a1768ed3af4daa",
+      "R/aggregate-climate-data.R": "f3c0b277de75567cc254a8480e7be4d164782adbae4848a43ff6cea44be401d4",
+      "data/raw/climate-data.csv": "ee6ad9ba92c403a0a95695607f683374519336f48004020a22289195afbf2c0b",
+      "poster/2019-open-house/2019-open-house.Rmd": "d7b504024194bc59d87296fa1ab819ca16f8ab4eea81f1011bea2b97e4164b88"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "location": "L1",
+        "text": "# Spatiotemporal modeling of wildfire extremes"
+      },
+      {
+        "path": "README.md",
+        "location": "L7",
+        "text": "This repository contains code to build spatiotemporal models of wildfire extremes in the contiguous United States."
+      },
+      {
+        "path": "R/aggregate-climate-data.R",
+        "location": "L22",
+        "text": "# takes a climate data url and a masking spatial polygon as input"
+      },
+      {
+        "path": "R/aggregate-climate-data.R",
+        "location": "L23",
+        "text": "# and makes a monthly summary of the climate data, masked by the polygon"
+      },
+      {
+        "path": "R/aggregate-climate-data.R",
+        "location": "L24",
+        "text": "# pull the raw climate data file down locally"
+      },
+      {
+        "path": "R/aggregate-climate-data.R",
+        "location": "L34",
+        "text": "# determine which climate variable, and which year we have"
+      }
+    ],
+    "domain": "earth science",
+    "method": "unknown"
+  },
+  {
+    "project": "AnneLew/Lewerentz-etal_2021_Macrophytes-DDG",
+    "revision": "1758da65f19cb354fc29b016c8e6584c07291bc6",
+    "files": 133,
+    "sha256": {
+      "README.md": "5632e07cbdd8c1b96fc568ea2ab8d6af4705c4e258fbdea9bc8e7afa9459a27d",
+      "analysis/analysis.Rmd": "a0f2cabdc01dd658b42bfb8458d8db419c16c295c6b0ea582cf3bc3f96fa7814",
+      "data/Makroph.rda": "7c0179b5f1211dd0e39c970bc7a11127fd7b8983b89f5807f91288710aa6c962",
+      "analysis/SupplementaryMaterial.Rmd": "47eab6901522f91fe3ca0d43647219fe5cd69d12b291ad16284a14b42daf2aec"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "location": "L1",
+        "text": "# Depth diversity gradients of macrophytes: shape, drivers and recent shifts"
+      },
+      {
+        "path": "README.md",
+        "location": "L3",
+        "text": "**Research Compendium**"
+      },
+      {
+        "path": "README.md",
+        "location": "L11",
+        "text": "\u00b9 Ecosystem Modelling, Center for Computational and Theoretical Ecology (CCTB), University of W\u00fcrzburg, Clara-Oppenheimer-Weg 32, 97074 W\u00fcrzburg, Germany"
+      },
+      {
+        "path": "analysis/analysis.Rmd",
+        "location": "L155",
+        "text": "geom_smooth(method=lm,model=lm, formula = formula1,span=1, col=\"black\")+"
+      },
+      {
+        "path": "analysis/analysis.Rmd",
+        "location": "L176",
+        "text": "geom_smooth(method=lm,model=lm, formula = formula1,span=1, col=\"black\")+"
+      },
+      {
+        "path": "analysis/analysis.Rmd",
+        "location": "L198",
+        "text": "geom_smooth(method=lm,model=lm, formula = formula1,span=1, col=\"black\")+"
+      },
+      {
+        "path": "analysis/analysis.Rmd",
+        "location": "L436",
+        "text": "### Linear models"
+      }
+    ],
+    "domain": "ecology",
+    "method": "regression"
+  },
+  {
+    "project": "mbjoseph/secmr",
+    "revision": "43614f8559fb1b1a1b022e2d4455fd7ab4f28d87",
+    "files": 32,
+    "sha256": {
+      "README.md": "acd8a2de11b06506d43d326e5d238d9f562fd075e1533b0fb74492f3c00b8feb",
+      "R/simulate_m0.R": "6d3f1e17ca938665d07c5039675df08405969e67c95b962dc70550ddc5b35568",
+      "analysis/models/m0.txt": "787415e57c2be7a14bd00f26adad46ace432fa5fe79f4d7537196a8decca9fd3",
+      "analysis/figures/concept-simpler.pdf": "c78b2da35adaebe030d24098d1a63a5da205e8b7f0ac90325d8ceed9d103e9e3"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "location": "L4",
+        "text": "# secmr"
+      },
+      {
+        "path": "README.md",
+        "location": "L6",
+        "text": "## A research compendium for: \u201cUsing visual encounter data to improve capture-recapture abundance estimates\u201d"
+      },
+      {
+        "path": "R/simulate_m0.R",
+        "location": "L1",
+        "text": "#' Simulate encounter-capture-recapture data."
+      },
+      {
+        "path": "R/simulate_m0.R",
+        "location": "L7",
+        "text": "#' @param n_aug The number of capture histories that augment observed histories."
+      },
+      {
+        "path": "R/simulate_m0.R",
+        "location": "L8",
+        "text": "#' @return A list of simulated values"
+      },
+      {
+        "path": "R/simulate_m0.R",
+        "location": "L10",
+        "text": "#' simulate_m0(n = 20, pr_encounter = 0.5, pr_cap = 0.5, n_timesteps = 2, n_aug = 100)"
+      }
+    ],
+    "domain": "ecology",
+    "method": "simulation"
+  },
+  {
+    "project": "rgayler/scorecal_CSCC_2019",
+    "revision": "c871909928a3410ea09abe4b31c606747692f57d",
+    "files": 13,
+    "sha256": {
+      "README.md": "8b7fda30cf7d18ea19e8a3c8c1e85b57b44f965c629bfab7500a4b1aaa62919d",
+      "scorecal_CSCC_2019.Rmd": "a88bb1ad8b488533c334a47ad6df3d092f0756665d88904ca497036ddc3b6dcb",
+      "session_info.rds": "cbf8167cfbb12616f425861c01741a8a06d618f53d93792dfefd7c33ce8915b9",
+      "scorecal_CSCC_2019.pdf": "15f0f5fb8163cd2cd6aa9119754d2a5f1a8da2503f6cf79034726b251de15940"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "location": "L4",
+        "text": "# scorecal\\_CSCC\\_2019"
+      },
+      {
+        "path": "README.md",
+        "location": "L13",
+        "text": "This repository allows you to experiment with the `R` code used to"
+      },
+      {
+        "path": "README.md",
+        "location": "L14",
+        "text": "generate the conference presentation \u201cscorecal - Empirical score"
+      },
+      {
+        "path": "README.md",
+        "location": "L15",
+        "text": "calibration under the microscope\u201d."
+      },
+      {
+        "path": "scorecal_CSCC_2019.Rmd",
+        "location": "L48",
+        "text": "library(glue) # for constructing model formulae in spike detection"
+      },
+      {
+        "path": "scorecal_CSCC_2019.Rmd",
+        "location": "L115",
+        "text": "- Technical diagnosis of the scoring model (my focus)"
+      },
+      {
+        "path": "scorecal_CSCC_2019.Rmd",
+        "location": "L116",
+        "text": "- For a well-behaved scoring model,"
+      },
+      {
+        "path": "scorecal_CSCC_2019.Rmd",
+        "location": "L232",
+        "text": "- Logistic regression from score to outcome, over cases"
+      }
+    ],
+    "domain": "unknown",
+    "method": "regression"
+  },
+  {
+    "project": "C-C-A-A/CologneProtocol-ArcGIS",
+    "revision": "8de7fa034ae559d61c1861f1fddd5d08359152b0",
+    "files": 8,
+    "sha256": {
+      "README.md": "21a74eb3c06e0a050fede59274285d51665c8b78ba959bf4e7339ac30d18ab2d",
+      "toolboxes/Step 09 LEC Polylines to Polygon by Contour.py": "439b6003ec8260e0044e22288c1d7dab98e8a8d8a90b22bb56b36b163c6a6a13",
+      "toolboxes/LEC.tbx": "46ec151a944d59e6ef6bde66d08ca2a09fb8f6251aefc5a5e50377ac010fbf6f",
+      "results/final attribute table.csv": "d898fa35ec8cd8f26a1e456eeb5815c7a27f8cc077ec2fc40c6847deb8abbb1b"
+    },
+    "evidence": [
+      {
+        "path": "README.md",
+        "location": "L1",
+        "text": "## Research compendium for \"Approaching Prehistoric Demography: Proxies, Scales and Scope of the Cologne Protocol in European contexts\""
+      },
+      {
+        "path": "README.md",
+        "location": "L7",
+        "text": "The file linked above is connected to the publication and represents the version of the manual at that time. The files of this repository are the development versions and may "
+      },
+      {
+        "path": "toolboxes/Step 09 LEC Polylines to Polygon by Contour.py",
+        "location": "L5",
+        "text": "#   (generated by ArcGIS/ModelBuilder)"
+      },
+      {
+        "path": "toolboxes/Step 09 LEC Polylines to Polygon by Contour.py",
+        "location": "L18",
+        "text": "arcpy.ImportToolbox(\"Model Functions\")"
+      },
+      {
+        "path": "toolboxes/Step 09 LEC Polylines to Polygon by Contour.py",
+        "location": "L21",
+        "text": "Input_Contour_lines = arcpy.GetParameterAsText(0)"
+      },
+      {
+        "path": "toolboxes/Step 09 LEC Polylines to Polygon by Contour.py",
+        "location": "L33",
+        "text": "arcpy.ParsePath_mb(Input_Contour_lines, \"PATH\")"
+      }
+    ],
+    "domain": "social science",
+    "method": "unknown"
+  }
+]

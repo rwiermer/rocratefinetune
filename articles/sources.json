@@ -1,0 +1,1230 @@
+[
+  {
+    "pmcid": "PMC10631154",
+    "doi": "10.1186/s12889-023-17129-x",
+    "title": "Socioeconomic characteristics and domestic work as correlates of family satisfaction in Hong Kong mothers of young children",
+    "authors": [
+      "Ester Cerin",
+      "Casper JP Zhang",
+      "Robin R Mellecker",
+      "Wai-kit Ming",
+      "Anthony Barnett"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "household income",
+    "xml_sha256": "3140454ad642fc8ef6f8175b3894faeee87cdb935a1fb21a1d2007da35566bac",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10631154/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC10113303",
+    "doi": "10.1007/s00442-023-05351-8",
+    "title": "The influence of landscape characteristics on breeding bird dark diversity",
+    "authors": [
+      "Astrid Holm Andersen",
+      "Kevin Kuhlmann Clausen",
+      "Signe Normand",
+      "Thomas Vikstrøm",
+      "Jesper Erenskjold Moeslund"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "bird diversity",
+    "xml_sha256": "6a2b36ab2da5f00b962e405609991b7a7f43d5f57da95a43103b1563747f4924",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10113303/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10352380",
+    "doi": "10.1038/s41598-023-38662-0",
+    "title": "A new role for concentrated solar radiation (CSR) as a renewable heat source for the catalyst-solvent free synthesis of tetrahydrobenzo[b]pyran scaffolds",
+    "authors": [
+      "Farzaneh Mohamadpour"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "renewable energy",
+    "xml_sha256": "b13c22654fa5f097fbc8adf165119016c23db36114b413db93f80f97680906d9",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10352380/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC9884614",
+    "doi": "10.1002/ece3.9695",
+    "title": "Variability in bat morphology is influenced by temperature and forest cover and their interactions",
+    "authors": [
+      "Heather Wood",
+      "Sara A O Cousins"
+    ],
+    "copyright": "© 2023 The Authors. Ecology and Evolution published by John Wiley & Sons Ltd.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "forest cover",
+    "xml_sha256": "4fca80fadd2fec7bf359379a853ba4fd796dc7f982587a0c58030f3a7598d470",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9884614/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC9831987",
+    "doi": "10.1038/s41598-023-27577-5",
+    "title": "Extreme local recycling of moisture via wetlands and forests in North-East Indian subcontinent: a Mini-Amazon",
+    "authors": [
+      "Akash Ganguly",
+      "Harsh Oza",
+      "Virendra Padhya",
+      "Amit Pandey",
+      "Swagatika Chakra",
+      "R D Deshpande"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "forest cover",
+    "xml_sha256": "a6c846bd6ac0fafb6f14444862d13d771d4dc96325fc1913bd41366369cf22f2",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9831987/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10644608",
+    "doi": "10.1186/s12889-023-17117-1",
+    "title": "Association between depression, anemia and physical activity using isotemporal substitution analysis",
+    "authors": [
+      "Hee-kyoung Nam",
+      "Jungmi Park",
+      "Sung-il Cho"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "physical activity",
+    "xml_sha256": "58114c29927f9200cc1d5d68d87749d9b0c294000775df4b1c769f9d9d58807c",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10644608/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10792026",
+    "doi": "10.3389/fspor.2023.1294927",
+    "title": "Accelerometer-based and self-reported physical activity of children and adolescents from a seasonal perspective",
+    "authors": [
+      "Melanie Eckelt",
+      "Djenna Hutmacher",
+      "Georges Steffgen",
+      "Andreas Bund"
+    ],
+    "copyright": "© 2024 Eckelt, Hutmacher, Steffgen and Bund.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "physical activity",
+    "xml_sha256": "5683bf1f6ab996680e2e8dd1756ec277631c8b64ad03bd3f739393b9d763698e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10792026/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10620569",
+    "doi": "10.1002/ece3.10684",
+    "title": "Diel activity structures the occurrence of a mammal community in a human‐dominated landscape",
+    "authors": [
+      "Amy E Mayer",
+      "Laken S Ganoe",
+      "Charles Brown",
+      "Brian D Gerber"
+    ],
+    "copyright": "© 2023 The Authors. Ecology and Evolution published by John Wiley & Sons Ltd.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "forest cover",
+    "xml_sha256": "2b2e21b57ac0eadbfb4c85080293e9d8806dba3f1d3bb11b1103c54ba4d6c582",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10620569/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC10709579",
+    "doi": "10.1038/s41598-023-48268-1",
+    "title": "Improvement in the skill of CMIP6 decadal hindcasts for extreme rainfall events over the Indian summer monsoon region",
+    "authors": [
+      "Gopinadh Konda",
+      "Jasti S Chowdary",
+      "C Gnanaseelan",
+      "Anant Parekh"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "d4b7dbf200197bcb73908cfd98abb5ce738e35c6286e28ed014d9d09240f94a8",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10709579/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10163141",
+    "doi": "10.1007/s11356-023-26564-7",
+    "title": "Spatiotemporal analysis of the surface urban heat island (SUHI), air pollution and disease pattern: an applied study on the city of Granada (Spain)",
+    "authors": [
+      "David Hidalgo-García",
+      "Julián Arco-Díaz"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "e6c34e00c75e5c4ac55055c39b601d0e5a46936db4d6c7ef807752769d6a9efa",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10163141/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10264438",
+    "doi": "10.1038/s41598-023-35621-7",
+    "title": "A multiscale analysis of heatwaves and urban heat islands in the western U.S. during the summer of 2021",
+    "authors": [
+      "Kaiyu Chen",
+      "Jacob Boomsma",
+      "Heather A. Holmes"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "70d1beac5ea4554a9371dc609e4522e120c7c12f055b16ab1a2fed50924cc739",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10264438/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10674606",
+    "doi": "10.3390/s23229206",
+    "title": "Analysis of Long Time Series of Summer Surface Urban Heat Island under the Missing-Filled Satellite Data Scenario",
+    "authors": [
+      "Jiamin Luo",
+      "Yuan Yao",
+      "Qiuyan Yin",
+      "Javier Fernández Calleja",
+      "Susana del Carmen Fernández Menedez",
+      "José González-Piqueras"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "ed5df810ab1284f41cc101754b804d7c727fdf5f0c95ee6a43c28caae16f4cba",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10674606/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10589943",
+    "doi": "10.1186/s40359-023-01366-1",
+    "title": "Structural equation modeling of university students’ academic resilience academic well-being, personality and educational attainment in online classes with Tencent Meeting application in China: investigating the role of student engagement",
+    "authors": [
+      "Yun Sun",
+      "Long Liu"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "student engagement",
+    "xml_sha256": "e69b2de9a23dec3d65d5f8f41ee8d133af62b768702953bdc8ebcc56254d5c39",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10589943/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10471709",
+    "doi": "10.1038/s41598-023-41539-x",
+    "title": "Evaluation of influences of forest cover change on landslides by comparing rainfall-induced landslides in Japanese artificial forests with different ages",
+    "authors": [
+      "Tadamichi Sato",
+      "Yoh Katsuki",
+      "Yasuhiro Shuin"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "731b4ce6a3922d5ebeb1297c8d05bf4d570b77a537c779bbb9bc645a6d30816e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10471709/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10457405",
+    "doi": "10.1038/s41598-023-41132-2",
+    "title": "Spatiotemporal analysis and predicting rainfall trends in a tropical monsoon-dominated country using MAKESENS and machine learning techniques",
+    "authors": [
+      "Md Moniruzzaman Monir",
+      "Md Rokonuzzaman",
+      "Subaran Chandra Sarker",
+      "Edris Alam",
+      "Md Kamrul Islam",
+      "Abu Reza Md Towfiqul Islam"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "8ec95e9ed07c8f1817830c63e5c254e05c8dea7d6712fe7ba8259510a10aa58d",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10457405/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC9817198",
+    "doi": "10.1002/ece3.9646",
+    "title": "The role of landscape in shaping bird community and implications for landscape management at Nanjing Lukou International Airport",
+    "authors": [
+      "Sijia Yuan",
+      "Keer Miao",
+      "Ruen Qian",
+      "Yang Zhao",
+      "Dongfang Hu",
+      "Chaochao Hu",
+      "Qing Chang"
+    ],
+    "copyright": "© 2023 The Authors. Ecology and Evolution published by John Wiley & Sons Ltd.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "bird diversity",
+    "xml_sha256": "3560b673d7db3ad894dde7b75d1d8bdee8673db5b0b729feb1e8dcddb226a24c",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9817198/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10468992",
+    "doi": "10.1002/ece3.10457",
+    "title": "Intraspecific trait variation and adaptability of Stipa krylovii: Insight from a common garden experiment with two soil moisture treatments",
+    "authors": [
+      "Yulin Liu",
+      "Baijie Fan",
+      "Ziqing Gong",
+      "Luoyang He",
+      "Lei Chen",
+      "Anzhi Ren",
+      "Nianxi Zhao",
+      "Yubao Gao"
+    ],
+    "copyright": "© 2023 The Authors. Ecology and Evolution published by John Wiley & Sons Ltd.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "soil moisture",
+    "xml_sha256": "48d43b6b3f24d51553468e2339d4d3dd6e3f3a2e1dc0786a7e1f155852b5975a",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10468992/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10346751",
+    "doi": "10.3390/s23136229",
+    "title": "Spatiotemporal Thermal Variations in Moroccan Cities: A Comparative Analysis",
+    "authors": [
+      "Ahmed Derdouri",
+      "Yuji Murayama",
+      "Takehiro Morimoto",
+      "Juan-Carlos Jiménez-Muñoz"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "1ca8206e011ffad1f23e3bc25ad7ec24ed52fdd5a2f0ee954e270beee059bd4e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10346751/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10662158",
+    "doi": "10.1186/s12872-023-03611-2",
+    "title": "Sleep duration and Framingham´s cardiovascular risk score: results from the Hoveyzeh Cohort Study (HCS)",
+    "authors": [
+      "Bahman Cheraghian",
+      "Habib Heybar",
+      "Nader Saki",
+      "Maedeh Raeisizadeh",
+      "Seyed Jalal Hashemi",
+      "Saeid Bitaraf"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "sleep duration",
+    "xml_sha256": "9a1c0c6e3813891f87280019431306bfaee1ec91dd5b8f8286835029b5cbc260",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10662158/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10513250",
+    "doi": "10.1371/journal.pone.0291799",
+    "title": "The relationship between sleep duration and thyroid function in the adult US population: NHANES 2007–2012",
+    "authors": [
+      "Mingzheng Wang",
+      "Xiaofeng Lu",
+      "Xiaogang Zheng",
+      "Chaoyang Xu",
+      "Junru Liu",
+      "Mukhtiar Baig"
+    ],
+    "copyright": "© 2023 Wang et al",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "sleep duration",
+    "xml_sha256": "c27017f733bf1efe295dcffc17899b6d27199775c77e3efdf13379aaecdaaa37",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10513250/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10640850",
+    "doi": "10.7717/peerj.16397",
+    "title": "Confidence intervals for ratio of means of delta-lognormal distributions based on left-censored data with application to rainfall data in Thailand",
+    "authors": [
+      "Warisa Thangjai",
+      "Sa-Aat Niwitpong",
+      "Haider Mahmood"
+    ],
+    "copyright": "©2023 Thangjai and Niwitpong",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "622be8de1200fb9d8e626900b2473966ddba8c270b4e66deab34e9bd7202a76e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10640850/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10531258",
+    "doi": "10.3390/healthcare11182547",
+    "title": "Moderating Role of Communication Competence in the Association between Professionalism and Job Satisfaction in Korean Millennial and Generation Z Nurses: A Cross-Sectional Study",
+    "authors": [
+      "Young Jin Lee",
+      "Hyunjin Lee",
+      "Eun-Hi Choi",
+      "Vincenza Capone"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "job satisfaction",
+    "xml_sha256": "4365eabc0febef0e164b9008583e8b0c13cddb7a43a1ca83e8a0695329c9d430",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10531258/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC10656443",
+    "doi": "10.1038/s41467-023-43135-z",
+    "title": "Economic valuation of temperature-related mortality attributed to urban heat islands in European cities",
+    "authors": [
+      "Wan Ting Katty Huang",
+      "Pierre Masselot",
+      "Elie Bou-Zeid",
+      "Simone Fatichi",
+      "Athanasios Paschalis",
+      "Ting Sun",
+      "Antonio Gasparrini",
+      "Gabriele Manoli"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "2704e4947e19f00723144b0685bec7c06472c19732c9339f5889093584b98775",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10656443/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10794521",
+    "doi": "10.3389/fpsyg.2023.1258177",
+    "title": "Organizational support and task performance: a multiple mediation model",
+    "authors": [
+      "Xiaoyuan Chu",
+      "Jingyue Yu",
+      "Alafate Litifu",
+      "Wenlu Zhao",
+      "Xinyi Wei",
+      "Pengcheng Wang",
+      "Jun Wei"
+    ],
+    "copyright": "Copyright © 2024 Chu, Yu, Litifu, Zhao, Wei, Wang and Wei.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "job satisfaction",
+    "xml_sha256": "2778a2a4d11581a61dcd54b8a2c9445bb2eeba723174adfed784074b4b658f9d",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10794521/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10491659",
+    "doi": "10.1038/s41598-023-39267-3",
+    "title": "Effects of rainfall amount and frequencies on soil net nitrogen mineralization in Gahai wet meadow in the Qinghai-Tibetan Plateau",
+    "authors": [
+      "Guorong Xu",
+      "Guang Li",
+      "Jiangqi Wu",
+      "Weiwei Ma",
+      "Haiyan Wang",
+      "Jianyu Yuan",
+      "Xiaodan Li"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "e796b98cef9d1f6e188b42eac2cfc06dfb24a3e2d2d3b00f5db1d5ae085993b7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10491659/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10653218",
+    "doi": "10.1021/acs.jchemed.3c00339",
+    "title": "Escaping the Environmental Crises: Online Escape Rooms for Evaluating Student Data Analysis Skills",
+    "authors": [
+      "Angelica\nR Cash",
+      "Julia R Penick",
+      "Celia F Todd",
+      "Monica C So"
+    ],
+    "copyright": "© 2023 The Authors. Published by American Chemical Society and Division of Chemical Education, Inc.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "student engagement",
+    "xml_sha256": "b57f473e78a7c4e86bfcc39cb753bccc30bafca293935595b85eb50411873460",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10653218/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC11694822",
+    "doi": "10.3390/rs15205018",
+    "title": "Mangrove Forest Cover Change in the Conterminous United States from 1980–2020",
+    "authors": [
+      "Chandra Giri",
+      "Jordan Long",
+      "Prapti Poudel"
+    ],
+    "copyright": "",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "forest cover",
+    "xml_sha256": "a80ea6739ed5576f6bf6425e09959aeaf29f11f1d20f5f4e3b3e59c3d0e68a65",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11694822/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10808989",
+    "doi": "10.3389/fpubh.2023.1287085",
+    "title": "Association between household income levels and nutritional intake of allergic children under 6 years of age in Korea: 2019 Korea National Health and Nutrition Examination Survey and application of machine learning",
+    "authors": [
+      "Seungpil Jeong",
+      "Yean Jung Choi"
+    ],
+    "copyright": "Copyright © 2024 Jeong and Choi.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "household income",
+    "xml_sha256": "eebde291f453c54501c47b6b03d454b5e59e1ee7930a4bd5cfe335ede10d56ea",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10808989/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10754869",
+    "doi": "10.1038/s41598-023-50136-x",
+    "title": "Effects of multiple factors on particle size selectivity under artificial extreme rainfall events on simulated Gobi surface",
+    "authors": [
+      "Liying Sun",
+      "Qingyuan Dai",
+      "Ziheng Feng"
+    ],
+    "copyright": "© The Author(s) 2024",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "1ef596bff411059f7cfb25d904ec5d79d1d91c55ec1a6ca031ab7f466a790cfb",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10754869/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC10824945",
+    "doi": "10.3389/fpsyg.2023.1336682",
+    "title": "Psychological wellbeing in Chinese university students: insights into the influences of academic self-concept, teacher support, and student engagement",
+    "authors": [
+      "Hua Zhang"
+    ],
+    "copyright": "Copyright © 2024 Zhang.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "student engagement",
+    "xml_sha256": "e5c0e026da71a75155d481e44daa0d5bb5fb9c25711da165ed4b4b217302bf02",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10824945/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10603114",
+    "doi": "10.1038/s41598-023-45657-4",
+    "title": "Equivalent impacts of logging and beaver activities on aboveground carbon stock loss in the southernmost forest on Earth",
+    "authors": [
+      "Alejandro Miranda",
+      "Jorge Hoyos-Santillan",
+      "Antonio Lara",
+      "Rayén Mentler",
+      "Alejandro Huertas-Herrera",
+      "Mónica D. R. Toro-Manríquez",
+      "Armando Sepulveda-Jauregui"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "forest cover",
+    "xml_sha256": "130f8e9c65f8cacce6a734abda9ff458d39872ac4b19e29ccf4148a31802f3ea",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10603114/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10801256",
+    "doi": "10.3389/fnut.2023.1282252",
+    "title": "Ready-to-eat cereal consumption is associated with improved nutrient intakes and diet quality in Canadian adults and children across income levels",
+    "authors": [
+      "Lisa M. Sanders",
+      "Yong Zhu",
+      "Neha Jain",
+      "James Normington",
+      "Norton Holschuh",
+      "Megan Nechanicky",
+      "Michelle Tucker",
+      "Bibiana Garcia-Bailo"
+    ],
+    "copyright": "Copyright © 2024 Sanders, Zhu, Jain, Normington, Holschuh, Nechanicky, Tucker and Garcia-Bailo.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "household income",
+    "xml_sha256": "01de173357120dbd4358362e9ddc9fa9f247988be524e8088bdadac74bbc09be",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10801256/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10515455",
+    "doi": "10.1177/08862605231186123",
+    "title": "“You’re just constantly on alert”: Women and Gender-Diverse People’s Experiences of Sexual Violence on Public Transport",
+    "authors": [
+      "Jessica Ison",
+      "Kirsty Forsdike",
+      "Nicola Henry",
+      "Leesa Hooker",
+      "Angela Taft"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "public transport",
+    "xml_sha256": "8c3fb681fcf62c9a9765d0803a208f85aa6b785eb6bd0b06f3082f7d68cf62f5",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10515455/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10204975",
+    "doi": "10.1371/journal.pbio.3002107",
+    "title": "Optimal restoration for pollination services increases forest cover while doubling agricultural profits",
+    "authors": [
+      "Sofía López-Cubillos",
+      "Eve McDonald-Madden",
+      "Margaret M. Mayfield",
+      "Rebecca K. Runting",
+      "Pedro Jordano"
+    ],
+    "copyright": "© 2023 López-Cubillos et al",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "forest cover",
+    "xml_sha256": "44dbd9bb525a2b4a34eace4e8179aef9c7edc55b550ea89b6654b1822cdf6845",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10204975/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10361520",
+    "doi": "10.1371/journal.pone.0288774",
+    "title": "Cooling effect of urban forests on the urban heat island in Seoul, South Korea",
+    "authors": [
+      "ByungMook Hwang",
+      "Hong-Duck Sou",
+      "Jeong-Hak Oh",
+      "Chan-Ryul Park",
+      "Yanping Yuan"
+    ],
+    "copyright": "© 2023 Hwang et al",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "2411f67ee95350ea08183bfdbbe10063dcf72eb30148dd7d0db35b484570641a",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10361520/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10000139",
+    "doi": "10.3390/ani13050882",
+    "title": "Effects of Environmental Factors on Bird Communities in Different Urbanization Grades: An Empirical Study in Lishui, a Mountainous Area of Eastern China",
+    "authors": [
+      "Wenwen Zhang",
+      "Ying Zhou",
+      "Xuelan Fang",
+      "Shengjun Zhao",
+      "Yi Wu",
+      "Haonan Zhang",
+      "Liangwei Cui",
+      "Peng Cui",
+      "Gisela Kaplan"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "bird diversity",
+    "xml_sha256": "8abd05eab42fa4d002f7caf1183c4c8bba87b6c0f0d961a0a1672393474e5853",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10000139/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC10338464",
+    "doi": "10.1038/s41598-023-38405-1",
+    "title": "Complex relationships between soybean trade destination and tropical deforestation",
+    "authors": [
+      "Ramon Felipe Bicudo da Silva",
+      "Emilio F. Moran",
+      "James D. A. Millington",
+      "Andrés Viña",
+      "Jianguo Liu"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "forest cover",
+    "xml_sha256": "c34be4241ee7cac959310e1dc2b1dae5c572e59415ef60af80d0a913f6350d34",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10338464/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10956039",
+    "doi": "10.1038/s44172-023-00106-y",
+    "title": "China’s recycling potential of large-scale public transport vehicles and its implications",
+    "authors": [
+      "Xin Xiong",
+      "Xianlai Zeng",
+      "Zhengyang Zhang",
+      "Robert Pell",
+      "Kazuyo Matsubae",
+      "Zhaoji Hu"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "public transport",
+    "xml_sha256": "7cfd3ebecd3e8cc87e92ac65ed657b150dfea906e6462239a48ba3dd4a91ecf1",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10956039/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10646124",
+    "doi": "10.1038/s41598-023-46346-y",
+    "title": "The influence of intraseasonal oscillations on rainfall variability over Central Africa: case of the 25–70 days variability",
+    "authors": [
+      "Claudin Wamba Tchinda",
+      "Alain Tchakoutio Sandjon",
+      "Angennes Lucie Djiotang Tchotchou",
+      "Audryck Nzeudeu Siwe",
+      "Derbetini A Vondou",
+      "Armand Nzeukou"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "cb47adc490fe93c2bf4586d171d7232845e1127542aaa9e2d0095eef86c08d65",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10646124/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10525361",
+    "doi": "10.3390/bs13090704",
+    "title": "Teacher Support, Academic Self-Efficacy, Student Engagement, and Academic Achievement in Emergency Online Learning",
+    "authors": [
+      "Liang Huang",
+      "Dongsheng Wang",
+      "Raúl Baños"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "student engagement",
+    "xml_sha256": "e18da40f086b2fd31a69c2bb4150eb96eddbd63bd6dfc36be0dc7dc73543ce44",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10525361/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10694246",
+    "doi": "10.3389/fpsyt.2023.1264174",
+    "title": "The higher the household income, the lower the possibility of depression and anxiety disorder: evidence from a bidirectional Mendelian randomization study",
+    "authors": [
+      "Guangyan Liu",
+      "Wenlin Liu",
+      "Xifeng Zheng",
+      "Junyan Li"
+    ],
+    "copyright": "Copyright © 2023 Liu, Liu, Zheng and Li.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "household income",
+    "xml_sha256": "4d3f008957a9dff3167af3e389b3219dcb3a900c8fad6173a3652a4d8404ad57",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10694246/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10428598",
+    "doi": "10.1186/s12966-023-01500-7",
+    "title": "trips4health: a single-blinded randomised controlled trial incentivising adult public transport use for physical activity gain",
+    "authors": [
+      "Jack T Evans",
+      "Oliver Stanesby",
+      "Leigh Blizzard",
+      "Kim Jose",
+      "Melanie J Sharman",
+      "Kylie Ball",
+      "Stephen Greaves",
+      "Andrew J Palmer",
+      "Katie Cooper",
+      "Seana L Gall",
+      "Verity J Cleland"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "public transport",
+    "xml_sha256": "8cc083236871594baa8c8e5548e2e9ec2435cef09d1f0c132cdbc880d3526c2a",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10428598/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10138504",
+    "doi": "10.3390/ijerph20085539",
+    "title": "Compound Heat Vulnerability in the Record-Breaking Hot Summer of 2022 over the Yangtze River Delta Region",
+    "authors": [
+      "Shaojing Jiang",
+      "Bo Li",
+      "Wei Sun"
+    ],
+    "copyright": "© 2023 by the author.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "bde6ebb9003ec4720caed4f5c2551fe66455708f4cbb1d9f50aecb1b020012bb",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10138504/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC10050811",
+    "doi": "10.1007/s11356-023-26426-2",
+    "title": "Economic policy uncertainty, renewable energy and environmental degradation: Evidence from Egypt",
+    "authors": [
+      "Mousa Gowfal Selmey",
+      "Ahmed A Elamer"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "renewable energy",
+    "xml_sha256": "1fc9a42f2ea0645e84068d2c0a2eb3036c3df1a951a1c95fbc5b3e18381dce6b",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10050811/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10537391",
+    "doi": "10.3390/s23187719",
+    "title": "Evaluating the Performance of Video-Based Automated Passenger Counting Systems in Real-World Conditions: A Comparative Study",
+    "authors": [
+      "Cristina Pronello",
+      "Ximena Rocio Garzón Ruiz",
+      "Carlos Angulo Barrios"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "public transport",
+    "xml_sha256": "549d6b5b1124d2ee7ca2aa21a5e798cc55081c1303050ad089afccc8b2852915",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10537391/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10048992",
+    "doi": "10.3390/ijerph20064924",
+    "title": "A Fine-Grained Recognition Neural Network with High-Order Feature Maps via Graph-Based Embedding for Natural Bird Diversity Conservation",
+    "authors": [
+      "Xin Xu",
+      "Cheng-Cai Yang",
+      "Yang Xiao",
+      "Jian-Lei Kong",
+      "Guofeng Shen",
+      "Gang Li",
+      "Nan Zhao"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "bird diversity",
+    "xml_sha256": "5ad9c105aa2ab7ee9bcb8981400b4efd12e3b2111d23df2d4c3411fa995e4308",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10048992/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10628657",
+    "doi": "10.1016/j.heliyon.2023.e21083",
+    "title": "Clarifying the relationship between green investment, technological innovation, financial openness, and renewable energy consumption in MINT",
+    "authors": [
+      "Md Qamruzzaman",
+      "Salma Karim"
+    ],
+    "copyright": "© 2023 The Authors",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "renewable energy",
+    "xml_sha256": "65a1960e8266da2b32847646b396b804107e6ab438ac05ef9159c1ff142ba340",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10628657/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10525439",
+    "doi": "10.3390/bs13090699",
+    "title": "Unraveling the Puzzle of Turnover Intention: Exploring the Impact of Home-Work Interface and Working Conditions on Affective Commitment and Job Satisfaction",
+    "authors": [
+      "Massoud Moslehpour",
+      "Afrizal Firman",
+      "Jovi Sulistiawan",
+      "Pei-Kuan Lin",
+      "Hien Thi Thu Nguyen",
+      "Steve Duck"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "job satisfaction",
+    "xml_sha256": "dd065e4061103e08b0fd58a6903ea7d60f941e34bc19c215ed355224cc4e9c7e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10525439/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10504381",
+    "doi": "10.1038/s41467-023-41400-9",
+    "title": "Propagation pathways of Indo-Pacific rainfall extremes are modulated by Pacific sea surface temperatures",
+    "authors": [
+      "Felix M. Strnad",
+      "Jakob Schlör",
+      "Ruth Geen",
+      "Niklas Boers",
+      "Bedartha Goswami"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "2de81c229048619cbbfa425ca4251c85c67faf0134176f90863dde7202027216",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10504381/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10391954",
+    "doi": "10.1016/j.heliyon.2023.e18423",
+    "title": "Exploring the land-use urban heat island nexus under climate change conditions using machine learning approach: A spatio-temporal analysis of remotely sensed data",
+    "authors": [
+      "Priyanka Rao",
+      "Patrizia Tassinari",
+      "Daniele Torreggiani"
+    ],
+    "copyright": "© 2023 The Authors",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "ed246172fd618f103cdc2658f874d15ca14965cfca0b5abe5508b6f386e4bd75",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10391954/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC9981661",
+    "doi": "10.3389/fpsyg.2023.1116932",
+    "title": "The relationship between perceived teacher support and student engagement among higher vocational students: A moderated mediation model",
+    "authors": [
+      "Xiuni Xu",
+      "Zhen Wu",
+      "Dongpo Wei"
+    ],
+    "copyright": "Copyright © 2023 Xu, Wu and Wei.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "student engagement",
+    "xml_sha256": "631ad998fc575eee85de1e42212e6bb57dff4e3b255f7e4ad92729013bac57be",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9981661/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10742059",
+    "doi": "10.3390/children10121888",
+    "title": "Relationship between Bullying and the Type of Physical Activity Practised by Spanish Pre- and Adolescents",
+    "authors": [
+      "Juan de Dios Benítez-Sillero",
+      "Javier Murillo-Moraño",
+      "Diego Corredor-Corredor",
+      "Álvaro Morente-Montero",
+      "Luís Branquinho",
+      "José Manuel Armada-Crespo",
+      "Muhammad Waseem"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "physical activity",
+    "xml_sha256": "fbdc21328c7d6224b5cb9baa97869bb50d2f19c3e8a8776f7d9c4f6a9f3ce7b4",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10742059/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10005902",
+    "doi": "10.1016/j.isci.2023.106263",
+    "title": "China’s ambitious low-carbon goals require fostering city-level renewable energy transitions",
+    "authors": [
+      "Guanglei Yang",
+      "Guoxing Zhang",
+      "Dongqin Cao",
+      "Donglan Zha",
+      "Bin Su"
+    ],
+    "copyright": "© 2023 The Author(s)",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "renewable energy",
+    "xml_sha256": "5e24bb01a411aa3cc5b3ef9850342e497cc42a22341437f6c7225aa6ee5cfcd9",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10005902/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10740539",
+    "doi": "10.3390/bs13120989",
+    "title": "Avoiding Academic Burnout: Academic Factors That Enhance University Student Engagement",
+    "authors": [
+      "Salvador Reyes-de-Cózar",
+      "Alba Merino-Cajaraville",
+      "María Rosa Salguero-Pazos",
+      "Valentina Sommovigo",
+      "Giulia Paganin"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "student engagement",
+    "xml_sha256": "eb1b17f664efbfa2403821c8e8a20cc5d81071a7bd59a2472fe4428a01abb1c7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10740539/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10740926",
+    "doi": "10.3390/bs13121016",
+    "title": "The Effect of Socioeconomically Disadvantaged Stereotype Threat on Inhibitory Control in Individuals with Different Household Incomes",
+    "authors": [
+      "Shanshan Wang",
+      "Dong Yang",
+      "Gioele Gavazzi",
+      "Laura Fiorini",
+      "Riccardo Bravi"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "household income",
+    "xml_sha256": "a43cf68ad84dbc86ef15539bc7421fe57800007ef2006b4cf1d1ab16ad4b36b4",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10740926/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10269406",
+    "doi": "10.1080/16549716.2023.2212950",
+    "title": "Patients with stress-induced exhaustion disorder and their experiences of physical activity prescription in a group context",
+    "authors": [
+      "Anna Andersdotter Sandström",
+      "Anncristine Fjellman-Wiklund",
+      "Marlene Sandlund",
+      "Therese Eskilsson"
+    ],
+    "copyright": "© 2023 The Author(s). Published by Informa UK Limited, trading as Taylor & Francis Group.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "physical activity",
+    "xml_sha256": "dc412edc23039c853b5cc3374dd13814730fe2b78ca842d7d292e44443caae4b",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10269406/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC9842675",
+    "doi": "10.1016/j.mex.2023.102000",
+    "title": "Wind farms dry surface soil in temporal and spatial variation",
+    "authors": [
+      "Gang Wang",
+      "Guoqing Li",
+      "Zhe Liu"
+    ],
+    "copyright": "© 2023 The Authors",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "soil moisture",
+    "xml_sha256": "b19ecb9928497a97ca2981a394857096bbf40a0c4d2fec14f7644238f43b1b6d",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9842675/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC10372052",
+    "doi": "10.1038/s41598-023-38245-z",
+    "title": "Regional discrepancies in the microphysical attributes of summer season rainfall over Taiwan using GPM DPR",
+    "authors": [
+      "Jayalakshmi Janapati",
+      "Balaji Kumar Seela",
+      "Pay-Liam Lin"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "rainfall",
+    "xml_sha256": "8cd3f602e5657fed91ff63e66c1cbad3c25ef02b8e5aef915cda601d22f5300c",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10372052/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10771329",
+    "doi": "10.3389/fpubh.2023.1284958",
+    "title": "Genetically predicted lifestyle factors, socioeconomic status and risk of coronary artery disease in individuals with diabetes: a Mendelian randomization study",
+    "authors": [
+      "Zhenhua Mai",
+      "Shuang Wang",
+      "Hao Chen",
+      "Jingjing Zhang",
+      "Hao Liu",
+      "Le Zhao",
+      "Yongze Chen",
+      "Ruixian Huang",
+      "Hao Zhou",
+      "Xiaoming Chen",
+      "Yuanlin Ding",
+      "Danli Kong"
+    ],
+    "copyright": "Copyright © 2023 Mai, Wang, Chen, Zhang, Liu, Zhao, Chen, Huang, Zhou, Chen, Ding and Kong.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "household income",
+    "xml_sha256": "38132680f968cf76755b951474af16e0d637ef984e718abb0921fcd95851b3ee",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10771329/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10304599",
+    "doi": "10.3390/s23125599",
+    "title": "A Data-Driven Approach for Building the Profile of Water Storage Capacity of Soils",
+    "authors": [
+      "Jiang Zhou",
+      "Ciprian Briciu-Burghina",
+      "Fiona Regan",
+      "Muhammad Intizar Ali",
+      "Nicolas Baghdadi"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "soil moisture",
+    "xml_sha256": "ce2d7f3310f8dadca61a2c930227fb3628a8aa3867bf3770a3da78a3059e3b7c",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10304599/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10460791",
+    "doi": "10.1038/s41598-023-40626-3",
+    "title": "Deforestation within breeding ranges may still drive population trends of migratory forest birds in the East Asian Flyway",
+    "authors": [
+      "Jerome Chie-Jen Ko",
+      "An-Yu Chang",
+      "Ruey-Shing Lin",
+      "Pei-Fen Lee"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "forest cover",
+    "xml_sha256": "23445784b88721983ec2e32d76085d0a11724420f88885647bbe28349bf8cd37",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10460791/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10631064",
+    "doi": "10.1186/s12909-023-04820-1",
+    "title": "Construct validity of a questionnaire for measuring student engagement in problem-based learning tutorials",
+    "authors": [
+      "Salah Eldin Kassab",
+      "Amany El-Baz",
+      "Nahla Hassan",
+      "Hossam Hamdy",
+      "Silvia Mamede",
+      "Henk G Schmidt"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "student engagement",
+    "xml_sha256": "618746d278c7067dee8a19376b27e5a45bfc9b923e4be08d77769696901c8051",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10631064/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC9960646",
+    "doi": "10.3390/s23041976",
+    "title": "Development of a Soil Moisture Prediction Model Based on Recurrent Neural Network Long Short-Term Memory (RNN-LSTM) in Soybean Cultivation",
+    "authors": [
+      "Soo-Hwan Park",
+      "Bo-Young Lee",
+      "Min-Jee Kim",
+      "Wangyu Sang",
+      "Myung Chul Seo",
+      "Jae-Kyeong Baek",
+      "Jae E Yang",
+      "Changyeun Mo",
+      "Viacheslav Adamchuk"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "soil moisture",
+    "xml_sha256": "2aacab099f660470529db1d996d24d8fc1093065ce67649f1dddcc9771dd1628",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9960646/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10637652",
+    "doi": "10.1371/journal.pone.0293653",
+    "title": "Job demands, job resources and postdoctoral job satisfaction: An empirical study based on the data from 2020 Nature global postdoctoral survey",
+    "authors": [
+      "Yue Zhang",
+      "Xinxing Duan",
+      "Muhammad Fareed"
+    ],
+    "copyright": "© 2023 Zhang, Duan",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "job satisfaction",
+    "xml_sha256": "e09e76168acb188de9103ea9478a4c12b4624b0f75ac865feb1c1581a0e53a63",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10637652/fullTextXML",
+    "split": "test"
+  },
+  {
+    "pmcid": "PMC10259340",
+    "doi": "10.1080/17482631.2023.2221911",
+    "title": "Experiences with physical activity, health and well-being among young adults with serious mental illness",
+    "authors": [
+      "Jan Freddy Hovland",
+      "Eva Langeland",
+      "Ottar Ness",
+      "Bente O Skogvang"
+    ],
+    "copyright": "© 2023 The Author(s). Published by Informa UK Limited, trading as Taylor & Francis Group.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "physical activity",
+    "xml_sha256": "c173ee1f67428f78ebefe24a5c77ee0ea4cf3490516644b0f355af153210c2e4",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10259340/fullTextXML",
+    "split": "dev"
+  },
+  {
+    "pmcid": "PMC10724180",
+    "doi": "10.1038/s41467-023-43723-z",
+    "title": "Global transcontinental power pools for low-carbon electricity",
+    "authors": [
+      "Haozhe Yang",
+      "Ranjit Deshmukh",
+      "Sangwon Suh"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "renewable energy",
+    "xml_sha256": "1baab58687c9f0813436d11d9b3caaff5561ca759f0674b69c590c3a1be1ee30",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10724180/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10024526",
+    "doi": "10.1038/s41598-023-31678-6",
+    "title": "Tropical surface urban heat islands in east Africa",
+    "authors": [
+      "Gemechu Fanta Garuma"
+    ],
+    "copyright": "© The Author(s) 2023",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "urban heat",
+    "xml_sha256": "93c23bd9204fd747f892c83d03219e018ba35f333fd3132af09f9fb794d17529",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10024526/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10605197",
+    "doi": "10.3390/cancers15205028",
+    "title": "Interaction between Genetic Risks and Socioeconomic Factors on Thyroid Cancer: Evidence from 0.5 Million UK Biobank Participants",
+    "authors": [
+      "Yu Li",
+      "Yongle Zhan",
+      "Wei Mao",
+      "Baoxin Wang",
+      "Pin Dong",
+      "Rong Na",
+      "Gabriella Pellegriti",
+      "Giulia Sapuppo",
+      "Jill S Barnholtz-Sloan"
+    ],
+    "copyright": "© 2023 by the authors.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "household income",
+    "xml_sha256": "a645532b54bbb8164d781c95f5b0e9435ea6e15530a3511dd1d08e8316b6f5b7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10605197/fullTextXML",
+    "split": "train"
+  },
+  {
+    "pmcid": "PMC10337944",
+    "doi": "10.1371/journal.pone.0288034",
+    "title": "Four modifiable factors that mediate the effect of educational time on major depressive disorder risk: A network Mendelian randomization study",
+    "authors": [
+      "Bangbei Wan",
+      "Yamei Wu",
+      "Ning Ma",
+      "Zhi Zhou",
+      "Weiying Lu",
+      "Renato Polimanti"
+    ],
+    "copyright": "© 2023 Wan et al",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "topic": "household income",
+    "xml_sha256": "856b5e5e64bb3aa97589ab9ef56228d1fb6c2090db3f23e0cc8a89b287d111f4",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10337944/fullTextXML",
+    "split": "train"
+  }
+]

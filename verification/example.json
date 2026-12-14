@@ -1,0 +1,313 @@
+{
+  "documents": [
+    "README.md",
+    "findings.md"
+  ],
+  "claims": [
+    {
+      "path": "findings.md",
+      "page": null,
+      "line": 3,
+      "quote": "We found mean for station A was 11 °C in results/means.csv.",
+      "id": "f0d9ca70d99a60a305fb",
+      "links": [
+        {
+          "reference": "results/means.csv",
+          "requested": "results/means.csv",
+          "path": "results/means.csv",
+          "status": "attached",
+          "definition_line": null
+        }
+      ],
+      "quantities": [
+        {
+          "text": "11 °C",
+          "value": "11",
+          "unit": "°C",
+          "start": 32,
+          "end": 37
+        }
+      ],
+      "assertions": [],
+      "guidance": [
+        "Specify the expected observation and an acceptance rule for this finding."
+      ],
+      "signal": "wording",
+      "trace": {
+        "status": "recorded",
+        "steps": [
+          {
+            "kind": "record",
+            "action": "#record-1",
+            "start": "2026-01-01T10:00:00+00:00",
+            "end": "2026-01-01T10:00:30+00:00",
+            "inputs": [
+              "data/raw.csv"
+            ],
+            "script": "clean.py",
+            "output": "intermediate/clean.csv",
+            "issues": [],
+            "reads": {
+              "data/raw.csv": "L3"
+            },
+            "write": "L3"
+          },
+          {
+            "kind": "record",
+            "action": "#record-2",
+            "start": "2026-01-01T10:01:00+00:00",
+            "end": "2026-01-01T10:01:30+00:00",
+            "inputs": [
+              "intermediate/clean.csv"
+            ],
+            "script": "summarize.py",
+            "output": "results/means.csv",
+            "issues": [],
+            "reads": {
+              "intermediate/clean.csv": "L6"
+            },
+            "write": "L9"
+          }
+        ],
+        "issues": [],
+        "inputs": [
+          "data/raw.csv"
+        ],
+        "output": "results/means.csv",
+        "selection": "citation",
+        "values": {
+          "status": "match",
+          "cells": [
+            {
+              "metric": "mean",
+              "key": "station",
+              "group": "A",
+              "row": 2,
+              "column": "mean [°C]",
+              "claimed": "11",
+              "observed": "11",
+              "claim_unit": "°C",
+              "output_unit": "°C",
+              "unit_confirmed": true,
+              "status": "match",
+              "recalculation": {
+                "source": "intermediate/clean.csv",
+                "sha256": "043480ff2b2a798ca68ef6a471e56a3060485772949affbfa401af754cab5ecf",
+                "column": "celsius",
+                "count": 2,
+                "mean": "11",
+                "status": "match"
+              }
+            }
+          ],
+          "sha256": "894b0406ebefa65ac2bc6875b82746074b6aa6a38c92920d262cbb21e9e1b80a"
+        },
+        "rerun": {
+          "bytes": "different",
+          "values": {
+            "status": "contradiction",
+            "cells": [
+              {
+                "metric": "mean",
+                "key": "station",
+                "group": "A",
+                "row": 3,
+                "column": "mean [°C]",
+                "claimed": "11",
+                "observed": "10",
+                "claim_unit": "°C",
+                "output_unit": "°C",
+                "unit_confirmed": true,
+                "status": "different"
+              }
+            ],
+            "sha256": "0117e169217d90ce32a0023405cacef8edad7f2eee01596087a961d8c179809d"
+          }
+        }
+      }
+    },
+    {
+      "path": "findings.md",
+      "page": null,
+      "line": 5,
+      "quote": "We found mean for station B was 13 °C in results/means.csv.",
+      "id": "304e7bc888b123906447",
+      "links": [
+        {
+          "reference": "results/means.csv",
+          "requested": "results/means.csv",
+          "path": "results/means.csv",
+          "status": "attached",
+          "definition_line": null
+        }
+      ],
+      "quantities": [
+        {
+          "text": "13 °C",
+          "value": "13",
+          "unit": "°C",
+          "start": 32,
+          "end": 37
+        }
+      ],
+      "assertions": [],
+      "guidance": [
+        "Specify the expected observation and an acceptance rule for this finding."
+      ],
+      "signal": "wording",
+      "trace": {
+        "status": "recorded",
+        "steps": [
+          {
+            "kind": "record",
+            "action": "#record-1",
+            "start": "2026-01-01T10:00:00+00:00",
+            "end": "2026-01-01T10:00:30+00:00",
+            "inputs": [
+              "data/raw.csv"
+            ],
+            "script": "clean.py",
+            "output": "intermediate/clean.csv",
+            "issues": [],
+            "reads": {
+              "data/raw.csv": "L3"
+            },
+            "write": "L3"
+          },
+          {
+            "kind": "record",
+            "action": "#record-2",
+            "start": "2026-01-01T10:01:00+00:00",
+            "end": "2026-01-01T10:01:30+00:00",
+            "inputs": [
+              "intermediate/clean.csv"
+            ],
+            "script": "summarize.py",
+            "output": "results/means.csv",
+            "issues": [],
+            "reads": {
+              "intermediate/clean.csv": "L6"
+            },
+            "write": "L9"
+          }
+        ],
+        "issues": [],
+        "inputs": [
+          "data/raw.csv"
+        ],
+        "output": "results/means.csv",
+        "selection": "citation",
+        "values": {
+          "status": "contradiction",
+          "cells": [
+            {
+              "metric": "mean",
+              "key": "station",
+              "group": "B",
+              "row": 3,
+              "column": "mean [°C]",
+              "claimed": "13",
+              "observed": "12",
+              "claim_unit": "°C",
+              "output_unit": "°C",
+              "unit_confirmed": true,
+              "status": "different",
+              "recalculation": {
+                "source": "intermediate/clean.csv",
+                "sha256": "043480ff2b2a798ca68ef6a471e56a3060485772949affbfa401af754cab5ecf",
+                "column": "celsius",
+                "count": 2,
+                "mean": "12",
+                "status": "match"
+              }
+            }
+          ],
+          "sha256": "894b0406ebefa65ac2bc6875b82746074b6aa6a38c92920d262cbb21e9e1b80a"
+        },
+        "rerun": {
+          "bytes": "different",
+          "values": {
+            "status": "contradiction",
+            "cells": [
+              {
+                "metric": "mean",
+                "key": "station",
+                "group": "B",
+                "row": 2,
+                "column": "mean [°C]",
+                "claimed": "13",
+                "observed": "12",
+                "claim_unit": "°C",
+                "output_unit": "°C",
+                "unit_confirmed": true,
+                "status": "different"
+              }
+            ],
+            "sha256": "0117e169217d90ce32a0023405cacef8edad7f2eee01596087a961d8c179809d"
+          }
+        }
+      }
+    },
+    {
+      "path": "findings.md",
+      "page": null,
+      "line": 7,
+      "quote": "We observed a difference of 1 °C between stations (Figure 1).",
+      "id": "e9212d81a78407e68771",
+      "links": [
+        {
+          "reference": "Figure 1",
+          "requested": null,
+          "path": null,
+          "status": "unresolved",
+          "definition_line": null
+        }
+      ],
+      "quantities": [
+        {
+          "text": "1 °C",
+          "value": "1",
+          "unit": "°C",
+          "start": 28,
+          "end": 32
+        }
+      ],
+      "assertions": [],
+      "guidance": [
+        "Resolve the reference to a specific artifact or executable rendering step.",
+        "Specify the expected observation and an acceptance rule for this finding."
+      ],
+      "signal": "wording",
+      "trace": {
+        "status": "unresolved",
+        "issues": [
+          "No attached output. Resolve the citation or select a supporting file."
+        ],
+        "steps": [],
+        "inputs": [],
+        "values": {
+          "status": "unchecked",
+          "cells": []
+        }
+      }
+    }
+  ],
+  "methods": [],
+  "warnings": [],
+  "model": null,
+  "role_adapter": null,
+  "scope": "Candidate excerpts and nearby documentation gaps. A shared file reference does not prove a claim. No project code or tests were executed.",
+  "verification": {
+    "version": 1,
+    "counts": {
+      "recorded": 2,
+      "match": 1,
+      "rerun_contradictions": 2,
+      "contradiction": 1,
+      "unresolved": 1,
+      "unchecked": 1
+    },
+    "integrity": "met",
+    "scope": "Recorded steps are declarations. Static steps are possible file accesses. Exact value checks and unweighted means do not establish independent reproduction. No project code was executed."
+  }
+}

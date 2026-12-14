@@ -1,0 +1,12 @@
+{
+  "model": "1ac0f7988bacd7ac7171e85f82e988558c74646cc7031d89c9bb64ea9a2bb68f",
+  "language": "65784023ef888ba01ab1b08a432ed9ba8bc39b7cbb6c67bd977e5e90da5d8b29",
+  "thresholds": {
+    "domain": 0.755562961101532,
+    "method": null,
+    "access": null
+  },
+  "target": 0.9,
+  "minimum": 10,
+  "validation": "e88c11633247e37ff8fbb9b039e47948b875f46cf6558e5be0bd28b4f7a8787a"
+}

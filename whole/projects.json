@@ -1,0 +1,714 @@
+[
+  {
+    "repo": "allisonhorst/palmerpenguins",
+    "commit": "8957207b78d6ccd1b4654a9dd9c9041b657478ab",
+    "tree_sha256": "ca009c72d464ec8f3653fe0aaf77602b7a1e61c9171df76afea0734b4fa288a9",
+    "id": "palmerpenguins",
+    "group": "public",
+    "names": [
+      "palmerpenguins",
+      "Palmer Archipelago (Antarctica) Penguin Data"
+    ],
+    "descriptions": [
+      "614bbc12f669fae625f2521d0f31935524ea6a3507908124ac9c6512a009a275"
+    ],
+    "domain": "ecology",
+    "method": "field observation",
+    "url": "https://github.com/allisonhorst/palmerpenguins/tree/8957207b78d6ccd1b4654a9dd9c9041b657478ab",
+    "seen": false
+  },
+  {
+    "repo": "weecology/PortalData",
+    "commit": "9faa67ebd7fd15a37bbf3757efaecd4de139d94c",
+    "tree_sha256": "8d961cf601ad9c15eadf2a13ed43add58af34f7276e1344be066fbf8d761d85d",
+    "id": "PortalData",
+    "group": "public",
+    "names": [
+      "PortalData",
+      "Portal Project Data"
+    ],
+    "descriptions": [
+      "5b2ccd51fdce657f34ad0f9421ba5879632c3f3ae740577061ecc68ada4693d4",
+      "eb39595ad2d764271ead0cbe225cb3d24ec23e42e6f175c80c6045b635198288"
+    ],
+    "domain": "ecology",
+    "method": "field observation",
+    "url": "https://github.com/weecology/PortalData/tree/9faa67ebd7fd15a37bbf3757efaecd4de139d94c",
+    "seen": false
+  },
+  {
+    "repo": "jakevdp/SeattleBike",
+    "commit": "ef4391ce4e6ee60580c7ecddbcae496b0abb064f",
+    "tree_sha256": "42882a05e9e99b9a5830b13dd68c1fc64432ac2dc054de88d63c4c4cf048e67a",
+    "id": "SeattleBike",
+    "group": "public",
+    "names": [
+      "Cycling Trends in Seattle"
+    ],
+    "descriptions": [
+      "b855e70816ce5f283f77541650196decc7afa4f336a9327a3923249ca45aaf9b"
+    ],
+    "domain": "transport",
+    "method": "trend analysis",
+    "url": "https://github.com/jakevdp/SeattleBike/tree/ef4391ce4e6ee60580c7ecddbcae496b0abb064f",
+    "seen": false
+  },
+  {
+    "repo": "jennybc/gapminder",
+    "commit": "391b5a40d3574c3b89d889dd7d72f7f3fdb4a70c",
+    "tree_sha256": "f3879c30e79fcfb7b3c5b59eecbc2799d4f8652488d4e08564cd01365a5c0680",
+    "id": "gapminder",
+    "group": "public",
+    "names": [
+      "gapminder",
+      "Data from Gapminder"
+    ],
+    "descriptions": [
+      "124ed038b8113daec093702994b15077e7df3dfa2aae09a8ca3002844da20d75",
+      "5f74d67744fe6562c9a412a1010b2486e77bb5e9ed49c66e9865b0edfe785856"
+    ],
+    "domain": "economics",
+    "method": "data compilation",
+    "url": "https://github.com/jennybc/gapminder/tree/391b5a40d3574c3b89d889dd7d72f7f3fdb4a70c",
+    "seen": false
+  },
+  {
+    "repo": "datasets/finance-vix",
+    "commit": "46b60beb159c7162c71d781248abe7cf284b91a0",
+    "tree_sha256": "b3769049e57201b85914b210ee1df1b150ff5c8582edfe9aff8e3d0f4d9321c5",
+    "id": "finance-vix",
+    "group": "public",
+    "names": [
+      "Finance VIX",
+      "VIX: the stock market's fear gauge"
+    ],
+    "descriptions": [
+      "7c20ead48fdd506d195ea8888709f50e6e13b183b6b07fe82f46c43c19d25608",
+      "7c20ead48fdd506d195ea8888709f50e6e13b183b6b07fe82f46c43c19d25608"
+    ],
+    "domain": "economics",
+    "method": "index calculation",
+    "url": "https://github.com/datasets/finance-vix/tree/46b60beb159c7162c71d781248abe7cf284b91a0",
+    "seen": false
+  },
+  {
+    "repo": "datasets/global-temp",
+    "commit": "299820b3fd75843d0f7e54d3761be9f34b0ee5d6",
+    "tree_sha256": "ab7ea18020fa171ecfea41cca2b4443664df507bed678ad2034344eba63d585b",
+    "id": "global-temp",
+    "group": "public",
+    "names": [
+      "Global Temperature Time Series"
+    ],
+    "descriptions": [
+      "2f5a3d8b367376a2c2512f02a38c031ce0a85a2402f71f1ea334683127966204",
+      "5cf99f2910bdf84f05279c0ac902bfac910c1913c4d135da12318386f6024663"
+    ],
+    "domain": "earth science",
+    "method": "data compilation",
+    "url": "https://github.com/datasets/global-temp/tree/299820b3fd75843d0f7e54d3761be9f34b0ee5d6",
+    "seen": false
+  },
+  {
+    "repo": "TARDIS-SN/tardis",
+    "commit": "38f698d038c02949478f845c9d63b8aa028ae941",
+    "tree_sha256": "b9d8018bb8aa66042c611f31b137c050f3d1a50d273b65ea0fc3f874a44faa72",
+    "id": "tardis",
+    "group": "public",
+    "names": [
+      "TARDIS"
+    ],
+    "descriptions": [
+      "824a848303d415417ed1cc7174a757fc142cdb21d834b444ed02646b41c5f189"
+    ],
+    "domain": "astronomy",
+    "method": "simulation",
+    "url": "https://github.com/TARDIS-SN/tardis/tree/38f698d038c02949478f845c9d63b8aa028ae941",
+    "seen": false
+  },
+  {
+    "repo": "TheEconomist/big-mac-data",
+    "commit": "0d9710454755a71d7f0c03e662e580b271be456d",
+    "tree_sha256": "9b9ddcf36f7fb3ca80c45be66daecdbe9736ecd90ae277a03dc0b1c205b1487f",
+    "id": "big-mac-data",
+    "group": "public",
+    "names": [
+      "The Big Mac index"
+    ],
+    "descriptions": [
+      "3c2450df2e41932b5e26c9559cb5685f7e9eff31d8c1f8a78400c2c28f4f04af"
+    ],
+    "domain": "economics",
+    "method": "index calculation",
+    "url": "https://github.com/TheEconomist/big-mac-data/tree/0d9710454755a71d7f0c03e662e580b271be456d",
+    "seen": false
+  },
+  {
+    "repo": "tidyverse/nycflights13",
+    "commit": "df98ef215aa8216fe0838a0b8ac5bada646d814c",
+    "tree_sha256": "3f7f3045bafd2c58fa8c4756330de4ca0a8182b4bc2eb079490b0072d567def9",
+    "id": "nycflights13",
+    "group": "public",
+    "names": [
+      "nycflights13",
+      "Flights that Departed NYC in 2013"
+    ],
+    "descriptions": [
+      "2882694c3a5bfc956a1ad1162697093ce83bd2bef3b2c5a9928e4b41114ddf5e",
+      "b803fff0b52855c31a5536f9c8b991a6f5e7a56397b2dbcb607f74a19eee2fc2"
+    ],
+    "domain": "transport",
+    "method": "data compilation",
+    "url": "https://github.com/tidyverse/nycflights13/tree/df98ef215aa8216fe0838a0b8ac5bada646d814c",
+    "seen": false
+  },
+  {
+    "repo": "openclimatedata/global-carbon-budget",
+    "commit": "c73e7e3185a055654e09e8da24341ad3137757e7",
+    "tree_sha256": "6497b75d298da09a0c6d8f82fdfc439fc9e1acc64e3db66408a466b894a29525",
+    "id": "global-carbon-budget",
+    "group": "public",
+    "names": [
+      "Global Carbon Budget"
+    ],
+    "descriptions": [
+      "0a2b1963c1149ea3f9ed5eaea98e142806ad2c661d4545ba0ba4876b68ee485b",
+      "92c8f0539df0f4fbb63e887c46d7066ffc726d4a6a3366e119a70bc6b2e7fd39",
+      "71c4e0ca053cd6f9950a8705a621a10e7a8514b1d8cfd6a3547b0dffd8768f2a"
+    ],
+    "domain": "earth science",
+    "method": "data compilation",
+    "url": "https://github.com/openclimatedata/global-carbon-budget/tree/c73e7e3185a055654e09e8da24341ad3137757e7",
+    "seen": false
+  },
+  {
+    "repo": "cran/AER",
+    "commit": "342a1842306047a279e47026c3800718221a3b2c",
+    "tree_sha256": "c1e678f81b18536786107c9e20f9bd0ee68a98c641e82f7a9ceb3026900eaea6",
+    "id": "AER",
+    "group": "holdout",
+    "names": [
+      "AER"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/AER/tree/342a1842306047a279e47026c3800718221a3b2c",
+    "seen": false
+  },
+  {
+    "repo": "cran/DAAG",
+    "commit": "c6e8eb3727bef88f2044918035e79feefeef8097",
+    "tree_sha256": "777247172c219f4a89880f0c0327bd1d6199406749c6078c2f8a57e66b067c90",
+    "id": "DAAG",
+    "group": "holdout",
+    "names": [
+      "DAAG"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/DAAG/tree/c6e8eb3727bef88f2044918035e79feefeef8097",
+    "seen": false
+  },
+  {
+    "repo": "cran/Ecdat",
+    "commit": "e2ae1b8c2a4f5b08446a965c7f7b98568162bb32",
+    "tree_sha256": "cbe4f0dabd523ce2b55a63627c904a3e5cab8a1f7492ce85c651a5189465d2b0",
+    "id": "Ecdat",
+    "group": "holdout",
+    "names": [
+      "Ecdat"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/Ecdat/tree/e2ae1b8c2a4f5b08446a965c7f7b98568162bb32",
+    "seen": false
+  },
+  {
+    "repo": "cran/HistData",
+    "commit": "92bbf20c9cd4cf88ff212f6ae0cffcd0e2e06855",
+    "tree_sha256": "0f06c1b4405f7e64c2b9af1b7aa269da1985b442de5a99c9d3257220b4a40f95",
+    "id": "HistData",
+    "group": "holdout",
+    "names": [
+      "HistData"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/HistData/tree/92bbf20c9cd4cf88ff212f6ae0cffcd0e2e06855",
+    "seen": false
+  },
+  {
+    "repo": "cran/ISLR2",
+    "commit": "0cee84852568b58379cd37bd2b7235ee1f64ffea",
+    "tree_sha256": "c4740da866df74c8836e6942a25b546cdb18480a9a87b8e58c2f3ee896b19e7b",
+    "id": "ISLR2",
+    "group": "holdout",
+    "names": [
+      "ISLR2"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/ISLR2/tree/0cee84852568b58379cd37bd2b7235ee1f64ffea",
+    "seen": false
+  },
+  {
+    "repo": "cran/Lahman",
+    "commit": "d30d338f772fd3461b193b69c260f8d64cc0ed8a",
+    "tree_sha256": "65b5c41ffa6c5223384ccf7f7745b8c121fe16f55205565b5d3d22119d4351e3",
+    "id": "Lahman",
+    "group": "holdout",
+    "names": [
+      "Lahman"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/Lahman/tree/d30d338f772fd3461b193b69c260f8d64cc0ed8a",
+    "seen": false
+  },
+  {
+    "repo": "cran/Lock5Data",
+    "commit": "af76f4aae2178e6da24e722e8de7cd1a8b0d0228",
+    "tree_sha256": "1fe04868798d201341299b048ecd67a9529295612517181c15926648a07686fb",
+    "id": "Lock5Data",
+    "group": "holdout",
+    "names": [
+      "Lock5Data"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/Lock5Data/tree/af76f4aae2178e6da24e722e8de7cd1a8b0d0228",
+    "seen": false
+  },
+  {
+    "repo": "cran/MASS",
+    "commit": "09cbdbe741b14d88191a14972e7044ed31285746",
+    "tree_sha256": "e1afec9e8ca66f677912ae1c190a951bac12e0b52c55afffb9f6f67648f8e626",
+    "id": "MASS",
+    "group": "holdout",
+    "names": [
+      "MASS"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/MASS/tree/09cbdbe741b14d88191a14972e7044ed31285746",
+    "seen": false
+  },
+  {
+    "repo": "cran/NHANES",
+    "commit": "105a4cfb64514937462db86293f0dac78860f004",
+    "tree_sha256": "8fb43a22905f36b66d0a4b41dadab3f58ae7572f9981857db842a444bcc1290d",
+    "id": "NHANES",
+    "group": "holdout",
+    "names": [
+      "NHANES"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/NHANES/tree/105a4cfb64514937462db86293f0dac78860f004",
+    "seen": false
+  },
+  {
+    "repo": "cran/Stat2Data",
+    "commit": "76de3955599d8e1012d7aec28e787acf2f853342",
+    "tree_sha256": "d36f5a41210de30ebc600b4cd25ba87d50c298df1871c5de64e90ffe4d54d8b9",
+    "id": "Stat2Data",
+    "group": "holdout",
+    "names": [
+      "Stat2Data"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/Stat2Data/tree/76de3955599d8e1012d7aec28e787acf2f853342",
+    "seen": false
+  },
+  {
+    "repo": "cran/agridat",
+    "commit": "522df4238c4cb7ba731c20fddccc99bf8fd04e03",
+    "tree_sha256": "ef06d396b3bf5f045f5b84f91ff3ae07a6843fa9ca560873e1a2d872edefc7ac",
+    "id": "agridat",
+    "group": "holdout",
+    "names": [
+      "agridat"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/agridat/tree/522df4238c4cb7ba731c20fddccc99bf8fd04e03",
+    "seen": false
+  },
+  {
+    "repo": "cran/babynames",
+    "commit": "00246073a6f5463c5e6f56eed305214f75634bc9",
+    "tree_sha256": "7ca73bf7cd7797b89571edd37e0f8e2057b65df756f0ffd21fa670680d65955a",
+    "id": "babynames",
+    "group": "holdout",
+    "names": [
+      "babynames"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/babynames/tree/00246073a6f5463c5e6f56eed305214f75634bc9",
+    "seen": false
+  },
+  {
+    "repo": "cran/carData",
+    "commit": "b7d1f48e05ff8e64a5fe9ccb2c64bdef2d91f400",
+    "tree_sha256": "59b9b36dd5a0257c78d0a10c1b05d4dfe1dfde07d994c4f63383b86ff3041368",
+    "id": "carData",
+    "group": "holdout",
+    "names": [
+      "carData"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/carData/tree/b7d1f48e05ff8e64a5fe9ccb2c64bdef2d91f400",
+    "seen": false
+  },
+  {
+    "repo": "cran/causaldata",
+    "commit": "6d25e70297812a2e89a1a20e3bc24b32f6d3fbaf",
+    "tree_sha256": "881222480fc43093a4d274f11e148565c17c670cd25e3a0395fa148445e7ebb3",
+    "id": "causaldata",
+    "group": "holdout",
+    "names": [
+      "causaldata"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/causaldata/tree/6d25e70297812a2e89a1a20e3bc24b32f6d3fbaf",
+    "seen": false
+  },
+  {
+    "repo": "cran/ggplot2movies",
+    "commit": "213196d81a988f7e11ca84deac6f6900be790634",
+    "tree_sha256": "16fdbf0036094deb45cc14b541fc8f398887187242f0f5a95d4dbc3dc54533ec",
+    "id": "ggplot2movies",
+    "group": "holdout",
+    "names": [
+      "ggplot2movies"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/ggplot2movies/tree/213196d81a988f7e11ca84deac6f6900be790634",
+    "seen": false
+  },
+  {
+    "repo": "cran/hflights",
+    "commit": "3f5a566f8b294da40e0abac2cfab4f7926eeb89d",
+    "tree_sha256": "4df9cb87710d46d2fd081ff95218ba06aa93dd5e537e8166786ed508b9554b99",
+    "id": "hflights",
+    "group": "holdout",
+    "names": [
+      "hflights"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/hflights/tree/3f5a566f8b294da40e0abac2cfab4f7926eeb89d",
+    "seen": false
+  },
+  {
+    "repo": "cran/lme4",
+    "commit": "4370052c3e7b5a6d66480ee5c652a5f1d5a2eb89",
+    "tree_sha256": "3276ef2fa971877105e1c942b1e46bbf29737fae7390f84ea7ce7f50f3dc714a",
+    "id": "lme4",
+    "group": "holdout",
+    "names": [
+      "lme4"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/lme4/tree/4370052c3e7b5a6d66480ee5c652a5f1d5a2eb89",
+    "seen": false
+  },
+  {
+    "repo": "cran/openair",
+    "commit": "89f82bfe0398afe3be5545e171de358db448fa09",
+    "tree_sha256": "ee5a11ce5e39bbc5a40b982bd5afa96ae20c404a91ad57e5373df0d9a91dea72",
+    "id": "openair",
+    "group": "holdout",
+    "names": [
+      "openair"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/openair/tree/89f82bfe0398afe3be5545e171de358db448fa09",
+    "seen": false
+  },
+  {
+    "repo": "cran/stevedata",
+    "commit": "149519fe19751ee0d1c3e2709630586ae36ffa9b",
+    "tree_sha256": "3139fa14aecfe10a1742db8851494377aeffcc13d83e56c392b7981db4dbbbf8",
+    "id": "stevedata",
+    "group": "holdout",
+    "names": [
+      "stevedata"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/stevedata/tree/149519fe19751ee0d1c3e2709630586ae36ffa9b",
+    "seen": false
+  },
+  {
+    "repo": "cran/survival",
+    "commit": "394c5a90c0e33a0a5c5b7a6a3849d2a77c892530",
+    "tree_sha256": "467ab6ecaf08de0e248800fed81b0dfa40b82203e5c385afe1996adc9fd8bbc5",
+    "id": "survival",
+    "group": "holdout",
+    "names": [
+      "survival"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/survival/tree/394c5a90c0e33a0a5c5b7a6a3849d2a77c892530",
+    "seen": false
+  },
+  {
+    "repo": "cran/vegan",
+    "commit": "26a2f46b2a3434c211c2d445678c101bb0b462e1",
+    "tree_sha256": "4c08896fc063c80f7272a4f10e7fbecfb0ad1aa24c425aae36e6c63b2f21868c",
+    "id": "vegan",
+    "group": "holdout",
+    "names": [
+      "vegan"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/vegan/tree/26a2f46b2a3434c211c2d445678c101bb0b462e1",
+    "seen": false
+  },
+  {
+    "repo": "cran/wooldridge",
+    "commit": "5c16676c8c8e6685985d98661c55088c878902be",
+    "tree_sha256": "a4e8c8cbbbc5a5e7af1586dde155e80dcaa908eee00b3f2829408397f49aaab1",
+    "id": "wooldridge",
+    "group": "holdout",
+    "names": [
+      "wooldridge"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/wooldridge/tree/5c16676c8c8e6685985d98661c55088c878902be",
+    "seen": false
+  },
+  {
+    "repo": "cran/faraway",
+    "commit": "5c64099c3de32aedb00c27c9686ab6fda84805cf",
+    "tree_sha256": "47c4a78d0bc5621d52eca31324b2cd93b5d7a9aa52e143b0364ab5236aee0cc8",
+    "id": "faraway",
+    "group": "holdout",
+    "names": [
+      "faraway"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/faraway/tree/5c64099c3de32aedb00c27c9686ab6fda84805cf",
+    "seen": false
+  },
+  {
+    "repo": "cran/mosaicData",
+    "commit": "6fd8ef0cd5eedee7488e7b593be17348dd3e4ba2",
+    "tree_sha256": "9ac2c679063bd3c7df31176228bd57702e670d7dede3a59c09f4aeb9b28c39fc",
+    "id": "mosaicData",
+    "group": "holdout",
+    "names": [
+      "mosaicData"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/mosaicData/tree/6fd8ef0cd5eedee7488e7b593be17348dd3e4ba2",
+    "seen": false
+  },
+  {
+    "repo": "cran/KMsurv",
+    "commit": "4e408ea7960bf486bc9433b9ae8232063f351b7c",
+    "tree_sha256": "c815bf556cfd20918cd2b8d7dbcdb61800470f5fe92fccd4eb959d6767e2fd5f",
+    "id": "KMsurv",
+    "group": "holdout",
+    "names": [
+      "KMsurv"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/KMsurv/tree/4e408ea7960bf486bc9433b9ae8232063f351b7c",
+    "seen": false
+  },
+  {
+    "repo": "cran/robustbase",
+    "commit": "54c5cc98e27050a78bbd03be15f07a7ba88de62a",
+    "tree_sha256": "1383057988f3e6ed0abc8d64f003904425366b723f2b5fa4908b057797f0e6f2",
+    "id": "robustbase",
+    "group": "holdout",
+    "names": [
+      "robustbase"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/robustbase/tree/54c5cc98e27050a78bbd03be15f07a7ba88de62a",
+    "seen": false
+  },
+  {
+    "repo": "cran/mlbench",
+    "commit": "cac29006212630e1779cebbe25818dc558e0c04c",
+    "tree_sha256": "81be3aa7216dde51e81b4a83547946a5bd4f63e7475494b60ebcf30e33ebd153",
+    "id": "mlbench",
+    "group": "holdout",
+    "names": [
+      "mlbench"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/mlbench/tree/cac29006212630e1779cebbe25818dc558e0c04c",
+    "seen": false
+  },
+  {
+    "repo": "cran/vcd",
+    "commit": "7e3f82159d206b5a90cd73d3cb27d5159f179493",
+    "tree_sha256": "dd1f9b36d19284168c207d48a60ac3eb1dfaea16b859fd74f2bfe0d051e4865a",
+    "id": "vcd",
+    "group": "holdout",
+    "names": [
+      "vcd"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/vcd/tree/7e3f82159d206b5a90cd73d3cb27d5159f179493",
+    "seen": false
+  },
+  {
+    "repo": "cran/alr4",
+    "commit": "d2baa6f3346b19e57cede257d8caa6c32c5bf597",
+    "tree_sha256": "874422233fe4b64e632ef83017d966427aec3e94fd3a5ade56188c9ba746eb4f",
+    "id": "alr4",
+    "group": "holdout",
+    "names": [
+      "alr4"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/alr4/tree/d2baa6f3346b19e57cede257d8caa6c32c5bf597",
+    "seen": false
+  },
+  {
+    "repo": "cran/tseries",
+    "commit": "1036cbe470f35c7d401bd34e1985d985a94db798",
+    "tree_sha256": "ada91ab2567b8d69175ac8bac795acebc269bc8d0783581a94122ed92187b0bf",
+    "id": "tseries",
+    "group": "holdout",
+    "names": [
+      "tseries"
+    ],
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/cran/tseries/tree/1036cbe470f35c7d401bd34e1985d985a94db798",
+    "seen": false
+  },
+  {
+    "id": "comsldpsy",
+    "group": "research",
+    "repo": "idea-labs/comsldpsy",
+    "commit": "702d9b666d599ee0d17eb78169726a1c34d87715",
+    "tree_sha256": "98f868602e2133a04eba27ac48fba1f94f27325960b79d1162e62ff230e25709",
+    "domain": "health",
+    "method": "regression",
+    "url": "https://github.com/idea-labs/comsldpsy/tree/702d9b666d599ee0d17eb78169726a1c34d87715",
+    "seen": false
+  },
+  {
+    "id": "wildfire-extremes",
+    "group": "research",
+    "repo": "mbjoseph/wildfire-extremes",
+    "commit": "8ef1ff15dba746f1b237c0e3755ac5c998deed75",
+    "tree_sha256": "23cf7487c348e7ec848cda569579cc162cb7482b975e4be7bf4129f52899ccc9",
+    "domain": "earth science",
+    "method": "unknown",
+    "url": "https://github.com/mbjoseph/wildfire-extremes/tree/8ef1ff15dba746f1b237c0e3755ac5c998deed75",
+    "seen": false
+  },
+  {
+    "id": "Lewerentz-etal_2021_Macrophytes-DDG",
+    "group": "research",
+    "repo": "AnneLew/Lewerentz-etal_2021_Macrophytes-DDG",
+    "commit": "1758da65f19cb354fc29b016c8e6584c07291bc6",
+    "tree_sha256": "38aefc828b805328a6626ba17b81dea6cf67867f62702636c2e566612f26361d",
+    "domain": "ecology",
+    "method": "regression",
+    "url": "https://github.com/AnneLew/Lewerentz-etal_2021_Macrophytes-DDG/tree/1758da65f19cb354fc29b016c8e6584c07291bc6",
+    "seen": false
+  },
+  {
+    "id": "secmr",
+    "group": "research",
+    "repo": "mbjoseph/secmr",
+    "commit": "43614f8559fb1b1a1b022e2d4455fd7ab4f28d87",
+    "tree_sha256": "71040f2ca79684e50df352bdb98685e26eafbbd3f25232c5d4b245ad469bdf22",
+    "domain": "ecology",
+    "method": "simulation",
+    "url": "https://github.com/mbjoseph/secmr/tree/43614f8559fb1b1a1b022e2d4455fd7ab4f28d87",
+    "seen": false
+  },
+  {
+    "id": "scorecal_CSCC_2019",
+    "group": "research",
+    "repo": "rgayler/scorecal_CSCC_2019",
+    "commit": "c871909928a3410ea09abe4b31c606747692f57d",
+    "tree_sha256": "cea029e4ba6dae6f445676081a0d2789a9bdf7448393e00f564a40577f908be7",
+    "domain": "unknown",
+    "method": "regression",
+    "url": "https://github.com/rgayler/scorecal_CSCC_2019/tree/c871909928a3410ea09abe4b31c606747692f57d",
+    "seen": false
+  },
+  {
+    "id": "CologneProtocol-ArcGIS",
+    "group": "research",
+    "repo": "C-C-A-A/CologneProtocol-ArcGIS",
+    "commit": "8de7fa034ae559d61c1861f1fddd5d08359152b0",
+    "tree_sha256": "86e1c1ca8f487ad80f6a17061fed7f627abbd3402e487ae84c70e9919634a000",
+    "domain": "social science",
+    "method": "unknown",
+    "url": "https://github.com/C-C-A-A/CologneProtocol-ArcGIS/tree/8de7fa034ae559d61c1861f1fddd5d08359152b0",
+    "seen": false
+  },
+  {
+    "id": "neuralecology",
+    "group": "research",
+    "repo": "mbjoseph/neuralecology",
+    "commit": "c1608b61fcd8152644dd1e83bec911b9e178b2bb",
+    "tree_sha256": "0c37d8a91a5f3a5b65b697f651369a9522b80d538db0ce033a22a2f988f2e7df",
+    "domain": "ecology",
+    "method": "unknown",
+    "url": "https://github.com/mbjoseph/neuralecology/tree/c1608b61fcd8152644dd1e83bec911b9e178b2bb",
+    "seen": false
+  },
+  {
+    "id": "sensebox-binder",
+    "group": "research",
+    "repo": "nuest/sensebox-binder",
+    "commit": "5899cea598e9df6f692c29904681af38ca2089b4",
+    "tree_sha256": "569e01095203f2008f7e7655f4f59d1140c8473b1624f8c46d7327680fe094bb",
+    "domain": "earth science",
+    "method": "unknown",
+    "url": "https://github.com/nuest/sensebox-binder/tree/5899cea598e9df6f692c29904681af38ca2089b4",
+    "seen": false
+  },
+  {
+    "id": "TuckerIdrissiAlmeida2021",
+    "group": "research",
+    "repo": "diogo-almeida/TuckerIdrissiAlmeida2021",
+    "commit": "6dda5c63450f35a25e0c627162d24047393b318e",
+    "tree_sha256": "417a5888368ccd9e1dcda6e61c7571584fa371f6dfd14afb8fa581c1cee197dc",
+    "domain": "unknown",
+    "method": "unknown",
+    "url": "https://github.com/diogo-almeida/TuckerIdrissiAlmeida2021/tree/6dda5c63450f35a25e0c627162d24047393b318e",
+    "seen": false
+  },
+  {
+    "id": "CubillosEtal2021_HATP11b",
+    "group": "research",
+    "repo": "pcubillos/CubillosEtal2021_HATP11b",
+    "commit": "c13d0599671d69bdd62ed8c3acc1be14ea8f27be",
+    "tree_sha256": "768d5ba44f08f6775b9274f9ffe290d279ec7cd5c2a9e4b6eb7c67aa392f17e0",
+    "domain": "astronomy",
+    "method": "unknown",
+    "url": "https://github.com/pcubillos/CubillosEtal2021_HATP11b/tree/c13d0599671d69bdd62ed8c3acc1be14ea8f27be",
+    "seen": false
+  }
+]

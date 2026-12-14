@@ -1,0 +1,127 @@
+{
+  "profile": "crateprep-computational/2",
+  "stage": "crate",
+  "metrics": {
+    "recorded_actions": 1,
+    "complete_actions": 1,
+    "linked_outputs": 1,
+    "candidate_outputs": 1,
+    "linked_candidates": 1,
+    "candidate_coverage": 1.0
+  },
+  "counts": {
+    "met": 5,
+    "review": 2,
+    "gap": 2
+  },
+  "checks": [
+    {
+      "id": "identity",
+      "title": "Required metadata",
+      "status": "met",
+      "evidence": [
+        "Station means",
+        "Annual mean temperatures for two fictional stations.",
+        "CC0-1.0",
+        "2026-12-14"
+      ],
+      "evidence_count": 4,
+      "guidance": "Complete the title, description, publication date and license. Check that the license applies to all components."
+    },
+    {
+      "id": "credit",
+      "title": "Named creators",
+      "status": "met",
+      "evidence": [
+        "Jane Example"
+      ],
+      "evidence_count": 1,
+      "guidance": "Include the dataset creator suggestion or add a creator in Metadata."
+    },
+    {
+      "id": "integrity",
+      "title": "Package and file integrity",
+      "status": "met",
+      "evidence": [
+        "8 attached files checked against size and SHA-256 records."
+      ],
+      "evidence_count": 1,
+      "guidance": "Build and validate the crate. Investigate changed or missing files before using them."
+    },
+    {
+      "id": "trace",
+      "title": "Recorded input → code → output",
+      "status": "met",
+      "evidence": [
+        "1 of 1 recorded actions have complete local links and times.",
+        "analysis.py:L6 · input data/temperatures.csv",
+        "analysis.py:L9 · output results/means.csv",
+        "#record-7: data/temperatures.csv → analysis.py → results/means.csv"
+      ],
+      "evidence_count": 4,
+      "guidance": "Record the actual run in workflow-run.json and include the execution suggestion. Check any conflicts with static file access. Branches may be inactive at runtime."
+    },
+    {
+      "id": "coverage",
+      "title": "Likely results linked to runs",
+      "status": "met",
+      "evidence": [
+        "1 of 1 files in common result folders are linked."
+      ],
+      "evidence_count": 1,
+      "guidance": "Review the inferred output list against the study’s main claims. Other folders may also contain results."
+    },
+    {
+      "id": "command",
+      "title": "Run instructions",
+      "status": "review",
+      "evidence": [
+        "Makefile:L2  python analysis.py"
+      ],
+      "evidence_count": 1,
+      "guidance": "Check the working directory and include an invocation of each workflow script."
+    },
+    {
+      "id": "environment",
+      "title": "Runtime and dependency versions",
+      "status": "gap",
+      "evidence": [
+        "analysis.py · No runtime version or lockfile found"
+      ],
+      "evidence_count": 1,
+      "guidance": "Declare imported packages and exact versions. Check aliases, optional modules and external tools manually."
+    },
+    {
+      "id": "parameters",
+      "title": "Parameters and randomness",
+      "status": "review",
+      "evidence": [],
+      "evidence_count": 0,
+      "guidance": "Check seeds, parameters and hardware sensitivity. Document deterministic steps."
+    },
+    {
+      "id": "verification",
+      "title": "Expected results and acceptance criteria",
+      "status": "gap",
+      "evidence": [
+        "results/means.csv · No linked expected value or assertion found"
+      ],
+      "evidence_count": 1,
+      "guidance": "Link each result to a numerical expectation, tolerance or assertion. Review its scientific meaning."
+    }
+  ],
+  "comparison": {
+    "status": "match",
+    "outputs": [
+      {
+        "path": "results/means.csv",
+        "expected": "584f354b11834d6afb5143c723db41cd91d9a0fe0eef6ab7a7f2a62a88d535c7",
+        "observed": "584f354b11834d6afb5143c723db41cd91d9a0fe0eef6ab7a7f2a62a88d535c7",
+        "status": "match"
+      }
+    ]
+  },
+  "independent_reproduction": "unverified",
+  "scope": "The assessment engine reads files without executing project code. Matching bytes cannot establish an independent rerun or scientific validity.",
+  "descriptor_sha256": "fd4820f7c31a5647c3463ed2b6fa2560eb7f4a6ecc02ddf546f456346fd7c9b6"
+}

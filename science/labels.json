@@ -1,0 +1,418 @@
+[
+  {
+    "project": "ISLR2",
+    "path": "inst/doc/keras-instructions.Rmd",
+    "line": 43,
+    "sha256": "fe677f06ebbcf64763439c8fe690fd3877c6c589d85f441801129de0b650797f",
+    "finding": false,
+    "reason": "advice about learning, no measured result"
+  },
+  {
+    "project": "Lahman",
+    "path": "inst/doc/FHM-primer.Rmd",
+    "line": 59,
+    "sha256": "1d277a00112385fac40c9c514959c1854463509499955c1fbf8317948e385105",
+    "finding": false,
+    "reason": "plot construction"
+  },
+  {
+    "project": "Lahman",
+    "path": "inst/doc/FHM-primer.Rmd",
+    "line": 296,
+    "sha256": "09125f0e2081ed8a488a6be475b748dceaf17d414f2c22b3736303ccb07873df",
+    "finding": true,
+    "reason": "inferred aptitude comparison"
+  },
+  {
+    "project": "Lewerentz-etal_2021_Macrophytes-DDG",
+    "path": "analysis/SupplementaryMaterial.Rmd",
+    "line": 265,
+    "sha256": "c442f04b019fa383006aa271f5e5ea10a32553a18662d25653006259fc697543",
+    "finding": false,
+    "reason": "aim of a chi-square test"
+  },
+  {
+    "project": "Lewerentz-etal_2021_Macrophytes-DDG",
+    "path": "analysis/SupplementaryMaterial.Rmd",
+    "line": 279,
+    "sha256": "778df5ea7dbfa31b74016a9fda8e4935b9c57278fcf8150a531932ad9a1a00e8",
+    "finding": false,
+    "reason": "PERMANOVA design"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 51,
+    "sha256": "8a858defe2dc42454e8446ef1fb647531ed6e082d2aebe743af11450f0150343",
+    "finding": false,
+    "reason": "instrument and data source"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 66,
+    "sha256": "ae4080b602a5507b4c11568f9e9f645315adb7b66544e8b508762282bcbb3b9b",
+    "finding": false,
+    "reason": "outlier clipping decision"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 122,
+    "sha256": "bd0d09e12e7bfdedbdfad637cbf3fee8955af2286d9692d8712eafaddbf62415",
+    "finding": false,
+    "reason": "geographic split"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 231,
+    "sha256": "ba12a2e067efc3c17c85c3b092fb3eee624f359a885387504939ae117b1ed503",
+    "finding": false,
+    "reason": "training protocol"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 235,
+    "sha256": "dcfbcea24d04dccf72c3feeaaad2607addf132b624b47732fb5130570ea38fe2",
+    "finding": true,
+    "reason": "comparison beyond 64 trajectories"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 238,
+    "sha256": "5f5a2dee4f2f6b0bd8413cd9d82c4f37ec284860c57377c9e6270abe98da0608",
+    "finding": true,
+    "reason": "validation trend"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 240,
+    "sha256": "c591770ebc6a11215b1688df43ff8a709710bd4a82043d9903501dd9abed42de",
+    "finding": true,
+    "reason": "preferred model on imagery"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 246,
+    "sha256": "cc2088e92ece0df5243e6bcf2a2d023a063b9c3dee04438c4e87cdcb34b46380",
+    "finding": true,
+    "reason": "prediction on held-out data"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 247,
+    "sha256": "c48fdad4a82c9883efa466f5c6343543adede124dfea2bc722cd91b91e8ba16a",
+    "finding": true,
+    "reason": "directional prediction asymmetry"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 261,
+    "sha256": "9a670cf7fa3546bae41ad4785fccc64f58f6d739757210a4c6cac586a575bb82",
+    "finding": true,
+    "reason": "interpretation of limited-data performance"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 265,
+    "sha256": "e24d9a2f49fbb8a571b10d51a20adba8664ae058d32694ca982c6e3aae15cf25",
+    "finding": false,
+    "reason": "software selection"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/appendix_s2.Rmd",
+    "line": 266,
+    "sha256": "9df1e0b0da46aaeea4ed871db70a2e78a23a12b729770f6b1a99ec08cf1c3b8d",
+    "finding": false,
+    "reason": "implementation language"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/neural_ecology.Rmd",
+    "line": 246,
+    "sha256": "ffca3104a62a1aa3b12f10ee7912bf95a3eb90c8f03f8dde69762025fad41a66",
+    "finding": false,
+    "reason": "model fitting design"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/neural_ecology.Rmd",
+    "line": 249,
+    "sha256": "e700afc0a6b40ccf8b827cc07ae92b952c60a26a7bbd5fd9efb5c8008717c623",
+    "finding": false,
+    "reason": "retraining procedure"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/neural_ecology.Rmd",
+    "line": 308,
+    "sha256": "cf518563481dd24279d834a2b61f060207f57f9afb09b06820b3520901b214b5",
+    "finding": true,
+    "reason": "test-set discrimination"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/neural_ecology.Rmd",
+    "line": 324,
+    "sha256": "7c29d01cfbdce5c0a77ded6ae16165bd805c6bdf95228b56872747e2f8440e6b",
+    "finding": true,
+    "reason": "greatest displacement"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/neural_ecology.Rmd",
+    "line": 334,
+    "sha256": "654be61720598ea6f1280d7c45cd25370a1ce27e05642965cbe5643115bf021d",
+    "finding": true,
+    "reason": "coefficient direction"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/neural_ecology.Rmd",
+    "line": 343,
+    "sha256": "59e0c4e749c92927ea3f284b0e46a65f992113b017bb736a54346926bed79b23",
+    "finding": true,
+    "reason": "observed clusters"
+  },
+  {
+    "project": "neuralecology",
+    "path": "paper/neural_ecology.Rmd",
+    "line": 372,
+    "sha256": "6838414e4d4ffc52c1138aa72cfa09e8e3ae32cf668a87e1ae6439c9ace9ae51",
+    "finding": true,
+    "reason": "case study conclusion"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 37,
+    "sha256": "f9418461da70562b7ebead11cfe15fbe2f262bc3ebd19cf9705014ca75a988ed",
+    "finding": true,
+    "reason": "claim about encounter bounds"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 38,
+    "sha256": "434322e4f59f5e06d05f3889bd8d24777f5d11cff2a4bce745b045aa2ec6727c",
+    "finding": true,
+    "reason": "improvement at low capture probability"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 83,
+    "sha256": "95671fbfc34f47b81fb2733b850c593334288eb54de758374b7cb8f8bed552da",
+    "finding": false,
+    "reason": "parameter assumption"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 107,
+    "sha256": "ee4b413fe5d0689a576365887361003ced0d43fb2a834b3b1228f60cb8c292b7",
+    "finding": false,
+    "reason": "observation notation"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 190,
+    "sha256": "c77b4a0b4635a9aac89711ef9cdbc2d618b34d44e0c3010c8a86fb5055343580",
+    "finding": false,
+    "reason": "replicate averaging method"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 192,
+    "sha256": "98010592c1bc4d7c975f6831b2985852ba4474638519f083f5a181b4634630f3",
+    "finding": false,
+    "reason": "simulation design"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 198,
+    "sha256": "3216723066caf2f51cd4004978dba61ce4833a54a23aaa2fd74673789d08829e",
+    "finding": false,
+    "reason": "sampling method"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 206,
+    "sha256": "64398ec5dc73bcabbde286fa2e735153e149fcf88311bb1aa50dbd1583c04b0f",
+    "finding": true,
+    "reason": "agreement with theory"
+  },
+  {
+    "project": "secmr",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 208,
+    "sha256": "d3cf123ee9ff9e0df5e752dc90fa426b37b9d9e859925b68b27261b9b40e99e0",
+    "finding": true,
+    "reason": "precision result"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 49,
+    "sha256": "a578f616f2d8db94ae72ad5bbd67e728bded12c6e2295b888d749f3c025b7464",
+    "finding": false,
+    "reason": "comparison design"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 50,
+    "sha256": "9e39425ca0a806f0a8991703080cd1e5337771dc2d924d690bdee310cc1a852f",
+    "finding": true,
+    "reason": "best-performing distributions"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 52,
+    "sha256": "f7ce38aac817f9c713e89fb806caa642824b4e29fa20bce2892abbae8eb35212",
+    "finding": true,
+    "reason": "predictors of extremes"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 53,
+    "sha256": "a60d48864a59a1ec607a67f015b0a9025024f5a4e4e18c422dcaceb8cf105bae",
+    "finding": true,
+    "reason": "nonlinear association"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 55,
+    "sha256": "50d910d9ea75542a69757ce2d904b0ffe580438d06d1c73ba36189ce963242fc",
+    "finding": true,
+    "reason": "forecast interpretation"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 145,
+    "sha256": "93366ed85be3819881d15f6fb4bb1cc3b390c10539c2c56418cf38f802a0b5c3",
+    "finding": false,
+    "reason": "training period"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 168,
+    "sha256": "1bce25c09d70f5c9ed393c10499951fd7c3f873f3808d622689b4e51786b26cb",
+    "finding": false,
+    "reason": "evaluation metric"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 210,
+    "sha256": "a80c52a286bbe9566fa46549e10e3459fc0f7f66f63da5880a239d9bc4f925ac",
+    "finding": false,
+    "reason": "regularization choice"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 220,
+    "sha256": "d46d443f2844618787ecd9a58c8bb31c598058b4b74e8faec45a42715d0e310c",
+    "finding": false,
+    "reason": "model checking procedure"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 261,
+    "sha256": "8aa94a343dc47e3219909ac4281ca44f8eedb05effad51c4d4193fcbc0443d76",
+    "finding": true,
+    "reason": "test-set superiority"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 262,
+    "sha256": "3819d07a8f6236166898119d115307663b2855822906bbda5150a7fae6631743",
+    "finding": true,
+    "reason": "fit failure"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 263,
+    "sha256": "0d1a3a271e4455afb888228f542f9a35b6e77b3db0cab8e70eaebaa5fa538476",
+    "finding": false,
+    "reason": "reporting transition"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 270,
+    "sha256": "0766ae95695865d180d4d0b6e5eff5268cfbdb3ecd656358c20bd86036467c13",
+    "finding": true,
+    "reason": "strongest predictors"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 271,
+    "sha256": "9bc982b94180d78194723ca8b6d7dbb4eed1a96566bff56d99eea81d78b0b768",
+    "finding": true,
+    "reason": "regional effects"
+  },
+  {
+    "project": "wildfire-extremes",
+    "path": "main.Rmd",
+    "line": 275,
+    "sha256": "8aa17bf5e32551c3a4a90c3875ff250c2b556c4a39055314d2ad2a8ea04722f4",
+    "finding": true,
+    "reason": "direction of association"
+  },
+  {
+    "project": "benmarwick__datacitation",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 181,
+    "sha256": "43e8be3c86afe2f3ca369d12d3fcbfcbe1d51fb673cf8931a578e95dff2e6011",
+    "finding": true,
+    "reason": "survey response results"
+  },
+  {
+    "project": "benmarwick__datacitation",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 183,
+    "sha256": "734d8636970a776cd5b14dea9b6e64135c228001ca422473e501dd011c1ec124",
+    "finding": true,
+    "reason": "absence of journal pattern"
+  },
+  {
+    "project": "benmarwick__datacitation",
+    "path": "analysis/paper/paper.Rmd",
+    "line": 185,
+    "sha256": "74d713d5d1b64ea69e17b60ee8e99e3555aca4492213c83173d69ec88b55772a",
+    "finding": true,
+    "reason": "cross-discipline comparison"
+  },
+  {
+    "project": "cboettig__noise-phenomena",
+    "path": "appendixA/appendixA.Rmd",
+    "line": 444,
+    "sha256": "a68bc521ff17fd4bcaa90421779e6ca478ba7d55fbe3b15126e75be46aa186f9",
+    "finding": false,
+    "reason": "computational warning about a slow example"
+  }
+]

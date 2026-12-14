@@ -1,0 +1,17 @@
+project,path,line,reference,expected,target
+neuralecology,paper/appendix_s2.Rmd,51,fig:chm-rgb,missing,fig/chm-rgb.png
+neuralecology,paper/appendix_s2.Rmd,148,fig:hmm-general,attached,fig/hmm-general.pdf
+neuralecology,paper/appendix_s2.Rmd,181,fig:conv-hmm,attached,fig/conv_hmm_edited.pdf
+neuralecology,paper/appendix_s2.Rmd,235,fig:conv-hmm-perf,missing,fig/convhmm-perf.pdf
+neuralecology,paper/appendix_s2.Rmd,247,fig:transition-densities,missing,fig/transition-densities.png
+neuralecology,paper/appendix_s2.Rmd,254,fig:top-prob-chips,missing,fig/top-prob-chips.png
+wildfire-extremes,main.Rmd,261,tab:count-loglik,missing,data/processed/count-loglik.csv
+wildfire-extremes,main.Rmd,261,fig4,missing,fig/figure_4.pdf
+wildfire-extremes,main.Rmd,270,fig5,missing,fig/figure_5.pdf
+wildfire-extremes,main.Rmd,271,fig6,missing,fig/figure_6.pdf
+benmarwick__datacitation,analysis/paper/paper.Rmd,185,tab:sharing-rates,attached,analysis/figures/tbl_studies_of_data_sharing.csv
+benmarwick__datacitation,analysis/paper/paper.Rmd,185,fig:email-figs,attached,analysis/figures/email_sharing_plots_hand_edit.png
+benmarwick__datacitation,analysis/paper/paper.Rmd,1040,fig:datacite-summary,attached,analysis/figures/datacite_plots.png
+benmarwick__datacitation,analysis/paper/paper.Rmd,1040,fig:datacite-temporal-summary,attached,analysis/figures/datacite_temporal_plots.png
+benmarwick__datacitation,analysis/paper/paper.Rmd,1042,fig:data-licenses-summary,attached,analysis/figures/datacentre_rights_table.png
+benmarwick__datacitation,analysis/paper/paper.Rmd,1431,fig:citation-plot,attached,analysis/figures/combined_citation_plots.png

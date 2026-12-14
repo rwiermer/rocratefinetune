@@ -1,0 +1,74 @@
+[
+  {
+    "id": "seaborn-data",
+    "repo": "mwaskom/seaborn-data",
+    "commit": "71e2436a092d714350de0fc409ca8a8714e7e78f",
+    "url": "https://github.com/mwaskom/seaborn-data/tree/71e2436a092d714350de0fc409ca8a8714e7e78f",
+    "tree_sha256": "ef5749eff2ed58d0ef092357498357f3f21f8420de1a8d8b9bc3611b9ee422b6",
+    "names": [
+      "seaborn-data"
+    ],
+    "name_source": "README.md:1-2",
+    "description_sources": [
+      "README.md:4-4"
+    ],
+    "description_hashes": [
+      "5ccb15a95d26c2f5958e9eab7660b73466f57e61ebf824ffc8c9d7e5ebe4a3d7"
+    ]
+  },
+  {
+    "id": "sea-level-rise",
+    "repo": "datasets/sea-level-rise",
+    "commit": "a3ae711c57975844e92175e5d120fcf1c1332769",
+    "url": "https://github.com/datasets/sea-level-rise/tree/a3ae711c57975844e92175e5d120fcf1c1332769",
+    "tree_sha256": "ed1adb428bec3aab630ea7a3ce792a239a3a92c5db631a3c86e9fea81202fa00",
+    "names": [
+      "Global sea level rise since 1880"
+    ],
+    "name_source": "datapackage.json:3-3",
+    "description_sources": [
+      "datapackage.json:4-4",
+      "README.md:3-3"
+    ],
+    "description_hashes": [
+      "99099fc9a66d27fd51b9d70f568dce0ecc3973d9538d251bfbab11a96e544231",
+      "c4772f4b7bafec401f780906cbd129ca17fb18c84a7d4a0c65f2ce3cf20378e2"
+    ]
+  },
+  {
+    "id": "odw-2021",
+    "repo": "gw-odw/odw-2021",
+    "commit": "b1f394546c8e4e4d3e8b59ec4efcb44392edf8b5",
+    "url": "https://github.com/gw-odw/odw-2021/tree/b1f394546c8e4e4d3e8b59ec4efcb44392edf8b5",
+    "tree_sha256": "320c258f0dac1d5a7ffb5d07395c8b0684770c2b51dde9d226465e96f8cfa985",
+    "names": [
+      "GW Open Data Workshop #4"
+    ],
+    "name_source": "README.md:1-1",
+    "description_sources": [
+      "README.md:9-9"
+    ],
+    "description_hashes": [
+      "e539560bb7cb84d7001e8039c8cc4af4291b87010de1d1998ad9736c38312faf"
+    ]
+  },
+  {
+    "id": "coronavirus",
+    "repo": "RamiKrispin/coronavirus",
+    "commit": "b286a3c597c45bf376d4536a088898dcd15865b7",
+    "url": "https://github.com/RamiKrispin/coronavirus/tree/b286a3c597c45bf376d4536a088898dcd15865b7",
+    "tree_sha256": "070188af749dfb3b87f026d2819ac9bc11872bdbadf1b73f3c47a9f2042ed9dc",
+    "names": [
+      "coronavirus"
+    ],
+    "name_source": "README.md:4-4",
+    "description_sources": [
+      "DESCRIPTION:14-14",
+      "README.md:21-25"
+    ],
+    "description_hashes": [
+      "bf97cd1c5903d0ce8844a23de7ec8037828e6024c3cac0f154f4997f3b544d83",
+      "84db0fca53ecdd150056b2fa3292de7ecf163452a7274dbd8d3116ca6a4860f3"
+    ]
+  }
+]

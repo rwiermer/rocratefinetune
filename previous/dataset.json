@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "train": {
+      "semantic": 489,
+      "flow": 183
+    },
+    "validation": {
+      "flow": 42,
+      "semantic": 112
+    }
+  },
+  "sha256": "4736fe1c5002a82668d3475cdaef18a89ce846c2f229e59103ecccb55e46ad15",
+  "holdout_sha256": "9186e9f0c596d34772ed8257d5737d45d49953ac3ae76ed14a1594ebe35effeb"
+}

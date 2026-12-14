@@ -1,0 +1,74 @@
+[
+  {
+    "id": "Pakillo__exclosures-Almoraima",
+    "repo": "Pakillo/exclosures-Almoraima",
+    "commit": "89a340fd131c383e258cd8eb317cb4e6b619a7f1",
+    "tree_sha256": "a21f814b93fb69c10911c7842f2ad2d74849151086a00d105913c1b2b3abde30"
+  },
+  {
+    "id": "benmarwick__datacitation",
+    "repo": "benmarwick/datacitation",
+    "commit": "d3f5e1a6c12fab60f1c5aa813373cf68967e01bd",
+    "tree_sha256": "dc0f7285847b5d2124d2226fbda6c6e6557135627f40ded2142ba596c4c1d64b"
+  },
+  {
+    "id": "cboettig__fluctuationDomains",
+    "repo": "cboettig/fluctuationDomains",
+    "commit": "e547c62fd9ae8361d601302200bbc90b26299007",
+    "tree_sha256": "1c52e4d933cd8a3a738124987fcc3de9de8b8dafcdc5a258af5d329284c16710"
+  },
+  {
+    "id": "cboettig__noise-phenomena",
+    "repo": "cboettig/noise-phenomena",
+    "commit": "81353ba0c69ecf40f7a5201542352cf1c5e61614",
+    "tree_sha256": "4e58331549b57d35b171ac353bb8d8dd11755ab19ef011aecbc94c8ea90361f3"
+  },
+  {
+    "id": "joeroe__VarnaDietClustering",
+    "repo": "joeroe/VarnaDietClustering",
+    "commit": "72b52d0cb88feba46d832ca62a33ef18b82dee9c",
+    "tree_sha256": "fbdab6c136a49af3746605a6676af1280a83a3ce678a3ed5880ceb3bfc0e1506"
+  },
+  {
+    "id": "joeroe__ZagrosC14",
+    "repo": "joeroe/ZagrosC14",
+    "commit": "24d14894cdf1c7f83d9055808f2fae94382315e7",
+    "tree_sha256": "9e6beb7fa2f997de6f56fb454d99034fc4dffbe5f8df01130844982927a6ed79"
+  },
+  {
+    "id": "mtorun0x7cd__thesis-fentwums-container-extension",
+    "repo": "mtorun0x7cd/thesis-fentwums-container-extension",
+    "commit": "c3d87a30e4840f7f0aab7f68f0d2103bee39e0ce",
+    "tree_sha256": "b1ed13880ab7078a231be3a127ffabae0d6f617efbd13f3a5b0512833b7674c0"
+  },
+  {
+    "id": "nevrome__IfriElBaroud",
+    "repo": "nevrome/IfriElBaroud",
+    "commit": "74dbc21fbc95952e2ae32276cb90064592dee012",
+    "tree_sha256": "721a83d3844d12ebc0da75dd8d9fd87c542213e3b263cc2261cc63f8d2a99709"
+  },
+  {
+    "id": "pcubillos__CubillosBlecic2021_pyratbayI",
+    "repo": "pcubillos/CubillosBlecic2021_pyratbayI",
+    "commit": "f8be6ba1991de5a006acca40afc726efdb53f391",
+    "tree_sha256": "ce252eddf27f4b9d047a6af5078c3e90944d18131f4c5fa2770638129b3f2bda"
+  },
+  {
+    "id": "pcubillos__CubillosEtal2017_WASP49b",
+    "repo": "pcubillos/CubillosEtal2017_WASP49b",
+    "commit": "bc3494f254f835e11edc1b62835fd5b6f6befe06",
+    "tree_sha256": "b800a12cd646a3bb680bb54e4e928b1061c6d0aca7f89146cdbc4660d1a73f9e"
+  },
+  {
+    "id": "stonerlab__PIQSD-SingleSpinBz",
+    "repo": "stonerlab/PIQSD-SingleSpinBz",
+    "commit": "5697c290660572012c59c579ca4b99feafd159b8",
+    "tree_sha256": "8f3c280847092ee0120f387b7a47de7e536d5f1fdaa04b5bbb369e5b4002db94"
+  },
+  {
+    "id": "zambujo__genderpositive",
+    "repo": "zambujo/genderpositive",
+    "commit": "2b23e63f4d279109bc43e4723e89d47f921a2c63",
+    "tree_sha256": "4d3e212fcf11998f0de6b9ca578fc70e6dda6bb37402b59d0452d0d45a359ccd"
+  }
+]

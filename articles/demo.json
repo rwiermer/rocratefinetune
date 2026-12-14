@@ -1,0 +1,110 @@
+{
+  "documents": [
+    "README.md",
+    "findings.md"
+  ],
+  "claims": [
+    {
+      "path": "findings.md",
+      "page": null,
+      "line": 3,
+      "quote": "We found that station B had a higher annual mean than station A (12 °C versus 11 °C, results/means.csv).",
+      "id": "b1a7ce05e0e57ecfb8c6",
+      "links": [
+        {
+          "reference": "results/means.csv",
+          "requested": "results/means.csv",
+          "path": "results/means.csv",
+          "status": "attached",
+          "definition_line": null
+        }
+      ],
+      "quantities": [
+        {
+          "text": "12 °C",
+          "value": "12",
+          "unit": "°C",
+          "start": 65,
+          "end": 70
+        },
+        {
+          "text": "11 °C",
+          "value": "11",
+          "unit": "°C",
+          "start": 78,
+          "end": 83
+        }
+      ],
+      "assertions": [],
+      "guidance": [
+        "Specify the expected observation and an acceptance rule for this finding."
+      ],
+      "signal": "wording",
+      "model_preference": 0.999987,
+      "role_scores": {
+        "background": 0.00789,
+        "finding": 0.72473,
+        "hypothesis": 0.07808,
+        "method": 0.18931
+      },
+      "role": "finding",
+      "disagreement": false
+    },
+    {
+      "path": "findings.md",
+      "page": null,
+      "line": 7,
+      "quote": "We observed a difference of 1 °C between stations (Figure 1).",
+      "id": "e9212d81a78407e68771",
+      "links": [
+        {
+          "reference": "Figure 1",
+          "requested": null,
+          "path": null,
+          "status": "unresolved",
+          "definition_line": null
+        }
+      ],
+      "quantities": [
+        {
+          "text": "1 °C",
+          "value": "1",
+          "unit": "°C",
+          "start": 28,
+          "end": 32
+        }
+      ],
+      "assertions": [],
+      "guidance": [
+        "Resolve the reference to a specific artifact or executable rendering step.",
+        "Specify the expected observation and an acceptance rule for this finding."
+      ],
+      "signal": "wording",
+      "model_preference": 0.999925,
+      "role_scores": {
+        "background": 0.00208,
+        "finding": 0.77285,
+        "hypothesis": 0.01168,
+        "method": 0.21339
+      },
+      "role": "finding",
+      "disagreement": false
+    }
+  ],
+  "methods": [
+    {
+      "path": "findings.md",
+      "page": null,
+      "line": 5,
+      "quote": "The readings were filtered before calculating the means.",
+      "suggestion": "State the exclusion criterion and report how many observations were removed."
+    }
+  ],
+  "warnings": [],
+  "model": "88fe301d9238bf08ea4b179e8d65ec1ee69e3410d2141f8a03767b2f61a6e2e9",
+  "role_adapter": {
+    "version": "0.18",
+    "sha256": "6ca0f01bacae17e312350fc6f556b14ed8175f5f130ac937d2ca85a8091746a9"
+  },
+  "scope": "Candidate excerpts and nearby documentation gaps. A shared file reference does not prove a claim. No project code or tests were executed."
+}

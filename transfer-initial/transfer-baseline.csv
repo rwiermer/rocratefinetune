@@ -1,0 +1,13 @@
+repo,commit,files,identity,credit,integrity,trace,coverage,command,environment,parameters,verification
+Pakillo/exclosures-Almoraima,89a340fd131c383e258cd8eb317cb4e6b619a7f1,80,met,gap,met,gap,review,gap,review,review,gap
+benmarwick/datacitation,d3f5e1a6c12fab60f1c5aa813373cf68967e01bd,56,met,gap,met,gap,review,gap,gap,review,review
+cboettig/fluctuationDomains,e547c62fd9ae8361d601302200bbc90b26299007,103,met,gap,met,gap,review,review,gap,review,review
+cboettig/noise-phenomena,81353ba0c69ecf40f7a5201542352cf1c5e61614,35,met,gap,met,gap,review,gap,gap,review,review
+joeroe/VarnaDietClustering,72b52d0cb88feba46d832ca62a33ef18b82dee9c,11,met,gap,met,gap,review,gap,review,review,gap
+joeroe/ZagrosC14,24d14894cdf1c7f83d9055808f2fae94382315e7,32,met,gap,met,gap,review,gap,gap,review,review
+mtorun0x7cd/thesis-fentwums-container-extension,c3d87a30e4840f7f0aab7f68f0d2103bee39e0ce,159,met,gap,met,gap,review,review,review,review,review
+nevrome/IfriElBaroud,74dbc21fbc95952e2ae32276cb90064592dee012,21,met,gap,met,gap,review,review,gap,review,gap
+pcubillos/CubillosBlecic2021_pyratbayI,f8be6ba1991de5a006acca40afc726efdb53f391,247,met,gap,met,gap,review,review,gap,review,gap
+pcubillos/CubillosEtal2017_WASP49b,bc3494f254f835e11edc1b62835fd5b6f6befe06,66,met,gap,met,gap,review,review,gap,review,gap
+stonerlab/PIQSD-SingleSpinBz,5697c290660572012c59c579ca4b99feafd159b8,57,met,gap,met,gap,review,review,review,review,review
+zambujo/genderpositive,2b23e63f4d279109bc43e4723e89d47f921a2c63,8,met,gap,met,gap,review,gap,gap,review,review

@@ -1,0 +1,1163 @@
+[
+  {
+    "id": "AER",
+    "prompt_hash": "9907acee404908255d2dbaf64cae6a8fbf4893d6ec972670933d0c1e6374ca48",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999926822590733,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "AER",
+    "prompt_hash": "9907acee404908255d2dbaf64cae6a8fbf4893d6ec972670933d0c1e6374ca48",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9995801261783356,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "CologneProtocol-ArcGIS",
+    "prompt_hash": "87f8f0e37b0c995533d15e60be48a9f252ae5ca1ed48553b0b35dcb3a8f3fd59",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "biology",
+    "confidence": 0.6128782891985309,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "CologneProtocol-ArcGIS",
+    "prompt_hash": "87f8f0e37b0c995533d15e60be48a9f252ae5ca1ed48553b0b35dcb3a8f3fd59",
+    "field": "method",
+    "rule": "unknown",
+    "model": "clustering",
+    "confidence": 0.7388795127346951,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "CubillosEtal2021_HATP11b",
+    "prompt_hash": "5cc8fa7f855cc6f40310a99a07eda34a718dc5664f3f278c056479bb5d823c29",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9844610138483487,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "CubillosEtal2021_HATP11b",
+    "prompt_hash": "5cc8fa7f855cc6f40310a99a07eda34a718dc5664f3f278c056479bb5d823c29",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9972271252728049,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "DAAG",
+    "prompt_hash": "7f011c78630feabbb318e853b3dd27e4d4c6768292a89bfb84ad253eef645e54",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999965204094,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "DAAG",
+    "prompt_hash": "7f011c78630feabbb318e853b3dd27e4d4c6768292a89bfb84ad253eef645e54",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999987550019892,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "Ecdat",
+    "prompt_hash": "0a7768b0a5c69e9cea103cf6af415f4fffcbac0c588a53d740772b52a7998c3e",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "economics",
+    "confidence": 0.5945056833005462,
+    "corroborated": "economics",
+    "citations": [
+      {
+        "path": "man/Capm.Rd",
+        "location": "L4",
+        "sha256": "c611f74058749137dfd48c2c380d1d4af29f5ba32fdac90a92990fb3fbec2b64"
+      },
+      {
+        "path": "README",
+        "location": "L1",
+        "sha256": "94af0697f9eb372374dd390ac6630bf710b0798768f2003c8e24c98993c9d5f0"
+      }
+    ]
+  },
+  {
+    "id": "Ecdat",
+    "prompt_hash": "0a7768b0a5c69e9cea103cf6af415f4fffcbac0c588a53d740772b52a7998c3e",
+    "field": "method",
+    "rule": "unknown",
+    "model": "data compilation",
+    "confidence": 0.4016940205316805,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "HistData",
+    "prompt_hash": "a995c5c7080649138c3a5e200db68c287bbe3734cea8ad097022d8d02a159e6d",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9997826879938039,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "HistData",
+    "prompt_hash": "a995c5c7080649138c3a5e200db68c287bbe3734cea8ad097022d8d02a159e6d",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9997030545692824,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "ISLR2",
+    "prompt_hash": "b3cc50157c739c642c16c828c48383420caebc7a433e07ce45f12a3846765908",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "biology",
+    "confidence": 0.40593280149015853,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "ISLR2",
+    "prompt_hash": "b3cc50157c739c642c16c828c48383420caebc7a433e07ce45f12a3846765908",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9335075847957076,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "KMsurv",
+    "prompt_hash": "edbcf65cde47cc71bdbd52dc6fc2c4d6d5e0de8dfe3906c528952e4a2e187cbd",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "health",
+    "confidence": 0.6219306081850227,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "KMsurv",
+    "prompt_hash": "edbcf65cde47cc71bdbd52dc6fc2c4d6d5e0de8dfe3906c528952e4a2e187cbd",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.512932825103941,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "Lahman",
+    "prompt_hash": "b61e152c18beffa9a236abb82d2be98d86772446d59b8986821e8110710d111c",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999818677398,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "Lahman",
+    "prompt_hash": "b61e152c18beffa9a236abb82d2be98d86772446d59b8986821e8110710d111c",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999793497806307,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "Lewerentz-etal_2021_Macrophytes-DDG",
+    "prompt_hash": "78c4079e14b73a18b30a628f57583c9115f330016a30cd09b4b226dc3800a09c",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "ecology",
+    "confidence": 0.6449824262482671,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "Lewerentz-etal_2021_Macrophytes-DDG",
+    "prompt_hash": "78c4079e14b73a18b30a628f57583c9115f330016a30cd09b4b226dc3800a09c",
+    "field": "method",
+    "rule": "unknown",
+    "model": "clustering",
+    "confidence": 0.8766717303230602,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "Lock5Data",
+    "prompt_hash": "236c748c37c03f1c9c68d05c089a5be712fec0ad7b09b434b9ebb30196f13919",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999998648113,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "Lock5Data",
+    "prompt_hash": "236c748c37c03f1c9c68d05c089a5be712fec0ad7b09b434b9ebb30196f13919",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999984419981371,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "MASS",
+    "prompt_hash": "34129dbf76af02a4a678500d3e2a33dff41c5cf1e46fef5e6040f38f3e862eed",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9808673260811375,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "MASS",
+    "prompt_hash": "34129dbf76af02a4a678500d3e2a33dff41c5cf1e46fef5e6040f38f3e862eed",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9998024726610053,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "NHANES",
+    "prompt_hash": "46dfd0034880c2e3aa00637cf3d78ebd1edda64e2303cd0b5beb56ffd21b809f",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "earth science",
+    "confidence": 0.595192054184324,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "NHANES",
+    "prompt_hash": "46dfd0034880c2e3aa00637cf3d78ebd1edda64e2303cd0b5beb56ffd21b809f",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.8359265719311881,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "PortalData",
+    "prompt_hash": "cd988d363284524f58aa3b48ad04c62f156bcdf6dc2b506c69e8a642b7564164",
+    "field": "domain",
+    "rule": "ecology",
+    "model": "unknown",
+    "confidence": 0.9331283770170522,
+    "corroborated": "ecology",
+    "citations": [
+      {
+        "path": "CITATION.bib",
+        "location": "L3",
+        "sha256": "75e5251bd94732974a80283755141d3417c36a2b3a23a9880e6c16cf9bd27011"
+      }
+    ]
+  },
+  {
+    "id": "PortalData",
+    "prompt_hash": "cd988d363284524f58aa3b48ad04c62f156bcdf6dc2b506c69e8a642b7564164",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.999909270453708,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "SeattleBike",
+    "prompt_hash": "530eeac98f960e6796fe205be372244f8e9674831fd1c99f8ab7fc3d5ec22d32",
+    "field": "domain",
+    "rule": "transport",
+    "model": "unknown",
+    "confidence": 0.9999880457424603,
+    "corroborated": "transport",
+    "citations": [
+      {
+        "path": "README.md",
+        "location": "L1",
+        "sha256": "4f67faad029e053e6b4740578917230fe49ca33a8f3fa76d7a611fa8dad73d8f"
+      }
+    ]
+  },
+  {
+    "id": "SeattleBike",
+    "prompt_hash": "530eeac98f960e6796fe205be372244f8e9674831fd1c99f8ab7fc3d5ec22d32",
+    "field": "method",
+    "rule": "trend analysis",
+    "model": "unknown",
+    "confidence": 0.9999398209193217,
+    "corroborated": "trend analysis",
+    "citations": [
+      {
+        "path": "README.md",
+        "location": "L1",
+        "sha256": "4f67faad029e053e6b4740578917230fe49ca33a8f3fa76d7a611fa8dad73d8f"
+      }
+    ]
+  },
+  {
+    "id": "Stat2Data",
+    "prompt_hash": "e16e69772640fccc96e7395ace64ce69007d4d5a45ce1ccd5a2f68e755a5b324",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.993264464889707,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "Stat2Data",
+    "prompt_hash": "e16e69772640fccc96e7395ace64ce69007d4d5a45ce1ccd5a2f68e755a5b324",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9984206948295278,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "TuckerIdrissiAlmeida2021",
+    "prompt_hash": "d7ab37bb729ff94f6734a51c72bbbff8def16bfb6646be5e103f6ff8ed760054",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999282410736,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "TuckerIdrissiAlmeida2021",
+    "prompt_hash": "d7ab37bb729ff94f6734a51c72bbbff8def16bfb6646be5e103f6ff8ed760054",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999556851592728,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "agridat",
+    "prompt_hash": "474b5dcdc4354cd1f026b9687cde887bbe946244459344855b7f1bc563cc14c8",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999997934291576,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "agridat",
+    "prompt_hash": "474b5dcdc4354cd1f026b9687cde887bbe946244459344855b7f1bc563cc14c8",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999165935115535,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "alr4",
+    "prompt_hash": "1170eb7995215d6732d7559c412e4b52ffdde9b8f7911f50b7cccca56294196c",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999970026514,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "alr4",
+    "prompt_hash": "1170eb7995215d6732d7559c412e4b52ffdde9b8f7911f50b7cccca56294196c",
+    "field": "method",
+    "rule": "regression",
+    "model": "unknown",
+    "confidence": 0.9998597578018732,
+    "corroborated": "regression",
+    "citations": [
+      {
+        "path": "DESCRIPTION",
+        "location": "L4",
+        "sha256": "20394c02c9892295b1728dcf2a4656f545018c439fdb7b3a6587486d3e662e48"
+      }
+    ]
+  },
+  {
+    "id": "babynames",
+    "prompt_hash": "34473c8ef8e04b20655cdcf8bedcb9c60f8fda6b8d277e187eb2cec890b7aa04",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "biology",
+    "confidence": 0.5106902188137712,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "babynames",
+    "prompt_hash": "34473c8ef8e04b20655cdcf8bedcb9c60f8fda6b8d277e187eb2cec890b7aa04",
+    "field": "method",
+    "rule": "unknown",
+    "model": "data compilation",
+    "confidence": 0.8256844069912773,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "big-mac-data",
+    "prompt_hash": "f06894b81895de0bcdb1072684b0199587e4ca380cd0563fadbb7f4f1603f41b",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999573947522,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "big-mac-data",
+    "prompt_hash": "f06894b81895de0bcdb1072684b0199587e4ca380cd0563fadbb7f4f1603f41b",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999172995131602,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "carData",
+    "prompt_hash": "da8afe7c546f77b137e955737cef842c0437a31b2bd5350024c967b995ecff6e",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999283367031,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "carData",
+    "prompt_hash": "da8afe7c546f77b137e955737cef842c0437a31b2bd5350024c967b995ecff6e",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.99999818672585,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "causaldata",
+    "prompt_hash": "3fb9ee063a32bdaaaeb0a9749a4e896015acec761c12eaf8b6f007385e0422bf",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.99999999567287,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "causaldata",
+    "prompt_hash": "3fb9ee063a32bdaaaeb0a9749a4e896015acec761c12eaf8b6f007385e0422bf",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9919103333009268,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "comsldpsy",
+    "prompt_hash": "b63242a857406549df9bf621636525d7d4adb06bf55f91c6982abaae5368e408",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999989563291,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "comsldpsy",
+    "prompt_hash": "b63242a857406549df9bf621636525d7d4adb06bf55f91c6982abaae5368e408",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9998811623675093,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "faraway",
+    "prompt_hash": "8e91c26f70f7c474bb05b201d408e25a35b3760e6061938e389094e411a1a263",
+    "field": "domain",
+    "rule": "ecology",
+    "model": "biology",
+    "confidence": 0.9145802325742179,
+    "corroborated": "ecology",
+    "citations": [
+      {
+        "path": "man/eco.Rd",
+        "location": "L6",
+        "sha256": "06d56c9d1cc17e5138e167dba929a01a5c85874ca74e0ecce6202e33718d71b7"
+      }
+    ]
+  },
+  {
+    "id": "faraway",
+    "prompt_hash": "8e91c26f70f7c474bb05b201d408e25a35b3760e6061938e389094e411a1a263",
+    "field": "method",
+    "rule": "unknown",
+    "model": "clustering",
+    "confidence": 0.6590695158231477,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "finance-vix",
+    "prompt_hash": "a32bf03308be7d3ef0460857c0a37eda6cb0b7e3b7a2f8ac381b7a4947eea9e1",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999999986395,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "finance-vix",
+    "prompt_hash": "a32bf03308be7d3ef0460857c0a37eda6cb0b7e3b7a2f8ac381b7a4947eea9e1",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999941971174359,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "gapminder",
+    "prompt_hash": "5464daca8655b3c1edffd644547f12ad295c851ded47961082db27a4ff8041a5",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999994218898,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "gapminder",
+    "prompt_hash": "5464daca8655b3c1edffd644547f12ad295c851ded47961082db27a4ff8041a5",
+    "field": "method",
+    "rule": "data compilation",
+    "model": "unknown",
+    "confidence": 0.9994205440476864,
+    "corroborated": "data compilation",
+    "citations": [
+      {
+        "path": "DESCRIPTION",
+        "location": "L7",
+        "sha256": "7d13cd15905e5c917977985748b6fb2d7250753fc729e52145d814c7f73c8ec0"
+      }
+    ]
+  },
+  {
+    "id": "ggplot2movies",
+    "prompt_hash": "81dde8e7892ca9aff3938188c98822d3dd0fcd7198a4f2f0478a4e5fb66f223b",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999999136857,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "ggplot2movies",
+    "prompt_hash": "81dde8e7892ca9aff3938188c98822d3dd0fcd7198a4f2f0478a4e5fb66f223b",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999710434985081,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "global-carbon-budget",
+    "prompt_hash": "41682993bdb311393e60eda5d739161775f4f69dd92785e69dc1aa5ba2bf37db",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999999948412,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "global-carbon-budget",
+    "prompt_hash": "41682993bdb311393e60eda5d739161775f4f69dd92785e69dc1aa5ba2bf37db",
+    "field": "method",
+    "rule": "data compilation",
+    "model": "unknown",
+    "confidence": 0.9999941728414974,
+    "corroborated": "data compilation",
+    "citations": [
+      {
+        "path": "README.md",
+        "location": "L2",
+        "sha256": "c6371abc73d608600fc0c7b993a0e353361425a168d84b4310c68212a66e33f6"
+      }
+    ]
+  },
+  {
+    "id": "global-temp",
+    "prompt_hash": "ee4328e35e5669d5aeba5fb18918d974b3094bb1aa4aee6bb1411274fbcae4cd",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999794909220876,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "global-temp",
+    "prompt_hash": "ee4328e35e5669d5aeba5fb18918d974b3094bb1aa4aee6bb1411274fbcae4cd",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999928572031235,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "hflights",
+    "prompt_hash": "3302211b3ec0e18cd98bc573a7b97cb714ad31e77b3bd0acd92e9017fbcb29d1",
+    "field": "domain",
+    "rule": "transport",
+    "model": "unknown",
+    "confidence": 0.5664449295951954,
+    "corroborated": "transport",
+    "citations": [
+      {
+        "path": "DESCRIPTION",
+        "location": "L8",
+        "sha256": "1508785c195a5b1628376629191f1b5302ea19ead3697e6fd042936ea2b9b355"
+      },
+      {
+        "path": "man/hflights.Rd",
+        "location": "L4",
+        "sha256": "876478f063f30ec5ba00d7a30adeafd8c56cb09212516735ad6a5095dd089f74"
+      },
+      {
+        "path": "R/hflights.R",
+        "location": "L1",
+        "sha256": "2cefef38a09b32862606f80e4bae9e77997eaa92b8c47a232b2bcd17df1cc1f4"
+      },
+      {
+        "path": "README.md",
+        "location": "L3",
+        "sha256": "17da16a39c5755b278f9e01c96465938a6bf13087c73ceb2307a17d324bcb9c0"
+      },
+      {
+        "path": "DESCRIPTION",
+        "location": "L3",
+        "sha256": "1508785c195a5b1628376629191f1b5302ea19ead3697e6fd042936ea2b9b355"
+      }
+    ]
+  },
+  {
+    "id": "hflights",
+    "prompt_hash": "3302211b3ec0e18cd98bc573a7b97cb714ad31e77b3bd0acd92e9017fbcb29d1",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9271558371551247,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "lme4",
+    "prompt_hash": "b0b336882c1d3242e14e7808a1c3184851d54a2f1f0817e8708e4e93c49b46e8",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999993605384,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "lme4",
+    "prompt_hash": "b0b336882c1d3242e14e7808a1c3184851d54a2f1f0817e8708e4e93c49b46e8",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9998332552435573,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "mlbench",
+    "prompt_hash": "ddf54276440c5618196d18973cc6ee8f781c05bed387ec7032a1e838e69cf983",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9735428940648168,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "mlbench",
+    "prompt_hash": "ddf54276440c5618196d18973cc6ee8f781c05bed387ec7032a1e838e69cf983",
+    "field": "method",
+    "rule": "unknown",
+    "model": "classification",
+    "confidence": 0.9798181218898709,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "mosaicData",
+    "prompt_hash": "84c2a82cc195f160377f48ffd426b72395449b1e43e9e57b26e4da7bc2934718",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999988684001,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "mosaicData",
+    "prompt_hash": "84c2a82cc195f160377f48ffd426b72395449b1e43e9e57b26e4da7bc2934718",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999916005180681,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "neuralecology",
+    "prompt_hash": "5b6b1600e2804bb4cc15c97e89ac1869b7f5bad29f6486b655ea2d162a860bfd",
+    "field": "domain",
+    "rule": "ecology",
+    "model": "ecology",
+    "confidence": 0.9891853215400155,
+    "corroborated": "ecology",
+    "citations": [
+      {
+        "path": "README.md",
+        "location": "L1",
+        "sha256": "e865f7d5f0b514767e6e2a6279673923a674a34821fb4d2b3f3ce14a76546378"
+      },
+      {
+        "path": "DESCRIPTION",
+        "location": "L3",
+        "sha256": "6a3d0e755a46c7594fece05d3b6a450cff98542a05b5850549728e4792408b72"
+      },
+      {
+        "path": "paper/appendix_s1.Rmd",
+        "location": "L46",
+        "sha256": "fcf087db5f2e7df8ed2819b000433915404071d0c60199b17ade5c507a2aa578"
+      }
+    ]
+  },
+  {
+    "id": "neuralecology",
+    "prompt_hash": "5b6b1600e2804bb4cc15c97e89ac1869b7f5bad29f6486b655ea2d162a860bfd",
+    "field": "method",
+    "rule": "unknown",
+    "model": "clustering",
+    "confidence": 0.7784902250995593,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "nycflights13",
+    "prompt_hash": "62f725f6eadbe772ab932f024cc43d45ba378d581ec7024ff160aee3639a94d0",
+    "field": "domain",
+    "rule": "transport",
+    "model": "health",
+    "confidence": 0.4895985582097305,
+    "corroborated": "transport",
+    "citations": [
+      {
+        "path": "README.md",
+        "location": "L1",
+        "sha256": "aa2f19e71aeaa1d8f0f4d86a7104d1b2b576ed94988018a8ec14f3fb29b495d1"
+      },
+      {
+        "path": "DESCRIPTION",
+        "location": "L8",
+        "sha256": "fc512f64e84f131bdfc27e4aec818361970dec904e17c91df2100e177f12840b"
+      },
+      {
+        "path": "man/flights.Rd",
+        "location": "L6",
+        "sha256": "5bdc5b7ee76e25a26d7c7a333c6d5d0c1a9f06d759726914ac369d970ebecb4e"
+      },
+      {
+        "path": "DESCRIPTION",
+        "location": "L2",
+        "sha256": "fc512f64e84f131bdfc27e4aec818361970dec904e17c91df2100e177f12840b"
+      }
+    ]
+  },
+  {
+    "id": "nycflights13",
+    "prompt_hash": "62f725f6eadbe772ab932f024cc43d45ba378d581ec7024ff160aee3639a94d0",
+    "field": "method",
+    "rule": "unknown",
+    "model": "data compilation",
+    "confidence": 0.3927089562991202,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "openair",
+    "prompt_hash": "c6e394db2f8a6d699dcba7a0cae93439b79f5d609a621d2e0cc10f5540d5f213",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999941712218643,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "openair",
+    "prompt_hash": "c6e394db2f8a6d699dcba7a0cae93439b79f5d609a621d2e0cc10f5540d5f213",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999652557470081,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "palmerpenguins",
+    "prompt_hash": "6c293c8130184cdf28b053d81492fc88ae5c736ce76bbabaf61242aabdf7c110",
+    "field": "domain",
+    "rule": "ecology",
+    "model": "biology",
+    "confidence": 0.5490230107521319,
+    "corroborated": "ecology",
+    "citations": [
+      {
+        "path": "DESCRIPTION",
+        "location": "L2",
+        "sha256": "71ffb68cb47285e2ea534da56b2e9af4532148542a063868c38646bd8c990a31"
+      },
+      {
+        "path": "man/penguins.Rd",
+        "location": "L6",
+        "sha256": "6579f70a366414740a610dea08147b8a69602b523bb14477f03836f2cc1e24ab"
+      },
+      {
+        "path": "DESCRIPTION",
+        "location": "L22",
+        "sha256": "71ffb68cb47285e2ea534da56b2e9af4532148542a063868c38646bd8c990a31"
+      }
+    ]
+  },
+  {
+    "id": "palmerpenguins",
+    "prompt_hash": "6c293c8130184cdf28b053d81492fc88ae5c736ce76bbabaf61242aabdf7c110",
+    "field": "method",
+    "rule": "field observation",
+    "model": "clustering",
+    "confidence": 0.9657395574107878,
+    "corroborated": "field observation",
+    "citations": [
+      {
+        "path": "DESCRIPTION",
+        "location": "L22",
+        "sha256": "71ffb68cb47285e2ea534da56b2e9af4532148542a063868c38646bd8c990a31"
+      }
+    ]
+  },
+  {
+    "id": "robustbase",
+    "prompt_hash": "c39c7ad9e7b02798ddea4875b1a66ed922a791e972c5663ce39f23742cc74456",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999973955631,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "robustbase",
+    "prompt_hash": "c39c7ad9e7b02798ddea4875b1a66ed922a791e972c5663ce39f23742cc74456",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9986205141411215,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "scorecal_CSCC_2019",
+    "prompt_hash": "8c2710daae3f66b438acee2c9fdef30c4921df17b283fbffa9f676d4807da443",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999998754948825,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "scorecal_CSCC_2019",
+    "prompt_hash": "8c2710daae3f66b438acee2c9fdef30c4921df17b283fbffa9f676d4807da443",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9998386470215347,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "secmr",
+    "prompt_hash": "ee44a7f35465802d2dc42948239a8a21ec7bf0c5c34170954fa1e134aa2a26c7",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.981989114612905,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "secmr",
+    "prompt_hash": "ee44a7f35465802d2dc42948239a8a21ec7bf0c5c34170954fa1e134aa2a26c7",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.8464968778867751,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "sensebox-binder",
+    "prompt_hash": "3f73f16df5186fc79c35d74b75fee53fcaf4fd02992e54c54cd40b22c027c0ce",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9998758048316643,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "sensebox-binder",
+    "prompt_hash": "3f73f16df5186fc79c35d74b75fee53fcaf4fd02992e54c54cd40b22c027c0ce",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9987193534127393,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "stevedata",
+    "prompt_hash": "608e4cb0e4ca7a9584f37b1eee55bda3026b45acbda34bf9cf2f31dec9972ce4",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.6196710421706854,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "stevedata",
+    "prompt_hash": "608e4cb0e4ca7a9584f37b1eee55bda3026b45acbda34bf9cf2f31dec9972ce4",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9984724287312329,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "survival",
+    "prompt_hash": "028fd2145198f31e87fb42ee3c796b82559bd20cdf77b34a4f55588cb780b0b9",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9998695382584817,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "survival",
+    "prompt_hash": "028fd2145198f31e87fb42ee3c796b82559bd20cdf77b34a4f55588cb780b0b9",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9971115220280823,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "tardis",
+    "prompt_hash": "38a34f7a6da9987b76457722555b9466189ecc1b77604f45aeb8bcb3877b44cd",
+    "field": "domain",
+    "rule": "astronomy",
+    "model": "physics and chemistry",
+    "confidence": 0.9968299706818914,
+    "corroborated": "astronomy",
+    "citations": [
+      {
+        "path": "README.rst",
+        "location": "L87",
+        "sha256": "6ea7c43631f880044f961aa76fcd72391a878c2c62b65f9629426c69c3541be4"
+      }
+    ]
+  },
+  {
+    "id": "tardis",
+    "prompt_hash": "38a34f7a6da9987b76457722555b9466189ecc1b77604f45aeb8bcb3877b44cd",
+    "field": "method",
+    "rule": "simulation",
+    "model": "simulation",
+    "confidence": 0.3322236222995965,
+    "corroborated": "simulation",
+    "citations": [
+      {
+        "path": "README.rst",
+        "location": "L18",
+        "sha256": "6ea7c43631f880044f961aa76fcd72391a878c2c62b65f9629426c69c3541be4"
+      },
+      {
+        "path": "docs/tardis.bib",
+        "location": "L28",
+        "sha256": "9adc8c254d93063375e75ecf0aba0e59733e03e05e3990fa9625fddcdd4d57f5"
+      }
+    ]
+  },
+  {
+    "id": "tseries",
+    "prompt_hash": "52200ba695f6c7706bd16057584d7c574560f1663e922908342289ff70e14a12",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.8087762991005948,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "tseries",
+    "prompt_hash": "52200ba695f6c7706bd16057584d7c574560f1663e922908342289ff70e14a12",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9974402630739466,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "vcd",
+    "prompt_hash": "ef63ae670fce1d6d187a4c52f201954722b688c9fc590a582e8ddc4a6d6ee331",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9997455963549411,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "vcd",
+    "prompt_hash": "ef63ae670fce1d6d187a4c52f201954722b688c9fc590a582e8ddc4a6d6ee331",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9998215412937292,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "vegan",
+    "prompt_hash": "9e87f4b3b29ab6701b5254db309b4f8a282396db738c89922e880311cea1c23f",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "ecology",
+    "confidence": 0.939444658171555,
+    "corroborated": "ecology",
+    "citations": [
+      {
+        "path": "DESCRIPTION",
+        "location": "L2",
+        "sha256": "d97130faf820cf9b643726226efb50a6f420e27913a5ba93cd09263818ffab10"
+      }
+    ]
+  },
+  {
+    "id": "vegan",
+    "prompt_hash": "9e87f4b3b29ab6701b5254db309b4f8a282396db738c89922e880311cea1c23f",
+    "field": "method",
+    "rule": "unknown",
+    "model": "clustering",
+    "confidence": 0.9730658875817514,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "wildfire-extremes",
+    "prompt_hash": "3778e1beac050c708b4884d5fc428ae7971340882927ed938df3c274522128e3",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.999999760206334,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "wildfire-extremes",
+    "prompt_hash": "3778e1beac050c708b4884d5fc428ae7971340882927ed938df3c274522128e3",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9921840316928283,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "wooldridge",
+    "prompt_hash": "365dec0bc6673a2ebb07bf371ce0180be49d8680bd4df5c9554e46297c950fe1",
+    "field": "domain",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9999999905721458,
+    "corroborated": "unknown",
+    "citations": []
+  },
+  {
+    "id": "wooldridge",
+    "prompt_hash": "365dec0bc6673a2ebb07bf371ce0180be49d8680bd4df5c9554e46297c950fe1",
+    "field": "method",
+    "rule": "unknown",
+    "model": "unknown",
+    "confidence": 0.9998649676303729,
+    "corroborated": "unknown",
+    "citations": []
+  }
+]

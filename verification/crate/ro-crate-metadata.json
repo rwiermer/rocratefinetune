@@ -1,0 +1,155 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.2/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "./"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.2"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "datePublished": "2026-03-08",
+      "description": "Fictional claim verification fixture with one incorrect reported mean and a missing figure.",
+      "hasPart": [
+        {
+          "@id": "README.md"
+        },
+        {
+          "@id": "clean.py"
+        },
+        {
+          "@id": "data/raw.csv"
+        },
+        {
+          "@id": "findings.md"
+        },
+        {
+          "@id": "intermediate/clean.csv"
+        },
+        {
+          "@id": "results/means.csv"
+        },
+        {
+          "@id": "summarize.py"
+        },
+        {
+          "@id": "workflow-run.json"
+        }
+      ],
+      "license": "CC0-1.0",
+      "mentions": [
+        {
+          "@id": "#record-1"
+        },
+        {
+          "@id": "#record-2"
+        }
+      ],
+      "name": "Station temperature audit"
+    },
+    {
+      "@id": "README.md",
+      "@type": "File",
+      "name": "README.md",
+      "sha256": "4706249fea5b2d5a91ce6402e239e28c9c64526419bea26b10437cb5623b4c3f",
+      "contentSize": "483"
+    },
+    {
+      "@id": "clean.py",
+      "@type": "File",
+      "name": "clean.py",
+      "sha256": "16728c6cd1436a880f7705de5aa49490757ed3eaee20531c5804f09b13a41fe1",
+      "contentSize": "232"
+    },
+    {
+      "@id": "data/raw.csv",
+      "@type": "File",
+      "name": "raw.csv",
+      "sha256": "41a0669e16de1fd621e751d54f3e7d1146515146a577873e722cc0e219cd22bd",
+      "contentSize": "39"
+    },
+    {
+      "@id": "findings.md",
+      "@type": "File",
+      "name": "findings.md",
+      "sha256": "e12fa787c77c4e79470c6aef63a88a6f57c830b60098acec56fd25632919972d",
+      "contentSize": "198"
+    },
+    {
+      "@id": "intermediate/clean.csv",
+      "@type": "File",
+      "name": "clean.csv",
+      "sha256": "043480ff2b2a798ca68ef6a471e56a3060485772949affbfa401af754cab5ecf",
+      "contentSize": "36"
+    },
+    {
+      "@id": "results/means.csv",
+      "@type": "File",
+      "name": "means.csv",
+      "sha256": "894b0406ebefa65ac2bc6875b82746074b6aa6a38c92920d262cbb21e9e1b80a",
+      "contentSize": "29"
+    },
+    {
+      "@id": "summarize.py",
+      "@type": "File",
+      "name": "summarize.py",
+      "sha256": "f2441fbd249a87adc7e0c655100c31c4111a6f7c78ea7b7a124fa3ee12f406f2",
+      "contentSize": "481"
+    },
+    {
+      "@id": "workflow-run.json",
+      "@type": "File",
+      "name": "workflow-run.json",
+      "sha256": "9e40b4e3702f9d483b3eb3a1a58cb3c2b9e2fb5923e6ecc41292190d070db5d1",
+      "contentSize": "712"
+    },
+    {
+      "@id": "#record-1",
+      "@type": "CreateAction",
+      "actionStatus": "http://schema.org/CompletedActionStatus",
+      "instrument": {
+        "@id": "clean.py"
+      },
+      "object": [
+        {
+          "@id": "data/raw.csv"
+        }
+      ],
+      "result": [
+        {
+          "@id": "intermediate/clean.csv"
+        }
+      ],
+      "name": "clean.py",
+      "startTime": "2026-01-01T10:00:00+00:00",
+      "endTime": "2026-01-01T10:00:30+00:00"
+    },
+    {
+      "@id": "#record-2",
+      "@type": "CreateAction",
+      "actionStatus": "http://schema.org/CompletedActionStatus",
+      "instrument": {
+        "@id": "summarize.py"
+      },
+      "object": [
+        {
+          "@id": "intermediate/clean.csv"
+        }
+      ],
+      "result": [
+        {
+          "@id": "results/means.csv"
+        }
+      ],
+      "name": "summarize.py",
+      "startTime": "2026-01-01T10:01:00+00:00",
+      "endTime": "2026-01-01T10:01:30+00:00"
+    }
+  ]
+}

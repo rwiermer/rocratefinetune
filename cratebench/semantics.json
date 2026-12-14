@@ -1,0 +1,12 @@
+{
+"palmerpenguins":["ecology","field observation","DESCRIPTION:22"],
+"PortalData":["ecology","field observation","README.md:16 and SiteandMethods/Methods.md:3-11"],
+"SeattleBike":["transport","trend analysis","README.md:8-12"],
+"gapminder":["economics","data compilation","DESCRIPTION:7-9"],
+"finance-vix":["economics","index calculation","README.md:5,19-28"],
+"global-temp":["earth science","data compilation","README.md:3-14"],
+"tardis":["astronomy","simulation","README.rst:18-19"],
+"big-mac-data":["economics","index calculation","README.md:3-17"],
+"nycflights13":["transport","data compilation","README.md:11-24"],
+"global-carbon-budget":["earth science","data compilation","README.md:1-10"]
+}

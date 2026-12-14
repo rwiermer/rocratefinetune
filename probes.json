@@ -1,0 +1,14 @@
+[
+ ["csv", "x.py", "branches.csv", "name = 'branches.csv'\nraw = pd.read_csv('runoff.csv')", "raw = pd.read_csv('branches.csv')"],
+ ["open", "x.py", "records.log", "print('records.log')\nwith open('notes.log') as handle: body = handle.read()", "with open('records.log') as handle: body = handle.read()"],
+ ["rdata", "x.R", "geology.rds", "cached <- file.exists('geology.rds')\nmeta <- readRDS('structure.rds')", "meta <- readRDS('geology.rds')"],
+ ["export", "x.R", "visits.csv", "message('visits.csv')\nwrite.csv(v, 'archive.csv')", "write.csv(v, 'visits.csv')"],
+ ["doc", "x.py", "events.json", "example = \"open('events.json', 'w')\"", "stream = open('events.json', 'w')"],
+ ["string", "x.R", "census.csv", "example <- \"read.csv('census.csv')\"", "df <- read.csv('census.csv')"],
+ ["output", "x.py", "counts.parquet", "note = 'counts.parquet'\nframe.to_parquet('trips.parquet')", "frame.to_parquet('counts.parquet')"],
+ ["tsv", "x.R", "run.tsv", "if (file.exists('run.tsv')) message('ready')\nx <- readr::read_tsv('hold.tsv')", "x <- readr::read_tsv('run.tsv')"],
+ ["xml", "x.py", "index.xml", "log.info('index.xml')\nwith open('manifest.xml', 'w') as f: f.write(xml)", "with open('index.xml', 'w') as f: f.write(xml)"],
+ ["two", "x.py", "tracks.csv", "state = 'tracks.csv'\nframe = pd.read_csv('tracks_raw.csv')\nframe.to_csv('tracks_out.csv')", "frame = pd.read_csv('tracks.csv')\nframe.to_csv('tracks.csv')"],
+ ["readtext", "x.py", "methods.txt", "entry = 'methods.txt'\nnotes = Path('annotations.txt').read_text()", "notes = Path('methods.txt').read_text()"],
+ ["lines", "x.R", "annual.txt", "file_name <- 'annual.txt'\nwriteLines(lines, 'daily.txt')", "writeLines(lines, 'annual.txt')"]
+]

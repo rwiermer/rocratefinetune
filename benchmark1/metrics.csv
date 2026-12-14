@@ -1,0 +1,17 @@
+case,description,pairs,tp,fp,fn,tn,precision,recall,false_alarm_rate,new_alerts,new_rate,review_after
+payload_deleted,Remove an inventoried project file,50,50,0,0,50,1.0,1.0,0.0,50,1.0,0
+payload_changed,Append bytes to an inventoried project file,50,50,0,0,50,1.0,1.0,0.0,50,1.0,0
+license_removed,Remove the required license field,50,50,0,0,50,1.0,1.0,0.0,50,1.0,0
+input_missing,"Remove the local input and its inventory entry, retaining the action reference",50,50,0,0,50,1.0,1.0,0.0,50,1.0,0
+input_omitted,Delete the input link from the recorded action,50,50,0,0,50,1.0,1.0,0.0,50,1.0,0
+wrong_input,Point the action at an unrelated existing file,50,0,0,50,50,,0.0,0.0,0,0.0,0
+wrong_time,Place completion before start,50,50,0,0,50,1.0,1.0,0.0,50,1.0,0
+result_omitted,Delete the output link from the action,50,50,0,0,50,1.0,1.0,0.0,50,1.0,0
+instructions_removed,Remove probe run instructions,50,0,0,50,50,,0.0,0.0,0,0.0,50
+command_broken,Change the command to a nonexistent script,50,0,0,50,50,,0.0,0.0,0,0.0,50
+environment_removed,Remove runtime and package instructions,50,45,0,5,50,1.0,0.9,0.0,45,0.9,5
+dependency_missing,Remove the required pandas dependency while retaining the runtime,50,0,0,50,50,,0.0,0.0,0,0.0,50
+criterion_removed,Remove the expected value and comparison rule,50,40,0,10,50,1.0,0.8,0.0,40,0.8,10
+irrelevant_test,Replace the criterion with an unrelated passing test,50,0,0,50,50,,0.0,0.0,0,0.0,50
+output_missing,Omit the declared output from the comparison directory,50,50,0,0,50,1.0,1.0,0.0,50,1.0,0
+output_changed,Provide a different numerical result,50,50,0,0,50,1.0,1.0,0.0,50,1.0,0

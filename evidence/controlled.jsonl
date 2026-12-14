@@ -1,0 +1,128 @@
+{"task": "quantity", "input": {"text": "Figure 1 shows a temperature of 11 °C in 2024."}, "expected": ["11 °C"]}
+{"task": "quantity", "input": {"text": "Figure 1 shows a temperature of 11.35 °C in 2024."}, "expected": ["11.35 °C"]}
+{"task": "quantity", "input": {"text": "Figure 1 shows a temperature of −11 °C in 2024."}, "expected": ["−11 °C"]}
+{"task": "quantity", "input": {"text": "Figure 1 shows a temperature of 11e-3 °C in 2024."}, "expected": ["11e-3 °C"]}
+{"task": "relation", "input": {"text": "We found a temperature of 11 °C in results/temperature.txt.", "assertion": "assert float(Path(\"results/temperature.txt\").read_text()) == 11 # unit=°C", "raw": "results/temperature.txt"}, "expected": "supports"}
+{"task": "relation", "input": {"text": "We found a temperature of 11 °C in results/temperature.txt.", "assertion": "assert float(Path(\"results/temperature.txt\").read_text()) == 12 # unit=°C", "raw": "results/temperature.txt"}, "expected": "contradicts"}
+{"task": "relation", "input": {"text": "We found a temperature of 11 °C in results/temperature.txt.", "assertion": "assert float(Path(\"other.txt\").read_text()) == 11 # unit=°C", "raw": "results/temperature.txt"}, "expected": "unrelated"}
+{"task": "relation", "input": {"text": "We found a temperature of 11 °C in results/temperature.txt.", "assertion": "assert float(Path(\"results/temperature.txt\").read_text()) == 11 # unit=g", "raw": "results/temperature.txt"}, "expected": "insufficient"}
+{"task": "relation", "input": {"text": "We found a temperature of 11 °C in results/temperature.txt.", "assertion": "assert float(Path(\"results/temperature.txt\").read_text()) >= 11 # unit=°C", "raw": "results/temperature.txt"}, "expected": "insufficient"}
+{"task": "artifact", "input": {"reference": "Figure 1", "paths": ["a/figure-1.png"]}, "expected": "a/figure-1.png"}
+{"task": "artifact", "input": {"reference": "Figure 1", "paths": ["a/figure-1.png", "b/figure-1.png"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Figure 1", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 1", "paths": ["a/table-1.csv"]}, "expected": "a/table-1.csv"}
+{"task": "artifact", "input": {"reference": "Table 1", "paths": ["a/table-1.csv", "b/table-1.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 1", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "quantity", "input": {"text": "Figure 2 shows a mass of 21 kg in 2024."}, "expected": ["21 kg"]}
+{"task": "quantity", "input": {"text": "Figure 2 shows a mass of 21.35 kg in 2024."}, "expected": ["21.35 kg"]}
+{"task": "quantity", "input": {"text": "Figure 2 shows a mass of −21 kg in 2024."}, "expected": ["−21 kg"]}
+{"task": "quantity", "input": {"text": "Figure 2 shows a mass of 21e-3 kg in 2024."}, "expected": ["21e-3 kg"]}
+{"task": "relation", "input": {"text": "We found a mass of 21 kg in results/mass.txt.", "assertion": "assert float(Path(\"results/mass.txt\").read_text()) == 21 # unit=kg", "raw": "results/mass.txt"}, "expected": "supports"}
+{"task": "relation", "input": {"text": "We found a mass of 21 kg in results/mass.txt.", "assertion": "assert float(Path(\"results/mass.txt\").read_text()) == 22 # unit=kg", "raw": "results/mass.txt"}, "expected": "contradicts"}
+{"task": "relation", "input": {"text": "We found a mass of 21 kg in results/mass.txt.", "assertion": "assert float(Path(\"other.txt\").read_text()) == 21 # unit=kg", "raw": "results/mass.txt"}, "expected": "unrelated"}
+{"task": "relation", "input": {"text": "We found a mass of 21 kg in results/mass.txt.", "assertion": "assert float(Path(\"results/mass.txt\").read_text()) == 21 # unit=g", "raw": "results/mass.txt"}, "expected": "insufficient"}
+{"task": "relation", "input": {"text": "We found a mass of 21 kg in results/mass.txt.", "assertion": "assert float(Path(\"results/mass.txt\").read_text()) >= 21 # unit=kg", "raw": "results/mass.txt"}, "expected": "insufficient"}
+{"task": "artifact", "input": {"reference": "Figure 2", "paths": ["a/figure-2.png"]}, "expected": "a/figure-2.png"}
+{"task": "artifact", "input": {"reference": "Figure 2", "paths": ["a/figure-2.png", "b/figure-2.png"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Figure 2", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 2", "paths": ["a/table-2.csv"]}, "expected": "a/table-2.csv"}
+{"task": "artifact", "input": {"reference": "Table 2", "paths": ["a/table-2.csv", "b/table-2.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 2", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "quantity", "input": {"text": "Figure 3 shows a distance of 31 km in 2024."}, "expected": ["31 km"]}
+{"task": "quantity", "input": {"text": "Figure 3 shows a distance of 31.35 km in 2024."}, "expected": ["31.35 km"]}
+{"task": "quantity", "input": {"text": "Figure 3 shows a distance of −31 km in 2024."}, "expected": ["−31 km"]}
+{"task": "quantity", "input": {"text": "Figure 3 shows a distance of 31e-3 km in 2024."}, "expected": ["31e-3 km"]}
+{"task": "relation", "input": {"text": "We found a distance of 31 km in results/distance.txt.", "assertion": "assert float(Path(\"results/distance.txt\").read_text()) == 31 # unit=km", "raw": "results/distance.txt"}, "expected": "supports"}
+{"task": "relation", "input": {"text": "We found a distance of 31 km in results/distance.txt.", "assertion": "assert float(Path(\"results/distance.txt\").read_text()) == 32 # unit=km", "raw": "results/distance.txt"}, "expected": "contradicts"}
+{"task": "relation", "input": {"text": "We found a distance of 31 km in results/distance.txt.", "assertion": "assert float(Path(\"other.txt\").read_text()) == 31 # unit=km", "raw": "results/distance.txt"}, "expected": "unrelated"}
+{"task": "relation", "input": {"text": "We found a distance of 31 km in results/distance.txt.", "assertion": "assert float(Path(\"results/distance.txt\").read_text()) == 31 # unit=g", "raw": "results/distance.txt"}, "expected": "insufficient"}
+{"task": "relation", "input": {"text": "We found a distance of 31 km in results/distance.txt.", "assertion": "assert float(Path(\"results/distance.txt\").read_text()) >= 31 # unit=km", "raw": "results/distance.txt"}, "expected": "insufficient"}
+{"task": "artifact", "input": {"reference": "Figure 3", "paths": ["a/figure-3.png"]}, "expected": "a/figure-3.png"}
+{"task": "artifact", "input": {"reference": "Figure 3", "paths": ["a/figure-3.png", "b/figure-3.png"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Figure 3", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 3", "paths": ["a/table-3.csv"]}, "expected": "a/table-3.csv"}
+{"task": "artifact", "input": {"reference": "Table 3", "paths": ["a/table-3.csv", "b/table-3.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 3", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "quantity", "input": {"text": "Figure 4 shows a speed of 41 m/s in 2024."}, "expected": ["41 m/s"]}
+{"task": "quantity", "input": {"text": "Figure 4 shows a speed of 41.35 m/s in 2024."}, "expected": ["41.35 m/s"]}
+{"task": "quantity", "input": {"text": "Figure 4 shows a speed of −41 m/s in 2024."}, "expected": ["−41 m/s"]}
+{"task": "quantity", "input": {"text": "Figure 4 shows a speed of 41e-3 m/s in 2024."}, "expected": ["41e-3 m/s"]}
+{"task": "relation", "input": {"text": "We found a speed of 41 m/s in results/speed.txt.", "assertion": "assert float(Path(\"results/speed.txt\").read_text()) == 41 # unit=m/s", "raw": "results/speed.txt"}, "expected": "supports"}
+{"task": "relation", "input": {"text": "We found a speed of 41 m/s in results/speed.txt.", "assertion": "assert float(Path(\"results/speed.txt\").read_text()) == 42 # unit=m/s", "raw": "results/speed.txt"}, "expected": "contradicts"}
+{"task": "relation", "input": {"text": "We found a speed of 41 m/s in results/speed.txt.", "assertion": "assert float(Path(\"other.txt\").read_text()) == 41 # unit=m/s", "raw": "results/speed.txt"}, "expected": "unrelated"}
+{"task": "relation", "input": {"text": "We found a speed of 41 m/s in results/speed.txt.", "assertion": "assert float(Path(\"results/speed.txt\").read_text()) == 41 # unit=g", "raw": "results/speed.txt"}, "expected": "insufficient"}
+{"task": "relation", "input": {"text": "We found a speed of 41 m/s in results/speed.txt.", "assertion": "assert float(Path(\"results/speed.txt\").read_text()) >= 41 # unit=m/s", "raw": "results/speed.txt"}, "expected": "insufficient"}
+{"task": "artifact", "input": {"reference": "Figure 4", "paths": ["a/figure-4.png"]}, "expected": "a/figure-4.png"}
+{"task": "artifact", "input": {"reference": "Figure 4", "paths": ["a/figure-4.png", "b/figure-4.png"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Figure 4", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 4", "paths": ["a/table-4.csv"]}, "expected": "a/table-4.csv"}
+{"task": "artifact", "input": {"reference": "Table 4", "paths": ["a/table-4.csv", "b/table-4.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 4", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "quantity", "input": {"text": "Figure 5 shows a pressure of 51 Pa in 2024."}, "expected": ["51 Pa"]}
+{"task": "quantity", "input": {"text": "Figure 5 shows a pressure of 51.35 Pa in 2024."}, "expected": ["51.35 Pa"]}
+{"task": "quantity", "input": {"text": "Figure 5 shows a pressure of −51 Pa in 2024."}, "expected": ["−51 Pa"]}
+{"task": "quantity", "input": {"text": "Figure 5 shows a pressure of 51e-3 Pa in 2024."}, "expected": ["51e-3 Pa"]}
+{"task": "relation", "input": {"text": "We found a pressure of 51 Pa in results/pressure.txt.", "assertion": "assert float(Path(\"results/pressure.txt\").read_text()) == 51 # unit=Pa", "raw": "results/pressure.txt"}, "expected": "supports"}
+{"task": "relation", "input": {"text": "We found a pressure of 51 Pa in results/pressure.txt.", "assertion": "assert float(Path(\"results/pressure.txt\").read_text()) == 52 # unit=Pa", "raw": "results/pressure.txt"}, "expected": "contradicts"}
+{"task": "relation", "input": {"text": "We found a pressure of 51 Pa in results/pressure.txt.", "assertion": "assert float(Path(\"other.txt\").read_text()) == 51 # unit=Pa", "raw": "results/pressure.txt"}, "expected": "unrelated"}
+{"task": "relation", "input": {"text": "We found a pressure of 51 Pa in results/pressure.txt.", "assertion": "assert float(Path(\"results/pressure.txt\").read_text()) == 51 # unit=g", "raw": "results/pressure.txt"}, "expected": "insufficient"}
+{"task": "relation", "input": {"text": "We found a pressure of 51 Pa in results/pressure.txt.", "assertion": "assert float(Path(\"results/pressure.txt\").read_text()) >= 51 # unit=Pa", "raw": "results/pressure.txt"}, "expected": "insufficient"}
+{"task": "artifact", "input": {"reference": "Figure 5", "paths": ["a/figure-5.png"]}, "expected": "a/figure-5.png"}
+{"task": "artifact", "input": {"reference": "Figure 5", "paths": ["a/figure-5.png", "b/figure-5.png"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Figure 5", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 5", "paths": ["a/table-5.csv"]}, "expected": "a/table-5.csv"}
+{"task": "artifact", "input": {"reference": "Table 5", "paths": ["a/table-5.csv", "b/table-5.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 5", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "quantity", "input": {"text": "Figure 6 shows a height of 61 cm in 2024."}, "expected": ["61 cm"]}
+{"task": "quantity", "input": {"text": "Figure 6 shows a height of 61.35 cm in 2024."}, "expected": ["61.35 cm"]}
+{"task": "quantity", "input": {"text": "Figure 6 shows a height of −61 cm in 2024."}, "expected": ["−61 cm"]}
+{"task": "quantity", "input": {"text": "Figure 6 shows a height of 61e-3 cm in 2024."}, "expected": ["61e-3 cm"]}
+{"task": "relation", "input": {"text": "We found a height of 61 cm in results/height.txt.", "assertion": "assert float(Path(\"results/height.txt\").read_text()) == 61 # unit=cm", "raw": "results/height.txt"}, "expected": "supports"}
+{"task": "relation", "input": {"text": "We found a height of 61 cm in results/height.txt.", "assertion": "assert float(Path(\"results/height.txt\").read_text()) == 62 # unit=cm", "raw": "results/height.txt"}, "expected": "contradicts"}
+{"task": "relation", "input": {"text": "We found a height of 61 cm in results/height.txt.", "assertion": "assert float(Path(\"other.txt\").read_text()) == 61 # unit=cm", "raw": "results/height.txt"}, "expected": "unrelated"}
+{"task": "relation", "input": {"text": "We found a height of 61 cm in results/height.txt.", "assertion": "assert float(Path(\"results/height.txt\").read_text()) == 61 # unit=g", "raw": "results/height.txt"}, "expected": "insufficient"}
+{"task": "relation", "input": {"text": "We found a height of 61 cm in results/height.txt.", "assertion": "assert float(Path(\"results/height.txt\").read_text()) >= 61 # unit=cm", "raw": "results/height.txt"}, "expected": "insufficient"}
+{"task": "artifact", "input": {"reference": "Figure 6", "paths": ["a/figure-6.png"]}, "expected": "a/figure-6.png"}
+{"task": "artifact", "input": {"reference": "Figure 6", "paths": ["a/figure-6.png", "b/figure-6.png"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Figure 6", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 6", "paths": ["a/table-6.csv"]}, "expected": "a/table-6.csv"}
+{"task": "artifact", "input": {"reference": "Table 6", "paths": ["a/table-6.csv", "b/table-6.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 6", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "quantity", "input": {"text": "Figure 7 shows a duration of 71 s in 2024."}, "expected": ["71 s"]}
+{"task": "quantity", "input": {"text": "Figure 7 shows a duration of 71.35 s in 2024."}, "expected": ["71.35 s"]}
+{"task": "quantity", "input": {"text": "Figure 7 shows a duration of −71 s in 2024."}, "expected": ["−71 s"]}
+{"task": "quantity", "input": {"text": "Figure 7 shows a duration of 71e-3 s in 2024."}, "expected": ["71e-3 s"]}
+{"task": "relation", "input": {"text": "We found a duration of 71 s in results/duration.txt.", "assertion": "assert float(Path(\"results/duration.txt\").read_text()) == 71 # unit=s", "raw": "results/duration.txt"}, "expected": "supports"}
+{"task": "relation", "input": {"text": "We found a duration of 71 s in results/duration.txt.", "assertion": "assert float(Path(\"results/duration.txt\").read_text()) == 72 # unit=s", "raw": "results/duration.txt"}, "expected": "contradicts"}
+{"task": "relation", "input": {"text": "We found a duration of 71 s in results/duration.txt.", "assertion": "assert float(Path(\"other.txt\").read_text()) == 71 # unit=s", "raw": "results/duration.txt"}, "expected": "unrelated"}
+{"task": "relation", "input": {"text": "We found a duration of 71 s in results/duration.txt.", "assertion": "assert float(Path(\"results/duration.txt\").read_text()) == 71 # unit=g", "raw": "results/duration.txt"}, "expected": "insufficient"}
+{"task": "relation", "input": {"text": "We found a duration of 71 s in results/duration.txt.", "assertion": "assert float(Path(\"results/duration.txt\").read_text()) >= 71 # unit=s", "raw": "results/duration.txt"}, "expected": "insufficient"}
+{"task": "artifact", "input": {"reference": "Figure 7", "paths": ["a/figure-7.png"]}, "expected": "a/figure-7.png"}
+{"task": "artifact", "input": {"reference": "Figure 7", "paths": ["a/figure-7.png", "b/figure-7.png"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Figure 7", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 7", "paths": ["a/table-7.csv"]}, "expected": "a/table-7.csv"}
+{"task": "artifact", "input": {"reference": "Table 7", "paths": ["a/table-7.csv", "b/table-7.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 7", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "quantity", "input": {"text": "Figure 8 shows a volume of 81 mL in 2024."}, "expected": ["81 mL"]}
+{"task": "quantity", "input": {"text": "Figure 8 shows a volume of 81.35 mL in 2024."}, "expected": ["81.35 mL"]}
+{"task": "quantity", "input": {"text": "Figure 8 shows a volume of −81 mL in 2024."}, "expected": ["−81 mL"]}
+{"task": "quantity", "input": {"text": "Figure 8 shows a volume of 81e-3 mL in 2024."}, "expected": ["81e-3 mL"]}
+{"task": "relation", "input": {"text": "We found a volume of 81 mL in results/volume.txt.", "assertion": "assert float(Path(\"results/volume.txt\").read_text()) == 81 # unit=mL", "raw": "results/volume.txt"}, "expected": "supports"}
+{"task": "relation", "input": {"text": "We found a volume of 81 mL in results/volume.txt.", "assertion": "assert float(Path(\"results/volume.txt\").read_text()) == 82 # unit=mL", "raw": "results/volume.txt"}, "expected": "contradicts"}
+{"task": "relation", "input": {"text": "We found a volume of 81 mL in results/volume.txt.", "assertion": "assert float(Path(\"other.txt\").read_text()) == 81 # unit=mL", "raw": "results/volume.txt"}, "expected": "unrelated"}
+{"task": "relation", "input": {"text": "We found a volume of 81 mL in results/volume.txt.", "assertion": "assert float(Path(\"results/volume.txt\").read_text()) == 81 # unit=g", "raw": "results/volume.txt"}, "expected": "insufficient"}
+{"task": "relation", "input": {"text": "We found a volume of 81 mL in results/volume.txt.", "assertion": "assert float(Path(\"results/volume.txt\").read_text()) >= 81 # unit=mL", "raw": "results/volume.txt"}, "expected": "insufficient"}
+{"task": "artifact", "input": {"reference": "Figure 8", "paths": ["a/figure-8.png"]}, "expected": "a/figure-8.png"}
+{"task": "artifact", "input": {"reference": "Figure 8", "paths": ["a/figure-8.png", "b/figure-8.png"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Figure 8", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 8", "paths": ["a/table-8.csv"]}, "expected": "a/table-8.csv"}
+{"task": "artifact", "input": {"reference": "Table 8", "paths": ["a/table-8.csv", "b/table-8.csv"]}, "expected": null}
+{"task": "artifact", "input": {"reference": "Table 8", "paths": ["results/other.csv"]}, "expected": null}
+{"task": "method", "input": {"text": "We used random sampling."}, "expected": [0]}
+{"task": "method", "input": {"text": "We used random sampling with seed 42."}, "expected": []}
+{"task": "method", "input": {"text": "We filtered observations."}, "expected": [1]}
+{"task": "method", "input": {"text": "We filtered observations below a threshold of 5."}, "expected": []}
+{"task": "method", "input": {"text": "We created a training set."}, "expected": [2]}
+{"task": "method", "input": {"text": "We created a training set using an 80% split."}, "expected": []}
+{"task": "method", "input": {"text": "We imputed missing values."}, "expected": [3]}
+{"task": "method", "input": {"text": "We imputed missing values using the median."}, "expected": []}

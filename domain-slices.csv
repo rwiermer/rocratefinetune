@@ -1,0 +1,221 @@
+arm,stage,category,known,correct,wrong_claims,missing,precision,accuracy,unscored_claims,false_access
+balanced,rules,trained,62,1,6,55,0.1429,0.0161,0,0
+balanced,rules,new,126,9,10,107,0.4737,0.0714,0,0
+balanced,rules,biology,17,1,1,15,0.5,0.0588,0,0
+balanced,rules,business,27,0,6,21,0.0,0.0,0,0
+balanced,rules,computer science,32,0,0,32,,0.0,0,0
+balanced,rules,earth science,6,0,1,5,0.0,0.0,0,0
+balanced,rules,engineering,3,0,0,3,,0.0,0,0
+balanced,rules,games,6,3,0,3,1.0,0.5,0,0
+balanced,rules,health,56,1,5,50,0.1667,0.0179,0,0
+balanced,rules,physics and chemistry,21,0,2,19,0.0,0.0,0,0
+balanced,rules,social science,20,5,1,14,0.8333,0.25,0,0
+balanced,prediction,trained,62,44,6,12,0.88,0.7097,0,0
+balanced,prediction,new,126,48,52,26,0.48,0.381,0,0
+balanced,prediction,biology,17,10,5,2,0.6667,0.5882,0,0
+balanced,prediction,business,27,13,10,4,0.5652,0.4815,0,0
+balanced,prediction,computer science,32,9,14,9,0.3913,0.2812,0,0
+balanced,prediction,earth science,6,1,0,5,1.0,0.1667,0,0
+balanced,prediction,engineering,3,0,2,1,0.0,0.0,0,0
+balanced,prediction,games,6,6,0,0,1.0,1.0,0,0
+balanced,prediction,health,56,43,6,7,0.8776,0.7679,0,0
+balanced,prediction,physics and chemistry,21,2,13,6,0.1333,0.0952,0,0
+balanced,prediction,social science,20,8,8,4,0.5,0.4,0,0
+balanced,hybrid,trained,62,39,12,11,0.7647,0.629,0,0
+balanced,hybrid,new,126,50,52,24,0.4902,0.3968,0,0
+balanced,hybrid,biology,17,9,6,2,0.6,0.5294,0,0
+balanced,hybrid,business,27,13,11,3,0.5417,0.4815,0,0
+balanced,hybrid,computer science,32,9,14,9,0.3913,0.2812,0,0
+balanced,hybrid,earth science,6,1,1,4,0.5,0.1667,0,0
+balanced,hybrid,engineering,3,0,2,1,0.0,0.0,0,0
+balanced,hybrid,games,6,6,0,0,1.0,1.0,0,0
+balanced,hybrid,health,56,38,11,7,0.7755,0.6786,0,0
+balanced,hybrid,physics and chemistry,21,2,13,6,0.1333,0.0952,0,0
+balanced,hybrid,social science,20,11,6,3,0.6471,0.55,0,0
+balanced,selective,trained,62,29,6,27,0.8286,0.4677,0,0
+balanced,selective,new,126,35,25,66,0.5833,0.2778,0,0
+balanced,selective,biology,17,4,1,12,0.8,0.2353,0,0
+balanced,selective,business,27,11,8,8,0.5789,0.4074,0,0
+balanced,selective,computer science,32,5,4,23,0.5556,0.1562,0,0
+balanced,selective,earth science,6,1,1,4,0.5,0.1667,0,0
+balanced,selective,engineering,3,0,0,3,,0.0,0,0
+balanced,selective,games,6,6,0,0,1.0,1.0,0,0
+balanced,selective,health,56,28,5,23,0.8485,0.5,0,0
+balanced,selective,physics and chemistry,21,1,8,12,0.1111,0.0476,0,0
+balanced,selective,social science,20,8,4,8,0.6667,0.4,0,0
+balanced,grounded,trained,62,23,6,33,0.7931,0.371,0,0
+balanced,grounded,new,126,21,13,92,0.6176,0.1667,0,0
+balanced,grounded,biology,17,4,1,12,0.8,0.2353,0,0
+balanced,grounded,business,27,5,6,16,0.4545,0.1852,0,0
+balanced,grounded,computer science,32,0,2,30,0.0,0.0,0,0
+balanced,grounded,earth science,6,1,1,4,0.5,0.1667,0,0
+balanced,grounded,engineering,3,0,0,3,,0.0,0,0
+balanced,grounded,games,6,5,0,1,1.0,0.8333,0,0
+balanced,grounded,health,56,22,5,29,0.8148,0.3929,0,0
+balanced,grounded,physics and chemistry,21,1,3,17,0.25,0.0476,0,0
+balanced,grounded,social science,20,6,1,13,0.8571,0.3,0,0
+baseline,rules,trained,62,1,6,55,0.1429,0.0161,0,0
+baseline,rules,new,126,9,10,107,0.4737,0.0714,0,0
+baseline,rules,biology,17,1,1,15,0.5,0.0588,0,0
+baseline,rules,business,27,0,6,21,0.0,0.0,0,0
+baseline,rules,computer science,32,0,0,32,,0.0,0,0
+baseline,rules,earth science,6,0,1,5,0.0,0.0,0,0
+baseline,rules,engineering,3,0,0,3,,0.0,0,0
+baseline,rules,games,6,3,0,3,1.0,0.5,0,0
+baseline,rules,health,56,1,5,50,0.1667,0.0179,0,0
+baseline,rules,physics and chemistry,21,0,2,19,0.0,0.0,0,0
+baseline,rules,social science,20,5,1,14,0.8333,0.25,0,0
+baseline,prediction,trained,62,59,2,1,0.9672,0.9516,0,0
+baseline,prediction,new,126,3,83,40,0.0349,0.0238,0,0
+baseline,prediction,biology,17,1,9,7,0.1,0.0588,0,0
+baseline,prediction,business,27,0,21,6,0.0,0.0,0,0
+baseline,prediction,computer science,32,0,17,15,0.0,0.0,0,0
+baseline,prediction,earth science,6,4,1,1,0.8,0.6667,0,0
+baseline,prediction,engineering,3,0,3,0,0.0,0.0,0,0
+baseline,prediction,games,6,2,1,3,0.6667,0.3333,0,0
+baseline,prediction,health,56,55,1,0,0.9821,0.9821,0,0
+baseline,prediction,physics and chemistry,21,0,17,4,0.0,0.0,0,0
+baseline,prediction,social science,20,0,15,5,0.0,0.0,0,0
+baseline,hybrid,trained,62,53,8,1,0.8689,0.8548,0,0
+baseline,hybrid,new,126,10,78,38,0.1136,0.0794,0,0
+baseline,hybrid,biology,17,1,9,7,0.1,0.0588,0,0
+baseline,hybrid,business,27,0,21,6,0.0,0.0,0,0
+baseline,hybrid,computer science,32,0,17,15,0.0,0.0,0,0
+baseline,hybrid,earth science,6,3,2,1,0.6,0.5,0,0
+baseline,hybrid,engineering,3,0,3,0,0.0,0.0,0,0
+baseline,hybrid,games,6,4,0,2,1.0,0.6667,0,0
+baseline,hybrid,health,56,50,6,0,0.8929,0.8929,0,0
+baseline,hybrid,physics and chemistry,21,0,17,4,0.0,0.0,0,0
+baseline,hybrid,social science,20,5,11,4,0.3125,0.25,0,0
+baseline,selective,trained,62,52,6,4,0.8966,0.8387,0,0
+baseline,selective,new,126,10,58,58,0.1471,0.0794,0,0
+baseline,selective,biology,17,1,4,12,0.2,0.0588,0,0
+baseline,selective,business,27,0,18,9,0.0,0.0,0,0
+baseline,selective,computer science,32,0,12,20,0.0,0.0,0,0
+baseline,selective,earth science,6,3,1,2,0.75,0.5,0,0
+baseline,selective,engineering,3,0,3,0,0.0,0.0,0,0
+baseline,selective,games,6,4,0,2,1.0,0.6667,0,0
+baseline,selective,health,56,49,5,2,0.9074,0.875,0,0
+baseline,selective,physics and chemistry,21,0,14,7,0.0,0.0,0,0
+baseline,selective,social science,20,5,7,8,0.4167,0.25,0,0
+baseline,grounded,trained,62,39,6,17,0.8667,0.629,0,0
+baseline,grounded,new,126,9,21,96,0.3,0.0714,0,0
+baseline,grounded,biology,17,1,1,15,0.5,0.0588,0,0
+baseline,grounded,business,27,0,9,18,0.0,0.0,0,0
+baseline,grounded,computer science,32,0,5,27,0.0,0.0,0,0
+baseline,grounded,earth science,6,1,1,4,0.5,0.1667,0,0
+baseline,grounded,engineering,3,0,1,2,0.0,0.0,0,0
+baseline,grounded,games,6,3,0,3,1.0,0.5,0,0
+baseline,grounded,health,56,38,5,13,0.8837,0.6786,0,0
+baseline,grounded,physics and chemistry,21,0,4,17,0.0,0.0,0,0
+baseline,grounded,social science,20,5,1,14,0.8333,0.25,0,0
+control,rules,trained,62,1,6,55,0.1429,0.0161,0,0
+control,rules,new,126,9,10,107,0.4737,0.0714,0,0
+control,rules,biology,17,1,1,15,0.5,0.0588,0,0
+control,rules,business,27,0,6,21,0.0,0.0,0,0
+control,rules,computer science,32,0,0,32,,0.0,0,0
+control,rules,earth science,6,0,1,5,0.0,0.0,0,0
+control,rules,engineering,3,0,0,3,,0.0,0,0
+control,rules,games,6,3,0,3,1.0,0.5,0,0
+control,rules,health,56,1,5,50,0.1667,0.0179,0,0
+control,rules,physics and chemistry,21,0,2,19,0.0,0.0,0,0
+control,rules,social science,20,5,1,14,0.8333,0.25,0,0
+control,prediction,trained,62,56,0,6,1.0,0.9032,0,0
+control,prediction,new,126,5,48,73,0.0943,0.0397,0,0
+control,prediction,biology,17,2,5,10,0.2857,0.1176,0,0
+control,prediction,business,27,0,14,13,0.0,0.0,0,0
+control,prediction,computer science,32,0,8,24,0.0,0.0,0,0
+control,prediction,earth science,6,4,0,2,1.0,0.6667,0,0
+control,prediction,engineering,3,0,3,0,0.0,0.0,0,0
+control,prediction,games,6,3,0,3,1.0,0.5,0,0
+control,prediction,health,56,52,0,4,1.0,0.9286,0,0
+control,prediction,physics and chemistry,21,0,9,12,0.0,0.0,0,0
+control,prediction,social science,20,0,9,11,0.0,0.0,0,0
+control,hybrid,trained,62,50,6,6,0.8929,0.8065,0,0
+control,hybrid,new,126,11,48,67,0.1864,0.0873,0,0
+control,hybrid,biology,17,2,6,9,0.25,0.1176,0,0
+control,hybrid,business,27,0,16,11,0.0,0.0,0,0
+control,hybrid,computer science,32,0,8,24,0.0,0.0,0,0
+control,hybrid,earth science,6,3,1,2,0.75,0.5,0,0
+control,hybrid,engineering,3,0,3,0,0.0,0.0,0,0
+control,hybrid,games,6,4,0,2,1.0,0.6667,0,0
+control,hybrid,health,56,47,5,4,0.9038,0.8393,0,0
+control,hybrid,physics and chemistry,21,0,9,12,0.0,0.0,0,0
+control,hybrid,social science,20,5,6,9,0.4545,0.25,0,0
+control,selective,trained,62,50,6,6,0.8929,0.8065,0,0
+control,selective,new,126,11,48,67,0.1864,0.0873,0,0
+control,selective,biology,17,2,6,9,0.25,0.1176,0,0
+control,selective,business,27,0,16,11,0.0,0.0,0,0
+control,selective,computer science,32,0,8,24,0.0,0.0,0,0
+control,selective,earth science,6,3,1,2,0.75,0.5,0,0
+control,selective,engineering,3,0,3,0,0.0,0.0,0,0
+control,selective,games,6,4,0,2,1.0,0.6667,0,0
+control,selective,health,56,47,5,4,0.9038,0.8393,0,0
+control,selective,physics and chemistry,21,0,9,12,0.0,0.0,0,0
+control,selective,social science,20,5,6,9,0.4545,0.25,0,0
+control,grounded,trained,62,37,6,19,0.8605,0.5968,0,0
+control,grounded,new,126,9,20,97,0.3103,0.0714,0,0
+control,grounded,biology,17,1,1,15,0.5,0.0588,0,0
+control,grounded,business,27,0,8,19,0.0,0.0,0,0
+control,grounded,computer science,32,0,4,28,0.0,0.0,0,0
+control,grounded,earth science,6,1,1,4,0.5,0.1667,0,0
+control,grounded,engineering,3,0,1,2,0.0,0.0,0,0
+control,grounded,games,6,3,0,3,1.0,0.5,0,0
+control,grounded,health,56,36,5,15,0.878,0.6429,0,0
+control,grounded,physics and chemistry,21,0,4,17,0.0,0.0,0,0
+control,grounded,social science,20,5,2,13,0.7143,0.25,0,0
+expanded,rules,trained,62,1,6,55,0.1429,0.0161,0,0
+expanded,rules,new,126,9,10,107,0.4737,0.0714,0,0
+expanded,rules,biology,17,1,1,15,0.5,0.0588,0,0
+expanded,rules,business,27,0,6,21,0.0,0.0,0,0
+expanded,rules,computer science,32,0,0,32,,0.0,0,0
+expanded,rules,earth science,6,0,1,5,0.0,0.0,0,0
+expanded,rules,engineering,3,0,0,3,,0.0,0,0
+expanded,rules,games,6,3,0,3,1.0,0.5,0,0
+expanded,rules,health,56,1,5,50,0.1667,0.0179,0,0
+expanded,rules,physics and chemistry,21,0,2,19,0.0,0.0,0,0
+expanded,rules,social science,20,5,1,14,0.8333,0.25,0,0
+expanded,prediction,trained,62,31,13,18,0.7045,0.5,0,0
+expanded,prediction,new,126,49,44,33,0.5269,0.3889,0,0
+expanded,prediction,biology,17,9,4,4,0.6923,0.5294,0,0
+expanded,prediction,business,27,18,5,4,0.7826,0.6667,0,0
+expanded,prediction,computer science,32,7,14,11,0.3333,0.2188,0,0
+expanded,prediction,earth science,6,1,1,4,0.5,0.1667,0,0
+expanded,prediction,engineering,3,0,0,3,,0.0,0,0
+expanded,prediction,games,6,6,0,0,1.0,1.0,0,0
+expanded,prediction,health,56,30,12,14,0.7143,0.5357,0,0
+expanded,prediction,physics and chemistry,21,5,11,5,0.3125,0.2381,0,0
+expanded,prediction,social science,20,4,10,6,0.2857,0.2,0,0
+expanded,hybrid,trained,62,27,17,18,0.6136,0.4355,0,0
+expanded,hybrid,new,126,51,45,30,0.5312,0.4048,0,0
+expanded,hybrid,biology,17,9,5,3,0.6429,0.5294,0,0
+expanded,hybrid,business,27,17,7,3,0.7083,0.6296,0,0
+expanded,hybrid,computer science,32,7,14,11,0.3333,0.2188,0,0
+expanded,hybrid,earth science,6,1,1,4,0.5,0.1667,0,0
+expanded,hybrid,engineering,3,0,0,3,,0.0,0,0
+expanded,hybrid,games,6,6,0,0,1.0,1.0,0,0
+expanded,hybrid,health,56,26,16,14,0.619,0.4643,0,0
+expanded,hybrid,physics and chemistry,21,5,11,5,0.3125,0.2381,0,0
+expanded,hybrid,social science,20,7,8,5,0.4667,0.35,0,0
+expanded,selective,trained,62,13,6,43,0.6842,0.2097,0,0
+expanded,selective,new,126,36,26,64,0.5806,0.2857,0,0
+expanded,selective,biology,17,7,2,8,0.7778,0.4118,0,0
+expanded,selective,business,27,13,7,7,0.65,0.4815,0,0
+expanded,selective,computer science,32,2,5,25,0.2857,0.0625,0,0
+expanded,selective,earth science,6,1,1,4,0.5,0.1667,0,0
+expanded,selective,engineering,3,0,0,3,,0.0,0,0
+expanded,selective,games,6,6,0,0,1.0,1.0,0,0
+expanded,selective,health,56,12,5,39,0.7059,0.2143,0,0
+expanded,selective,physics and chemistry,21,2,9,10,0.1818,0.0952,0,0
+expanded,selective,social science,20,6,3,11,0.6667,0.3,0,0
+expanded,grounded,trained,62,11,6,45,0.6471,0.1774,0,0
+expanded,grounded,new,126,23,14,89,0.6216,0.1825,0,0
+expanded,grounded,biology,17,4,2,11,0.6667,0.2353,0,0
+expanded,grounded,business,27,7,6,14,0.5385,0.2593,0,0
+expanded,grounded,computer science,32,0,2,30,0.0,0.0,0,0
+expanded,grounded,earth science,6,1,1,4,0.5,0.1667,0,0
+expanded,grounded,engineering,3,0,0,3,,0.0,0,0
+expanded,grounded,games,6,5,0,1,1.0,0.8333,0,0
+expanded,grounded,health,56,10,5,41,0.6667,0.1786,0,0
+expanded,grounded,physics and chemistry,21,2,3,16,0.4,0.0952,0,0
+expanded,grounded,social science,20,5,1,14,0.8333,0.25,0,0

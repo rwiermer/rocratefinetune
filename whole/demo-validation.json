@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "errors": [],
+  "independent": {
+    "tool": "roc-validator",
+    "version": "0.14.0",
+    "profile": "ro-crate-1.2",
+    "severity": "REQUIRED",
+    "offline": true,
+    "valid": true,
+    "executed": 70,
+    "skipped": 3,
+    "failed": 0,
+    "issues": []
+  }
+}

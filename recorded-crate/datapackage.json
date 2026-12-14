@@ -1,0 +1,1 @@
+{"name":"station-means","resources":[{"name":"temperatures","path":"data/temperatures.csv","licenses":[{"name":"CC0-1.0"}]},{"name":"means","path":"results/means.csv","licenses":[{"name":"CC0-1.0"}]}]}

@@ -1,0 +1,41 @@
+{
+  "python": {
+    "pairs": 72,
+    "tp": 71,
+    "fp": 0,
+    "fn": 1,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.986111,
+    "false_alarm_rate": 0.0,
+    "new_alerts": 71,
+    "new_rate": 0.986111,
+    "review_after": 1
+  },
+  "R": {
+    "pairs": 72,
+    "tp": 72,
+    "fp": 0,
+    "fn": 0,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "new_alerts": 72,
+    "new_rate": 1.0,
+    "review_after": 0
+  },
+  "all": {
+    "pairs": 144,
+    "tp": 143,
+    "fp": 0,
+    "fn": 1,
+    "tn": 144,
+    "precision": 1.0,
+    "recall": 0.993056,
+    "false_alarm_rate": 0.0,
+    "new_alerts": 143,
+    "new_rate": 0.993056,
+    "review_after": 1
+  }
+}

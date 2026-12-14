@@ -1,0 +1,41 @@
+{
+  "projects": 8,
+  "passages": 52,
+  "findings": 28,
+  "labels": "provisional assistant annotations",
+  "reference_matches": 16,
+  "references": 16,
+  "model_mode": "recorded",
+  "candidate": {
+    "tp": 24,
+    "fp": 9,
+    "fn": 4,
+    "tn": 15,
+    "precision": 0.7272727272727273,
+    "recall": 0.8571428571428571
+  },
+  "wording": {
+    "tp": 13,
+    "fp": 7,
+    "fn": 15,
+    "tn": 17,
+    "precision": 0.65,
+    "recall": 0.4642857142857143
+  },
+  "model": {
+    "tp": 27,
+    "fp": 16,
+    "fn": 1,
+    "tn": 8,
+    "precision": 0.627906976744186,
+    "recall": 0.9642857142857143
+  },
+  "retrieved_model": {
+    "tp": 23,
+    "fp": 6,
+    "fn": 5,
+    "tn": 18,
+    "precision": 0.7931034482758621,
+    "recall": 0.8214285714285714
+  }
+}

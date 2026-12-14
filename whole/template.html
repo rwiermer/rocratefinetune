@@ -1,0 +1,57 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>RO-Crate 0.12 · Project evidence</title>
+<style>
+*{box-sizing:border-box}body{max-width:1180px;margin:auto;padding:3vw;background:#f6f7f3;color:#123238;font:16px/1.5 system-ui}h1{font-size:clamp(2rem,4vw,3.8rem);letter-spacing:-.04em;line-height:1.04;margin:.4em 0}h2{font-size:1.35rem;margin-top:1.7em}small,a,b{color:#006a60}small{font-weight:bold;letter-spacing:.13em}p{max-width:83ch}section{overflow:auto;background:white;border-radius:.65rem}table{border-collapse:collapse;min-width:100%;font-size:.92em}td,th{padding:.65rem .9rem;white-space:nowrap;text-align:left;border-bottom:1px solid #dae5e1}th{background:#123d42;color:white}tr:hover{background:#eff8f4}select,input{font:inherit;padding:.45em;border-radius:.4em;border:1px solid #afbfbb;margin:.25em 0;max-width:100%}summary{cursor:pointer;color:#006a60;font-weight:600}article{width:min(70vw,600px);white-space:normal;overflow-wrap:anywhere;padding:1em 0}details p{font-size:.95em}strong{font-variant-numeric:tabular-nums}#stats{display:flex;flex-wrap:wrap;gap:1em}#stats div{padding:1em;background:#deeee7;flex:1;min-width:130px;border-radius:.65em}strong{display:block;font-size:1.7em}
+</style>
+<small>RO-CRATE FINETUNE &nbsp; / &nbsp; 0.12.0</small>
+<h1>Which claims have supporting evidence?</h1>
+<p>Both the local checks and roc-validator 0.14.0 checked each attached crate. The external run used the 1.2 required profile with network access disabled. Temporary test values filled missing fields for validation only. No project supplied a confirmed dataset license or publication date through the automated rules.</p>
+<div id=stats></div>
+<h2>Attribution, licenses and execution</h2>
+<section><table id=coverage></table></section>
+<p>Author checks use existing first-author references for R packages. A checksum verifies the format of an ORCID. Identity and legal rights still require review. Workflow definitions cannot establish that a workflow ran.</p>
+<h2>Metadata predictions</h2>
+<p>Both models received the same excerpts. Corroboration gives rules priority and requires a supporting phrase. The deployed 1.5B policy also checks confidence. References cover a subset of projects and include provisional labels. The 3B model runs in 4-bit quantization.</p>
+<section><table id=models></table></section>
+<h2>Inspect the repositories</h2>
+<label>Group <select id=group><option value="">All projects</option><option value=public>Public benchmark</option><option value=holdout>R packages</option><option value=research>Research repositories</option></select></label>
+<input id=query placeholder="Filter by repository" aria-label="Filter by repository">
+<label><input type=checkbox id=only> Has input and output links</label>
+<p id=total></p>
+<section><table id=projects></table></section>
+<p>Expand a repository to see sources and static links. A script that reads and writes files is a possible transformation. Actual execution and data dependence remain unverified.</p>
+<script>
+const [rows,logs,metrics,checks]=PAYLOAD;
+const $=s=>document.getElementById(s);
+function text(el,tag,s){let x=document.createElement(tag);x.textContent=s;el.append(x);return x}
+function header(t,s){t.replaceChildren();let r=t.insertRow();for(let x of s)text(r,'th',x)}
+function cells(r,a){for(let s of a)r.insertCell().textContent=s}
+for(let [n,label] of [[rows.filter(x=>x.valid&&x.independent).length,'Passed both validators'],[rows.reduce((n,x)=>n+x.files,0).toLocaleString('en'),'Payload files'],[rows.reduce((n,x)=>n+x.prefilled,0)+' / '+rows.length*4,'Root fields prefilled'],[checks.filter(x=>x.correct).length+' / '+checks.length,'File pairs correct']]){
+let d=text($('stats'),'div','');text(d,'strong',n);text(d,'span',label)}
+header($('coverage'),['Evidence','Projects','Observations','Interpretation'])
+for(let [f,label,note] of [['software_authors','Software authors','Author entries across software records'],['first_author_match','First author','Exact matches against 30 references'],['first_orcid_match','First ORCID','Exact matches against 10 references'],['software_licenses','Software licenses','Applies to the declared package'],['licensed_data_files','Data licenses','Applies to named data resources'],['license_notices','License notices','Scope requires review'],['crossref','Crossref','Resolved DOI records'],['datacite','DataCite','Resolved DOI records'],['missing_dois','Unresolved DOIs','No matching cached record'],['workflow_targets','Workflow targets','Static declarations'],['recorded_runs','Completed runs','Requires a supported run log']])cells($('coverage').insertRow(),[label,rows.filter(x=>x[f]).length,rows.reduce((n,x)=>n+Number(x[f]),0),note])
+header($('models'),['Model','Stage','Field','Correct / known','Wrong','Missing','Precision','Unscored claims'])
+for(let x of metrics)cells($('models').insertRow(),[x.arm=='3b'?'3B instruct':x.arm=='rules'?'Rules':'1.5B tuned',x.stage,x.field,x.correct+' / '+x.known,x.wrong_claims,x.missing,x.precision===''?'—':(100*x.precision).toFixed(1)+'%',x.unscored_claims])
+function render(){
+let t=$('projects');header(t,['Repository','Files','Root fields','Authors','Data licenses','DOIs','Workflow targets','File links','Scripts with both'])
+for(let [i,x] of rows.entries()){
+if($('only').checked&&!x.pathways||$('group').value&&x.group!=$('group').value||!x.repo.toLowerCase().includes($('query').value.toLowerCase()))continue
+let r=t.insertRow(),d=text(r.insertCell(),'details',''),l=logs[i];text(d,'summary',x.repo);let a=text(d,'article','');text(a,'a','Open pinned revision').href=x.url;
+text(a,'p','Prefilled fields · '+l.prefill.join(', ')+'. Approved test keywords · '+(l.keywords.join(', ')||'none'))
+for(let f of ['domain','method'])text(a,'p',f+' reference · '+x[f+'_reference']+' | 1.5B · '+x['balanced_model_'+f]+' | 3B · '+x['3b_model_'+f])
+text(a,'b','Contextual metadata')
+text(a,'p',l.external.tool+' · '+l.external.executed+' checks executed · '+l.external.skipped+' skipped · '+l.external.failed+' failed')
+for(let e of l.extensions){
+let v=e.value,box=text(a,'p','');text(box,'b',e.field+' · '+(v.name||v));text(box,'div',e.evidence[0].path+' · '+e.evidence[0].location);
+if(v.doi)text(box,'a',v.doi).href='https://doi.org/'+v.doi;
+if(v.license)text(box,'div','Declared license · '+v.license)
+if(e.field=='resourceLicense')text(box,'div','Resource · '+e.subject)
+if(v.authors&&v.authors.length){let d=text(box,'details','');text(d,'summary',v.authors.length+' author entries');for(let author of v.authors){let entry=text(d,'div',author.name+' ');if(author['@id'])text(entry,'a','ORCID').href=author['@id']}}}
+for(let e of l.registry)if(!e.provider)text(a,'p','Unresolved DOI · '+e.doi)
+text(a,'b','Retrieved evidence');for(let e of l.packet){let u=text(text(a,'div',''),'a',e.kind+' · '+e.path+' · '+e.location);u.href=x.url.replace('/tree/','/blob/')+'/'+e.path.split('/').map(encodeURIComponent).join('/')+(/^L[0-9]+$/.test(e.location)?'#'+e.location:'')}
+for(let e of l.static)text(a,'p',e.source+' ('+e.lines.join(', ')+') '+e.directions.join(' and ')+' '+e.target)
+cells(r,[x.files,x.default_fields+' → '+x.prefilled,x.software_authors,x.licensed_data_files,x.dois,x.workflow_targets,x.links,x.pathways])
+}
+$('total').textContent=(t.rows.length-1)+' repositories. R packages use package identity in the evaluated run. Expand a row for authors, DOI links and predictions.'}
+document.addEventListener('input',render);render()
+</script>

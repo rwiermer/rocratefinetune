@@ -1,0 +1,218 @@
+{
+  "epoch": 1,
+  "train": 1607,
+  "sources": 69,
+  "article_counts": {
+    "test": 155,
+    "train": 696,
+    "dev": 136
+  },
+  "v17": {
+    "articles": {
+      "n": 75,
+      "predicted": 92,
+      "tp": 68,
+      "precision": 0.7391304347826086,
+      "recall": 0.9066666666666666,
+      "f1": 0.8143712574850299,
+      "roles": {
+        "classes": {
+          "background": {
+            "n": 25,
+            "predicted": 8,
+            "tp": 6,
+            "precision": 0.75,
+            "recall": 0.24,
+            "f1": 0.36363636363636365
+          },
+          "finding": {
+            "n": 75,
+            "predicted": 92,
+            "tp": 68,
+            "precision": 0.7391304347826086,
+            "recall": 0.9066666666666666,
+            "f1": 0.8143712574850299
+          },
+          "hypothesis": {
+            "n": 5,
+            "predicted": 9,
+            "tp": 4,
+            "precision": 0.4444444444444444,
+            "recall": 0.8,
+            "f1": 0.5714285714285714
+          },
+          "method": {
+            "n": 50,
+            "predicted": 46,
+            "tp": 38,
+            "precision": 0.8260869565217391,
+            "recall": 0.76,
+            "f1": 0.7916666666666666
+          }
+        },
+        "macro_f1": 0.6352757148041579
+      }
+    },
+    "descriptions": {
+      "n": 37,
+      "predicted": 35,
+      "tp": 34,
+      "precision": 0.9714285714285714,
+      "recall": 0.918918918918919,
+      "f1": 0.9444444444444444,
+      "roles": {
+        "classes": {
+          "background": {
+            "n": 53,
+            "predicted": 56,
+            "tp": 52,
+            "precision": 0.9285714285714286,
+            "recall": 0.9811320754716981,
+            "f1": 0.9541284403669725
+          },
+          "finding": {
+            "n": 37,
+            "predicted": 35,
+            "tp": 34,
+            "precision": 0.9714285714285714,
+            "recall": 0.918918918918919,
+            "f1": 0.9444444444444444
+          },
+          "hypothesis": {
+            "n": 1,
+            "predicted": 1,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "method": {
+            "n": 22,
+            "predicted": 21,
+            "tp": 21,
+            "precision": 1.0,
+            "recall": 0.9545454545454546,
+            "f1": 0.9767441860465116
+          }
+        },
+        "macro_f1": 0.9688292677144821
+      }
+    },
+    "pilot": {
+      "n": 28,
+      "predicted": 14,
+      "tp": 14,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    "hard_negatives": {
+      "n": 68,
+      "false_positives": 21
+    }
+  },
+  "v18": {
+    "articles": {
+      "n": 75,
+      "predicted": 79,
+      "tp": 70,
+      "precision": 0.8860759493670886,
+      "recall": 0.9333333333333333,
+      "f1": 0.9090909090909091,
+      "roles": {
+        "classes": {
+          "background": {
+            "n": 25,
+            "predicted": 21,
+            "tp": 17,
+            "precision": 0.8095238095238095,
+            "recall": 0.68,
+            "f1": 0.7391304347826086
+          },
+          "finding": {
+            "n": 75,
+            "predicted": 79,
+            "tp": 70,
+            "precision": 0.8860759493670886,
+            "recall": 0.9333333333333333,
+            "f1": 0.9090909090909091
+          },
+          "hypothesis": {
+            "n": 5,
+            "predicted": 5,
+            "tp": 4,
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8
+          },
+          "method": {
+            "n": 50,
+            "predicted": 50,
+            "tp": 46,
+            "precision": 0.92,
+            "recall": 0.92,
+            "f1": 0.92
+          }
+        },
+        "macro_f1": 0.8420553359683794
+      }
+    },
+    "descriptions": {
+      "n": 37,
+      "predicted": 33,
+      "tp": 33,
+      "precision": 1.0,
+      "recall": 0.8918918918918919,
+      "f1": 0.9428571428571428,
+      "roles": {
+        "classes": {
+          "background": {
+            "n": 53,
+            "predicted": 56,
+            "tp": 53,
+            "precision": 0.9464285714285714,
+            "recall": 1.0,
+            "f1": 0.9724770642201835
+          },
+          "finding": {
+            "n": 37,
+            "predicted": 33,
+            "tp": 33,
+            "precision": 1.0,
+            "recall": 0.8918918918918919,
+            "f1": 0.9428571428571428
+          },
+          "hypothesis": {
+            "n": 1,
+            "predicted": 3,
+            "tp": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          },
+          "method": {
+            "n": 22,
+            "predicted": 21,
+            "tp": 21,
+            "precision": 1.0,
+            "recall": 0.9545454545454546,
+            "f1": 0.9767441860465116
+          }
+        },
+        "macro_f1": 0.8480195982809595
+      }
+    },
+    "pilot": {
+      "n": 28,
+      "predicted": 16,
+      "tp": 15,
+      "precision": 0.9375,
+      "recall": 0.5357142857142857,
+      "f1": 0.6818181818181818
+    },
+    "hard_negatives": {
+      "n": 68,
+      "false_positives": 8
+    }
+  }
+}

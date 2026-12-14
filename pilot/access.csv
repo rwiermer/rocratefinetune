@@ -1,0 +1,9 @@
+policy,subset,cutoff,known,correct,wrong_claims,missing,precision,accuracy,unscored_claims,false_access
+raw,eligible validation,,13,12,0,1,1.0,0.9231,0,0
+raw,extra negatives,,12,8,4,0,0.0,0.6667,0,4
+frozen,eligible validation,0.7544782757759094,13,12,0,1,1.0,0.9231,0,0
+frozen,extra negatives,0.7544782757759094,12,12,0,0,,1.0,0,0
+refit,eligible validation,0.5778360962867737,13,12,0,1,1.0,0.9231,0,0
+refit,extra negatives,0.5778360962867737,12,11,1,0,0.0,0.9167,0,1
+guarded,eligible validation,0.7544782757759094,13,12,0,1,1.0,0.9231,0,0
+guarded,extra negatives,0.7544782757759094,12,12,0,0,,1.0,0,0
