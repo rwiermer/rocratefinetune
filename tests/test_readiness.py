@@ -16,7 +16,7 @@ class Readiness(TestCase):
         home = Path(tmp.name)
         self.crate = home / "crate"
         shutil.copytree(
-            Path(__file__).resolve().parents[1] / "recorded-crate", self.crate
+            Path(__file__).resolve().parents[1] / "examples/recorded-crate", self.crate
         )
         self.run = home / "rerun"
         self.run.mkdir()

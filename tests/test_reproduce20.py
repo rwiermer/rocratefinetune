@@ -4,7 +4,7 @@ from unittest.mock import patch
 from crateprep import reproduce as runner, isolation
 from crateprep.core import META
 
-DEMO = Path(__file__).resolve().parents[1] / "verification/crate"
+DEMO = Path(__file__).resolve().parents[1] / "examples/verification/crate"
 
 
 def options(*args):

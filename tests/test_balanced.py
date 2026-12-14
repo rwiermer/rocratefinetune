@@ -1,7 +1,8 @@
+from research.paths import DATA, RESULTS
 from unittest import TestCase
-from records import ROOT, rows, load
-from sampling import partition, stratify, Stop
-from score import read
+from research.corpus.records import rows, load
+from research.corpus.sampling import partition, stratify, Stop
+from research.evaluation.score import read
 from cratebench.learn import digest
 from crateprep.relations import relation_prompt
 from crateprep.semantic import semantic_prompt
@@ -20,7 +21,7 @@ class Balanced(TestCase):
 
     def test_quotas(self):
         pool, _ = partition(rows())
-        old = {r["id"] for r in load(ROOT / "previous")}
+        old = {r["id"] for r in load(DATA / "previous")}
         s = stratify(pool, old, random.Random(42))
         for i in range(0, len(s), 32):
             batch = s[i : i + 32]
@@ -39,7 +40,7 @@ class Balanced(TestCase):
             stop.update(3, float("nan"), [])
 
     def test_negatives(self):
-        path = ROOT / "pilot"
+        path = RESULTS / "pilot"
         rows1 = list(
             map(json.loads, (path / "negative.jsonl").read_text().splitlines())
         )
@@ -52,7 +53,7 @@ class Balanced(TestCase):
             self.assertEqual(y["gold"], "none")
 
     def test_contexts(self):
-        p = ROOT / "pilot"
+        p = RESULTS / "pilot"
         refs = {x["project"]: x for x in read(p / "projects.json")}
         self.assertFalse(set(refs) & {x["project"] for x in rows()})
         with (p / "contexts.csv").open() as f:

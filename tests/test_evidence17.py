@@ -1,23 +1,24 @@
+from research.paths import DATA, RESULTS
 import csv, hashlib, json, tempfile, unittest
 from pathlib import Path
 from unittest.mock import patch
 from crateprep.evidence_adapter import SUPPORTED
 from crateprep.evidence_checks import quantities, relation
 from crateprep.science import extract
-from structured17 import examples, evaluate
-from review17 import blind, read, sheet, compare, ROOT
+from research.corpus.structured17 import examples, evaluate
+from research.corpus.review17 import blind, read, sheet, compare
 
 
 class Evidence(unittest.TestCase):
     def test_splits(self):
         rows = [
             json.loads(line)
-            for line in (ROOT / "evidence/passages.jsonl").read_text().splitlines()
+            for line in (DATA / "evidence/passages.jsonl").read_text().splitlines()
         ]
         for key in ("family", "sha256", "doi"):
             self.assertEqual(len({r[key] for r in rows}), 1213)
         hashes = {
-            r["sha256"] for r in json.loads((ROOT / "science/labels.json").read_text())
+            r["sha256"] for r in json.loads((RESULTS / "science/labels.json").read_text())
         }
         for r in rows:
             self.assertEqual(

@@ -1,10 +1,10 @@
+from research.paths import ROOT
 import csv
 from collections import Counter
 from unittest import TestCase
 
 from cratebench.selective import FIELDS
-from records import ROOT
-from whole_report import W, read
+from research.reports.whole_report import W, read
 
 
 class ArchivedRuns(TestCase):

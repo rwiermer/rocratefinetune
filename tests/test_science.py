@@ -105,7 +105,7 @@ class ScienceTests(TestCase):
         self.assertIn("--pdf", r["warnings"][0])
 
     def test_scientific_audit(self):
-        from benchmark16 import S, read
+        from research.evaluation.benchmark16 import S, read
 
         rows = read(S / "labels.json")
         self.assertEqual(len({x["sha256"] for x in rows}), 52)

@@ -6,7 +6,7 @@ from crateprep.claim_values import compare
 from crateprep.web import Studio, preview, read
 
 ROOT = Path(__file__).resolve().parents[1]
-DEMO = ROOT / "verification/crate"
+DEMO = ROOT / "examples/verification/crate"
 
 
 class TraceTests(unittest.TestCase):
@@ -68,14 +68,14 @@ class TraceTests(unittest.TestCase):
         self.assertEqual(self.cli("--fail-on-contradiction")[0], 3)
 
     def test_compare(self):
-        code, report = self.cli("--compare", str(ROOT / "verification/rerun"))
+        code, report = self.cli("--compare", str(ROOT / "examples/verification/rerun"))
         self.assertEqual(code, 3)
         a = report["claims"][0]["trace"]
         self.assertEqual(a["values"]["cells"][0]["row"], 2)
         self.assertEqual(a["rerun"]["values"]["cells"][0]["row"], 3)
         self.assertEqual(a["rerun"]["values"]["status"], "contradiction")
         self.assertEqual(
-            report, json.loads((ROOT / "verification/example.json").read_text())
+            report, json.loads((ROOT / "examples/verification/example.json").read_text())
         )
 
     def test_inferred(self):

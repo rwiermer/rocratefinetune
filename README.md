@@ -1,23 +1,10 @@
 # Crate Studio · rocratefinetune 0.20.0
 
-Review an extraction in your browser and generate an attached RO-Crate. Version 0.20 adds an [opt-in Python reproduction runner](RUNNER.md) for Linux x86-64. [Claim verification](VERIFICATION.md) remains available without executing projects. The optional classifier remains at 0.18. See [training and evaluation](FULLTEXT.md). No JavaScript build, API key or external server is required.
-
-## Review scientific evidence
-
-Select **Claims** in a new extraction. The fictional station demo includes two candidate passages. For previously imported projects, start a fresh extraction. [Scientific review](SCIENCE.md) explains the limits, optional PDF support and reviewer workflow. See [the pilot report](science/report.html) for the earlier evaluation. The earlier workflow benchmark remains separate.
-
-~~~sh
-crateprep assess science/example-crate --science-only
-crateprep assess science/example-crate --base big --adapter balanced --science-only
-~~~
-
-## Assessment benchmark
-
-See [BENCHMARK.md](BENCHMARK.md) for the 50-project benchmark and a separate 12-repository evaluation of the earlier workflow checks and [the interactive report](assessment/report.html) for the results.
+Review an extraction in your browser and generate an attached RO-Crate. Version 0.20 adds an [opt-in Python reproduction runner](docs/RUNNER.md) for Linux x86-64. [Claim verification](docs/VERIFICATION.md) remains available without executing projects. The optional classifier remains at 0.18. See [training and evaluation](docs/FULLTEXT.md). No JavaScript build, API key or external server is required.
 
 ## Quick start
 
-Use Python 3.11 or 3.12. Run from the extracted release directory.
+Use Python 3.11 or 3.12. Run from the repository root.
 
 ```sh
 python3 -m venv .venv
@@ -27,6 +14,17 @@ crateprep-web
 ```
 
 On Windows use `py -3.12 -m venv .venv`, then `.venv\Scripts\Activate.ps1` in PowerShell. For a wheel-only installation, replace the dot with the wheel filename. Installation fetches PyYAML if missing. The app opens http://127.0.0.1:8765/ and runs until Ctrl+C. Use --no-open, --port or --workspace to change startup. Use one process per workspace.
+
+## Where things live
+
+| Task | Start here |
+| --- | --- |
+| Change extraction, CLI commands or export | [Application map](crateprep/README.md) · [CLI](crateprep/__main__.py) · [Extractor](crateprep/core.py) · [Exporter](crateprep/export.py) |
+| Change browser review | [Python server](crateprep/web.py) · [Frontend](crateprep/studio/) |
+| Check reproducibility | [Assessment](docs/REPRODUCIBILITY.md) · [Claim verification](docs/VERIFICATION.md) · [Sandbox runner](docs/RUNNER.md) |
+| Train or evaluate models | [Research workflow](research/README.md) · [Benchmark library](cratebench/) · [Adapters and licenses](models/) |
+| Try a sample or run checks | [Examples](examples/) · [Tests](tests/) · [Developer tools](tools/) |
+| Find detailed instructions | [Documentation](docs/README.md) |
 
 ## Review a project
 
@@ -38,7 +36,7 @@ On Windows use `py -3.12 -m venv .venv`, then `.venv\Scripts\Activate.ps1` in Po
 
 ## Evaluate reproducibility
 
-Open Reproducibility before or after approval, or run `crateprep assess recorded-crate`. Use `--compare /path/to/rerun` for exact output checks. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for all nine criteria, CI behavior and limitations. The bundled report is example-assessment.json.
+Open Reproducibility before or after approval, or run `crateprep assess examples/recorded-crate`. Use `--compare /path/to/rerun` for exact output checks. See [Assessment guide](docs/REPRODUCIBILITY.md) for all nine criteria, CI behavior and limitations. The bundled report is examples/example-assessment.json.
 
 ## Live inference
 
@@ -46,8 +44,8 @@ The demo uses recorded scores from the balanced Qwen2.5 1.5B adapter, guarded by
 
 ```sh
 python -m pip install ".[train]"
-python download.py large
-crateprep-web --base big --adapter balanced
+python -m tools.download large
+crateprep-web --base big --adapter models/balanced
 ```
 
 The separate download fetches the pinned base model (about 3 GB). If already available use its local path. The app loads weights on first selected use and runs inference on CPU. With the balanced policy, the two semantic classification scores describe model preference among allowed labels. They are not calibrated accuracy estimates. The threshold, evidence checks and rule preference affect which suggestions are offered. Click a score with a matching suggestion to inspect its evidence. Edits do not rescore the model. Plain rules and unscored outputs have no percentage. No training happens during review.
@@ -56,8 +54,23 @@ The separate download fetches the pinned base model (about 3 GB). If already ava
 
 Use on a trusted single-user workstation with trusted project inputs. The server binds to IPv4 loopback, with no user accounts or encrypted storage. Do not expose it through a network proxy. No source code is executed during extraction. The web workflow does not contact registries. A folder upload or ZIP copies all submitted files, including files later skipped by the scanner. Remove credentials, private records and irrelevant folders in advance. Limits are 10,000 files and 512 MiB total unpacked, with a similar request size limit. Encrypted ZIPs and ZIP symlinks are rejected. Use the CLI for larger projects. A workspace requires space for source files, state and temporary export copies. The default is ~/.crateprep-studio. The trash button deletes the local project copy and its review after confirmation. The source project and downloaded files are unaffected. Review records can contain sensitive excerpts.
 
+## Review scientific evidence
+
+Select **Claims** in a new extraction. The fictional station demo includes two candidate passages. For previously imported projects, start a fresh extraction. [Scientific review](docs/SCIENCE.md) explains the limits, optional PDF support and reviewer workflow. See [the pilot report](research/results/science/report.html) for the earlier evaluation. The earlier workflow benchmark remains separate.
+
+~~~sh
+crateprep assess examples/science --science-only
+crateprep assess examples/science --base big --adapter models/balanced --science-only
+~~~
+
+## Assessment benchmark
+
+See [Benchmark methods](docs/BENCHMARK.md) for the 50-project benchmark and a separate 12-repository evaluation of the earlier workflow checks and [the interactive report](research/results/assessment/report.html) for the results.
+
 ## Development
 
-Run `python -m unittest -q` from the release directory. For an optional browser check, install Playwright, run `python -m playwright install chromium` and `python browser_check.py`. Build a wheel with `python -m pip wheel . --no-deps -w dist`. Verify the original unpacked files with `sha256sum --quiet -c SHA256SUMS`.
+From the repository root, run `python -m pip install -e .` and `python -m unittest -q`.
+For the optional browser check, install Playwright, then run `python -m playwright install chromium` and `python -m tools.browser_check`.
+Build a wheel with `python -m pip wheel . --no-deps -w dist`.
 
-See HISTORY-0.12.md for CLI commands, whole-project benchmarks and limitations, HISTORY-0.11.md for retrieval and HISTORY-0.10.md for model training. The prior results are unchanged. The new validation covers the web workflow. No model was retrained.
+See the [developer guide](docs/HANDOFF.md) and [release history](docs/history/). Historical commands and the v0.19.0 checksum manifest refer to their original layouts.

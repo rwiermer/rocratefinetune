@@ -1,5 +1,5 @@
 import unittest
-from adjudicate import compare
+from research.corpus.adjudicate import compare
 from unittest.mock import patch
 from cratebench.training import AdapterModel
 

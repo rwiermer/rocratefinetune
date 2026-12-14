@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from benchmark15 import CASES, measure
+from research.evaluation.benchmark15 import CASES, measure
 from crateprep.readiness import assess
 
 
@@ -24,7 +24,7 @@ class ReproBenchmark(unittest.TestCase):
         self.assertIsNone(measure([dict(before="met", after="met")])["precision"])
 
     def test_pairs(self):
-        directory = Path(__file__).resolve().parents[1] / "benchmark1"
+        directory = Path(__file__).resolve().parents[1] / "research/results/benchmark1"
         with (directory / "pairs.csv").open() as f:
             rows = list(csv.DictReader(f))
         self.assertEqual(
@@ -45,7 +45,7 @@ class ReproBenchmark(unittest.TestCase):
         with TemporaryDirectory() as d:
             folder = Path(d) / "crate"
             shutil.copytree(
-                Path(__file__).resolve().parents[1] / "recorded-crate", folder
+                Path(__file__).resolve().parents[1] / "examples/recorded-crate", folder
             )
             (folder / "Makefile").unlink()
             (folder / "README.md").write_text("Python 3.11.9\n")

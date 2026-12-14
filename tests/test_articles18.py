@@ -1,14 +1,15 @@
+from research.paths import DATA, RESULTS
 import collections, json, unittest
-from mine18 import ROOT, grams, classify, sha
+from research.corpus.mine18 import grams, classify, sha
 
 
 def lines(p):
-    return list(map(json.loads, (ROOT / p).read_text().splitlines()))
+    return list(map(json.loads, (DATA / p).read_text().splitlines()))
 
 
 class Articles(unittest.TestCase):
     def setUp(self):
-        self.sources = json.loads((ROOT / "articles/sources.json").read_bytes())
+        self.sources = json.loads((DATA / "articles/sources.json").read_bytes())
         self.rows = lines("articles/sentences.jsonl")
 
     def test_project_split(self):
@@ -61,11 +62,11 @@ class Articles(unittest.TestCase):
             if r["split"] == "test"
         }
         expected.update(
-            r["sha256"] for r in json.loads((ROOT / "science/labels.json").read_bytes())
+            r["sha256"] for r in json.loads((RESULTS / "science/labels.json").read_bytes())
         )
         self.assertEqual({r["sha256"] for r in pred}, expected)
         self.assertEqual(len(pred), 320)
-        results = json.loads((ROOT / "articles/comparison.json").read_bytes())
+        results = json.loads((DATA / "articles/comparison.json").read_bytes())
         for key in ("v17", "v18"):
             candidates = {r["sha256"] for r in pred if r[key] == "finding"}
             hard = {

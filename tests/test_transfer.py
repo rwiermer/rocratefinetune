@@ -1,10 +1,11 @@
+from research.paths import DATA
 import tempfile, unittest, json
 from pathlib import Path
-from assemble import assemble as rebuild, ROOT
+from research.corpus.assemble import assemble as rebuild
 from cratebench.selective import choose_threshold, decide, check, fit_policy, FIELDS
 from cratebench.learn import digest, load, audit
 from crateprep.semantic import semantic_prompt
-from score import combined, summarize
+from research.evaluation.score import combined, summarize
 
 
 class Selective(unittest.TestCase):
@@ -58,11 +59,11 @@ class Selective(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "set"
             rebuild(out)
-            self.assertEqual(load(out), load(ROOT / "dataset"))
+            self.assertEqual(load(out), load(DATA / "dataset"))
 
     def test_reserved(self):
-        cases = load(ROOT / "dataset")
-        u = json.loads((ROOT / "uci.jsonl").read_text().splitlines()[0])
+        cases = load(DATA / "dataset")
+        u = json.loads((DATA / "uci.jsonl").read_text().splitlines()[0])
         cases[0]["prompt"] = semantic_prompt(
             [{"text": u[k]} for k in ("title", "abstract")]
         )

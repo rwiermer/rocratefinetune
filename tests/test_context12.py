@@ -1,3 +1,4 @@
+from research.paths import RESULTS, ROOT
 import json
 import tempfile
 import unittest
@@ -255,17 +256,15 @@ license: MIT
         self.assertNotIn("author", n["./"])
 
     def test_recorded_demo(self):
-        from records import ROOT
 
-        self.assertEqual(validate(ROOT / "recorded-crate"), [])
-        nodes = json.loads((ROOT / "recorded-crate" / META).read_text())["@graph"]
+        self.assertEqual(validate(ROOT / "examples/recorded-crate"), [])
+        nodes = json.loads((ROOT / "examples/recorded-crate" / META).read_text())["@graph"]
         (action,) = [n for n in nodes if n["@type"] == "CreateAction"]
         self.assertEqual(action["result"], [{"@id": "results/means.csv"}])
 
     def test_offline_snapshot(self):
-        from records import ROOT
 
-        reg = json.loads((ROOT / "whole/registry.json").read_text())
+        reg = json.loads((RESULTS / "whole/registry.json").read_text())
         with patch("crateprep.registry.build_opener", side_effect=AssertionError):
             self.assertEqual(
                 lookup("10.5281/zenodo.3960218", reg)["provider"], "datacite"
