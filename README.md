@@ -1,6 +1,6 @@
-# Crate Studio · rocratefinetune 0.19.0
+# Crate Studio · rocratefinetune 0.20.0
 
-Review an extraction in your browser and generate an attached RO-Crate. Version 0.19 [traces reported values](VERIFICATION.md) through attached outputs, scripts and input data. The optional classifier remains at 0.18. See [training and evaluation](FULLTEXT.md). No JavaScript build, API key or external server is required.
+Review an extraction in your browser and generate an attached RO-Crate. Version 0.20 adds an [opt-in Python reproduction runner](RUNNER.md) for Linux x86-64. [Claim verification](VERIFICATION.md) remains available without executing projects. The optional classifier remains at 0.18. See [training and evaluation](FULLTEXT.md). No JavaScript build, API key or external server is required.
 
 ## Review scientific evidence
 
@@ -22,11 +22,11 @@ Use Python 3.11 or 3.12. Run from the extracted release directory.
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install dist/rocratefinetune-0.19.0-py3-none-any.whl
+python -m pip install .
 crateprep-web
 ```
 
-On Windows use `py -3.12 -m venv .venv`, then `.venv\Scripts\Activate.ps1` in PowerShell. If you downloaded just the wheel, omit the dist/ prefix. Installation fetches PyYAML if missing. The app opens http://127.0.0.1:8765/ and runs until Ctrl+C. Use --no-open, --port or --workspace to change startup. Use one process per workspace.
+On Windows use `py -3.12 -m venv .venv`, then `.venv\Scripts\Activate.ps1` in PowerShell. For a wheel-only installation, replace the dot with the wheel filename. Installation fetches PyYAML if missing. The app opens http://127.0.0.1:8765/ and runs until Ctrl+C. Use --no-open, --port or --workspace to change startup. Use one process per workspace.
 
 ## Review a project
 
