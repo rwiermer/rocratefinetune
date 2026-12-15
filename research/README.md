@@ -11,6 +11,8 @@ Run these modules from the repository root in a source checkout. The wheel conta
 
 See the [local Qwen and ChatGPT pilot](results/cloud-pilot/) for paired metadata scores, limitations and the offline scoring script.
 
+See the [local CPU measurements](results/local21/) and [62-project review instructions](results/local21/REVIEW.md) for the offline evaluation.
+
 ## Rebuild reports offline
 
 These commands overwrite the corresponding reports in the checkout. Use a disposable checkout to compare them with archived results.

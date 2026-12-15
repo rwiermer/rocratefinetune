@@ -1,6 +1,10 @@
-# Crate Studio · rocratefinetune 0.20.0
+# Crate Studio · rocratefinetune 0.21.0
 
 Review an extraction in your browser and generate an attached RO-Crate. Version 0.20 adds an [opt-in Python reproduction runner](docs/RUNNER.md) for Linux x86-64. [Claim verification](docs/VERIFICATION.md) remains available without executing projects. The optional classifier remains at 0.18. See [training and evaluation](docs/FULLTEXT.md). No JavaScript build, API key or external server is required.
+
+## Sensitive projects
+
+On Linux x86-64 with libseccomp, run `crateprep-web --offline` or set `CRATEPREP_OFFLINE=1` for both CLI and Studio. The server prints a loopback URL and leaves browser launch to you. Read the [offline deployment guide](docs/OFFLINE.md) before importing sensitive files. See the [five local CPU configurations](research/results/local21/) and [blind repository review](research/results/local21/blind.csv).
 
 ## Quick start
 

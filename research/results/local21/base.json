@@ -1,0 +1,250 @@
+{
+  "arm": "base",
+  "setup_s": 9.813,
+  "median_s": 1.13165,
+  "seconds": [
+    1.0465,
+    1.1108,
+    1.2215,
+    1.1035,
+    1.0712,
+    0.964,
+    1.0969,
+    1.17,
+    1.1501,
+    1.0228,
+    0.9463,
+    1.1999,
+    1.0699,
+    1.1501,
+    0.8963,
+    0.8653,
+    1.399,
+    0.9833,
+    1.1573,
+    0.9378,
+    1.0695,
+    1.2498,
+    1.38,
+    1.1268,
+    1.3312,
+    1.1427,
+    1.2378,
+    1.2413,
+    1.0891,
+    1.1771,
+    1.7753,
+    1.5402,
+    1.1621,
+    0.9299,
+    1.1441,
+    1.188,
+    1.253,
+    1.1193,
+    0.9847,
+    0.9091,
+    0.8287,
+    0.9043,
+    0.9994,
+    1.1365,
+    1.2764,
+    1.7708,
+    1.2371,
+    1.0056
+  ],
+  "peak_rss_kib": 3399404,
+  "labels": {
+    "02fe27d88c79b3827a080dc5b3ed8c303fa7ab7674e7693e01f37256fec6c99f": [
+      "biology",
+      "simulation"
+    ],
+    "03be2625d9818a9418e151e06cd2fc3d490be294296376f5ba9d42d949cd98ee": [
+      "engineering",
+      "classification"
+    ],
+    "03f64141dedd954990be3e92880d85bf8af9560e57143b5f70d2204e47b676a9": [
+      "engineering",
+      "simulation"
+    ],
+    "082a23fe75c8b9445390b13963cbec5589dfacd8f0f35f0d3546aad337db479a": [
+      "earth science",
+      "simulation"
+    ],
+    "098adbc6853133f97cab5fc75d602e363ba6797fcffcd51306c05a6543ac9c60": [
+      "games",
+      "simulation"
+    ],
+    "09ef0e3891f0b5b8abbde10e1096b0bca591c45e254dcdba43d9b8e01e7b38f4": [
+      "unknown",
+      "simulation"
+    ],
+    "0a310740b30460f94866107da0a96363ae535170e24d89bb088f180c9b02cc82": [
+      "engineering",
+      "regression"
+    ],
+    "0cecfaf764185694e9d2c0017b582606afe04bab78e37e0a218169faa89c9325": [
+      "ecology",
+      "data compilation"
+    ],
+    "0d8dee3f87ad19397dc965436c8cbefdd4847ad13ba8c7ef2beca25c79e4073c": [
+      "engineering",
+      "simulation"
+    ],
+    "0df69e8f72c4c49348f71edbca65e959a89fc02e195c91f54ea41aeec3cc59d4": [
+      "ecology",
+      "unknown"
+    ],
+    "105bac891ec40248088ac869f3892d48d7a6355b8427c572981863d0e796ff03": [
+      "engineering",
+      "simulation"
+    ],
+    "12c9632f52c13f9e045525b09973cc77bf536d73b1685a16930e4bbe9ae22ebd": [
+      "unknown",
+      "unknown"
+    ],
+    "1485f390bd8bdca6485fae886746d5b8d352b6e3821a0f0c11f43673d2961e36": [
+      "ecology",
+      "unknown"
+    ],
+    "152b3e8132856bfab2e70341da6f83781942faf3f31c35ecd782a6c1297808c0": [
+      "ecology",
+      "simulation"
+    ],
+    "17df6206092bd41db2378815451d8eb0584c66c411362d5c4fdfe43c292c9f4d": [
+      "games",
+      "simulation"
+    ],
+    "19527273444ffc34eb99909446b1c83fbcd09ced03756b48c82b4e4449dcc1b3": [
+      "unknown",
+      "unknown"
+    ],
+    "1a5069f59e00c64f0ab0be6bbbc62471cce9baa016015dda9be6b275f30ab571": [
+      "engineering",
+      "regression"
+    ],
+    "1b57bb696322447e8361e61a54a0b678c4cc213c600944e85f35d09506d82255": [
+      "engineering",
+      "simulation"
+    ],
+    "1bcd38245041d69414ca6eeb96a9660136c7cf040dca5a94a4949655f503f2cb": [
+      "engineering",
+      "simulation"
+    ],
+    "1cbfc86ed4d37bce320cde1dfae59b2957b6051376e6e70a9d76e3eb8a0ee580": [
+      "engineering",
+      "simulation"
+    ],
+    "1cdb5caaf647683d984536bcb042ea7ee7fa1eca1a013bfd245b054b7f9f64d1": [
+      "unknown",
+      "unknown"
+    ],
+    "1d323394bba0d0c6f5169c2faeafb8e6c0c0e73961c63a717587d67dd723a241": [
+      "unknown",
+      "simulation"
+    ],
+    "1e6117a151045e0560107ce474a1b36a4a478ba5952828f0924aba2b014bdd6f": [
+      "engineering",
+      "simulation"
+    ],
+    "1e8ade1c4bf6c78e1f44b33da82cc0847739664c83a40b5ce9de0a62e54324e5": [
+      "engineering",
+      "simulation"
+    ],
+    "1f0592555187dc9298135d9ce35372ab273f02f74da38d58661ff07a303e0e83": [
+      "biology",
+      "classification"
+    ],
+    "1ffcceaf82f0ad1377d81a23470b7bf577ebda07a60f6e6290648987f5c0cb72": [
+      "economics",
+      "trend analysis"
+    ],
+    "21032a2bba147e258059a87bff9b521d99a0483b836020a5d5df187c11b984dd": [
+      "biology",
+      "simulation"
+    ],
+    "251e88ee986cfc089efadbbcdc0f02cbd677fdf91d69f4f889842d5e6b944702": [
+      "unknown",
+      "field observation"
+    ],
+    "25f3505a19eb264576650a69848a36e99659cc923f46cfac1288e4a868fe22d1": [
+      "biology",
+      "classification"
+    ],
+    "289e7243e4b728fc326fa28ad021c1f5ab21edc35f99c88a7925f2d5d037cee1": [
+      "engineering",
+      "classification"
+    ],
+    "2c9be00cea7ce27241c4ffa2da280a67034100f80ecb8a3d11551fa231e23f81": [
+      "engineering",
+      "simulation"
+    ],
+    "2fbbc00bb81bff30cb3f2135561287c5718f91a7680bf7b46fb245bd128aadab": [
+      "ecology",
+      "classification"
+    ],
+    "322158338148b865a67f365579240ad05e57f89e9fea834d467a600df445e5ba": [
+      "biology",
+      "unknown"
+    ],
+    "324bac60eb034dd74c0e7858919667e50867df3e98227b970265504b63376b46": [
+      "computer science",
+      "simulation"
+    ],
+    "32e99b9460a1f6ee9d12170b86afcc3d9e51134e0f604e3ef682df50f2c07fad": [
+      "unknown",
+      "field observation"
+    ],
+    "334852ed3c2a94a44e89a73619330e95e2d7023d73d99f103af8688134acc9af": [
+      "astronomy",
+      "classification"
+    ],
+    "3497d19eaddfe94f04e5afcda66d955998e9cdff5bedd75da097c67ea83cf208": [
+      "biology",
+      "classification"
+    ],
+    "3650c59a5b96d6df2ff53d60616abd4008131cf34b25657a7e22d99097e88585": [
+      "economics",
+      "classification"
+    ],
+    "3700cfcdd7678c2293729bb3c5d0911d33786696f4a84c7af8d0ac79919bd19d": [
+      "health",
+      "unknown"
+    ],
+    "392b27545ebd45903ad47456922c788aaf3aa0beb0718b70bf18228bbac8a6be": [
+      "unknown",
+      "simulation"
+    ],
+    "39edd6e2e1fbe734e33e19ec1690653cebec636a35f6ab594928af5b4efeb5c9": [
+      "ecology",
+      "unknown"
+    ],
+    "3a1fae23c25444ffb0fd653d96223e80d91ce638d31217818feac6d69e381256": [
+      "health",
+      "unknown"
+    ],
+    "3a3fb1e217b4137d4ebc5fbe698d364888887a6f35199156a9803f0ff9a5e25b": [
+      "biology",
+      "unknown"
+    ],
+    "3a4026896e97180f69608d3c481cd5a559cbd150c64dd2a52f2cc13f944e4805": [
+      "engineering",
+      "simulation"
+    ],
+    "3e37c80a8179eb345876065732adac690c7810ca978d34bfc7561f1bf1fc48be": [
+      "engineering",
+      "simulation"
+    ],
+    "3f3bdcf4ed023ef3b6bb10b6e181ade06c0836435999923f1a595adc24c5645d": [
+      "biology",
+      "classification"
+    ],
+    "425ef607f311b6e4a5a23540b2957ed4c92c37fcca13deb7657bd4fa66ee7af1": [
+      "biology",
+      "classification"
+    ],
+    "42da1f3ba69a305dfd6abfbe0c72249e353a0a60da6bf2390859924f3a4ff51e": [
+      "games",
+      "simulation"
+    ]
+  }
+}

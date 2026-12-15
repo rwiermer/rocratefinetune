@@ -135,6 +135,9 @@ def main():
     parser = argparse.ArgumentParser(
         description="Build a reviewed RO-Crate 1.2 offline"
     )
+    from . import offline
+
+    offline.add_option(parser)
     sub = parser.add_subparsers(dest="cmd", required=True)
     from .reproduce import command
 
@@ -260,8 +263,14 @@ def main():
             )
         if name == "build":
             p.add_argument("--output", type=Path, required=True)
+    for command_parser in sub.choices.values():
+        offline.add_option(command_parser)
+        command_parser.set_defaults(offline=argparse.SUPPRESS)
     try:
-        result, status = run(parser.parse_args())
+        args = parser.parse_args()
+        if offline.requested(args):
+            offline.restrict()
+        result, status = run(args)
     except ReviewRequired as exc:
         result, status = {"review_required": str(exc)}, 2
     except (ValueError, OSError, sqlite3.Error) as exc:

@@ -643,8 +643,17 @@ class Handler(BaseHTTPRequestHandler):
             self.send({"error": str(e)[:400]}, 400)
 
 
+class LoopbackServer(ThreadingHTTPServer):
+    def server_bind(self):
+        # HTTPServer normally performs a reverse DNS lookup at bind time.
+        from socketserver import TCPServer
+
+        TCPServer.server_bind(self)
+        self.server_name, self.server_port = self.server_address
+
+
 def server(app, port):
-    http = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    http = LoopbackServer(("127.0.0.1", port), Handler)
     http.app = app
     return http
 
@@ -661,16 +670,30 @@ def main():
         "--pdf", action="store_true", help="Include local text PDFs with optional pypdf"
     )
     parser.add_argument("--no-open", action="store_true")
+    from . import offline
+
+    offline.add_option(parser)
     args = parser.parse_args()
     if args.adapter and not args.base:
         parser.error("--adapter needs --base")
-    app = Studio(args.workspace, args.base, args.adapter, args.pdf)
-    with server(app, args.port) as http:
+    try:
+        locked = offline.requested(args)
+    except ValueError as exc:
+        parser.error(str(exc))
+    # Create only the loopback listener before locking down the process.
+    with server(None, args.port) as http:
+        if locked:
+            try:
+                offline.restrict()
+            except OSError as exc:
+                parser.error(str(exc))
+        app = Studio(args.workspace, args.base, args.adapter, args.pdf)
+        http.app = app
         url = "http://127.0.0.1:" + str(http.server_port) + "/"
         print("Crate Studio", url, flush=True)
         if not app.list():
             app.start("sample", "Coastal station temperatures")
-        if not args.no_open:
+        if not locked and not args.no_open:
             import webbrowser
 
             webbrowser.open(url)
